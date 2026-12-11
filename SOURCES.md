@@ -7,6 +7,11 @@ _Last updated: 2026-12-11. A copy is kept in `data/raw/SOURCES.md`._
 | Source | Used for | Licence / terms | Accessed |
 |---|---|---|---|
 | FAO. 2021. *Atlas tipične hrane iz Crne Gore / Atlas of typical food from Montenegro*. Rome. https://doi.org/10.4060/ca8339b | Traditional products, origin, regions (cited by printed page) | CC BY-NC-SA 3.0 IGO. Facts only: no text or photos reproduced. The PDF stays local. | 2026-12-11 |
+| Ministry of Agriculture, Forestry and Water Management (Montenegro). *Registar šema kvaliteta* (quality schemes register), published 2026-12-11. [Public registers page](https://www.gov.me/clanak/javni-registri-i-javne-evidencije-4) | Protection status of food products (5 PDO, 2 PGI, 2 TSG) | Official public register; reuse terms not stated | 2026-12-11 |
+| Ministry of Agriculture, Forestry and Water Management (Montenegro). *Register of protected designations of origin and geographical indications of wine*, published 2026-12-08, and 14 [wine specifications](https://www.gov.me/clanak/zastita-geografskog-porijekla-vina) | Wine protection status (12 PDO, 2 PGI) and zones | Official public register; reuse terms not stated | 2026-12-11 |
+| Product specifications on gov.me: [beef prosciutto](https://wapi.gov.me/download/70882c3f-de2b-4088-86af-392716288c49?version=1.0), [stelja](https://wapi.gov.me/download/17f3aec6-6586-46e8-a037-9b003f79a918?version=1.0), [Crnogorski pršut](https://wapi.gov.me/download/cf9b0cde-bd0f-4557-bc2f-fcd0593c48d8?version=1.0), [Pljevlja cheese](https://wapi.gov.me/download/5696bc83-ed60-47eb-b193-3fb661afd8c0?version=1.0) | Origin zones | Official documents; reuse terms not stated | 2026-12-11 |
+| Ministry announcements on gov.me: [Njeguški pršut](https://www.gov.me/clanak/167818--zasticena-geografska-oznaka-njeguski-prsut) (2016), [Durmitorski skorup](https://www.gov.me/clanak/197422--durmitorski-skorup-sesti-zasticeni-proizvod-u-crnoj-gori) (2019), [Kolašinski lisnati sir](https://www.gov.me/clanak/198986--kolasinski-lisnati-sir-sedmi-po-redu-zasticeni-proizvod-u-crnoj-gori) (2019) | Origin zones where the specification link on gov.me no longer works | Official announcements | 2026-12-11 |
+| [Biznis CG](https://bizniscg.me/zasticena-geografska-oznaka-jakog-alkoholnog-pica-institutova-lozova-rakija/), 2026-09-04, and [Montenegro Business](https://monte.business/montenegro-seeks-new-food-labels-after-registering-10-products/), both quoting the Ministry | PGI status of Institutova lozova rakija (spirits register not found online) | Media; facts only | 2026-12-11 |
 
 ## Planned (not downloaded yet)
 
@@ -14,7 +19,6 @@ Licences and dates will be confirmed when each source is downloaded.
 
 | Source | Planned use |
 |---|---|
-| Register of protected designations of origin and geographical indications (Government of Montenegro, gov.me), including the separate wine register | Protection status, origin zones |
 | OpenStreetMap, Geofabrik Montenegro extract | Roads, settlements, places |
 | Copernicus DEM GLO-30 | Hillshade, slope |
 | CORINE Land Cover 2018 | Vineyards, olive groves, orchards, pastures |
