@@ -1,0 +1,9 @@
+# Source documents (FAO Atlas etc.) stay local, never in the repo
+data/raw/*.pdf
+*.pdf
+data/processed/tmp/
+*.qgz~
+*.qgs~
+__pycache__/
+.DS_Store
+Thumbs.db
