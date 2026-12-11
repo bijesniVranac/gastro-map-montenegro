@@ -7,3 +7,9 @@ data/processed/tmp/
 __pycache__/
 .DS_Store
 Thumbs.db
+
+# Local data, kept out of the repo
+data/raw/
+data/test_*
+*.gpkg-wal
+*.gpkg-shm
