@@ -12,6 +12,9 @@ _Last updated: 2026-12-11. A copy is kept in `data/raw/SOURCES.md`._
 | Product specifications on gov.me: [beef prosciutto](https://wapi.gov.me/download/70882c3f-de2b-4088-86af-392716288c49?version=1.0), [stelja](https://wapi.gov.me/download/17f3aec6-6586-46e8-a037-9b003f79a918?version=1.0), [Crnogorski pršut](https://wapi.gov.me/download/cf9b0cde-bd0f-4557-bc2f-fcd0593c48d8?version=1.0), [Pljevlja cheese](https://wapi.gov.me/download/5696bc83-ed60-47eb-b193-3fb661afd8c0?version=1.0) | Origin zones | Official documents; reuse terms not stated | 2026-12-11 |
 | Ministry announcements on gov.me: [Njeguški pršut](https://www.gov.me/clanak/167818--zasticena-geografska-oznaka-njeguski-prsut) (2016), [Durmitorski skorup](https://www.gov.me/clanak/197422--durmitorski-skorup-sesti-zasticeni-proizvod-u-crnoj-gori) (2019), [Kolašinski lisnati sir](https://www.gov.me/clanak/198986--kolasinski-lisnati-sir-sedmi-po-redu-zasticeni-proizvod-u-crnoj-gori) (2019) | Origin zones where the specification link on gov.me no longer works | Official announcements | 2026-12-11 |
 | [Biznis CG](https://bizniscg.me/zasticena-geografska-oznaka-jakog-alkoholnog-pica-institutova-lozova-rakija/), 2026-09-04, and [Montenegro Business](https://monte.business/montenegro-seeks-new-food-labels-after-registering-10-products/), both quoting the Ministry | PGI status of Institutova lozova rakija (spirits register not found online) | Media; facts only | 2026-12-11 |
+| © OpenStreetMap contributors. Geofabrik extract `montenegro-latest.osm.pbf` (file date 2026-12-11). https://download.geofabrik.de/europe/montenegro.html | Roads, settlements, rivers, lakes, coastline, 25 municipalities, state border | ODbL 1.0; attribution "© OpenStreetMap contributors" required | 2026-12-11 |
+| Copernicus DEM GLO-30, 8 tiles from the AWS open data bucket `copernicus-dem-30m` | Elevation, hillshade, sea mask | © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; free use with attribution | 2026-12-11 |
+| geoBoundaries gbOpen MNE ADM1 (2017, 23 units). https://www.geoboundaries.org | Reference only; the map uses the newer OSM boundaries | ODbL 1.0 | 2026-12-11 |
 
 ## Planned (not downloaded yet)
 
@@ -19,10 +22,7 @@ Licences and dates will be confirmed when each source is downloaded.
 
 | Source | Planned use |
 |---|---|
-| OpenStreetMap, Geofabrik Montenegro extract | Roads, settlements, places |
-| Copernicus DEM GLO-30 | Hillshade, slope |
-| CORINE Land Cover 2018 | Vineyards, olive groves, orchards, pastures |
-| Boundaries of the 25 municipalities (source to be chosen) | Regions, statistics |
+| CORINE Land Cover 2018 (EEA services returned HTTP 503 on 2026-12-11) | Vineyards, olive groves, orchards, pastures |
 | Monstat tourism statistics | Overnight stays by municipality |
 | montenegro.travel, local tourism organisations, winegrowers' association, producers' official websites | Places, festivals, routes |
 | OpenFreeMap | Web basemap |
