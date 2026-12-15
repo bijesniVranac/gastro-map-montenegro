@@ -18,6 +18,10 @@ _Last updated: 2026-12-15. A copy is kept in `data/raw/SOURCES.md`._
 | Places (prompt 3), read 2026-12-15: [montenegro.travel wine roads](https://montenegro.travel/en/explore-montenegro/food-wine/wine-roads) and [food routes](https://www.montenegro.travel/en/explore-montenegro/food-wine/food-routes) (National Tourism Organisation); [podgorica.travel wine tourism](https://podgorica.travel/en/category/wine-tourism/); [cetinje.travel gastro routes](https://www.cetinje.travel/gastroroutes); [bar.travel events](https://bar.travel/events-and-festivals/) and [olive trails](https://bar.travel/olive-honey-trails/); [Gorska trpeza gastro route](https://www.montegastro.me/gastro-ruta/) (44 pages); [ruralholiday.me](https://www.ruralholiday.me); [WineTourism.com](https://www.winetourism.com/wine-regions/montenegro/wineries/) winery pages; [Luštica Bay magazine](https://lusticabay.com/for-the-love-of-wine/) | Wineries, farms, festivals, offers, phones and hours where the page states them. Each place keeps its own `source_url`. | Facts only; no text or photos copied | 2026-12-15 |
 | OpenStreetMap places from the same Geofabrik extract (craft=winery; shop=wine/cheese/farm/deli; amenity=marketplace; restaurants with local cuisine or "konoba" in the name) | `places` layer | ODbL 1.0, "© OpenStreetMap contributors" | 2026-12-15 |
 | Nominatim (OpenStreetMap geocoder), for village names not found in `osm_settlements` | Village-level coordinates | ODbL 1.0; usage policy max 1 request/s, followed | 2026-12-15 |
+| GeoNames, country dump `ME.zip` (populated places). https://download.geonames.org/export/dump/ | Village locations missing from OSM, to place listed cadastral municipalities and villages of origin zones | CC BY 4.0, "GeoNames" | 2026-12-15 |
+| Statistical Office of Montenegro (MONSTAT). *Crop production 2024*, release 63/2024, preliminary, 29 April 2025. https://monstat.org/uploads/files/Biljna/2024/Crop%20production_2024.pdf | Check of vineyard area (2,672.7 ha plantation vineyards in 2024) | "Data source: Statistical Office - MONSTAT" | 2026-12-15 |
+| OpenStreetMap land use from the same Geofabrik extract (landuse=vineyard/orchard/meadow, natural=grassland), settlement boundaries (admin_level 8) and katuns | Provisional product terrain while CORINE is unavailable; origin zones; katuni | ODbL 1.0, "© OpenStreetMap contributors" | 2026-12-15 |
+| Wine specifications (14) and product specifications listed above | Cadastral municipalities and villages digitised into `origin_zones` | as above | 2026-12-15 |
 
 ## Planned (not downloaded yet)
 
@@ -25,7 +29,7 @@ Licences and dates will be confirmed when each source is downloaded.
 
 | Source | Planned use |
 |---|---|
-| CORINE Land Cover 2018 (EEA services returned HTTP 503 on 2026-12-11) | Vineyards, olive groves, orchards, pastures |
+| CORINE Land Cover 2018 (EEA services returned HTTP 503 on 2026-12-11 and 2026-12-15; OSM land use is used meanwhile) | Vineyards, olive groves, orchards, pastures |
 | Monstat tourism statistics | Overnight stays by municipality |
 | OpenFreeMap | Web basemap |
 | Maki / Temaki icons | Map symbols |

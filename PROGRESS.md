@@ -1,8 +1,8 @@
 # PROGRESS – Gastronomska karta Crne Gore
 
-_Ažurirano: 15. 12. 2026._
+_Ažurirano: 15. 12. 2026. (prompt 4)_
 
-**Stanje:** prompt 3 je urađen i čeka tvoju provjeru 10 mjesta na Google Maps (`data/processed/places_check_sample.csv`). Sljedeći je prompt 4.
+**Stanje:** prompt 4 je urađen i čeka tvoju provjeru regija i zona porijekla na karti. Teren je privremeno iz OSM-a jer CORINE nije dostupan. Sljedeći je prompt 5.
 
 ## Urađeno
 
@@ -29,19 +29,27 @@ _Ažurirano: 15. 12. 2026._
 - [x] Render `output/phase3_places.png`, stil `data/processed/places.qml`
 - [x] `data/processed/tmp` ispražnjen (kraj faze 2)
 
+- [x] Prompt 4: `scripts/04_regions_zones_terrain.py` pravi `gastro_regions` (5), `origin_zones` (22 proizvoda), `terrain` (17.542 poligona iz OSM-a, privremeno umjesto CORINE-a) i `katuni` (357) u `gastro_map.gpkg`
+- [x] `places.region` izračunat iz poligona regija (2 mjesta prešla u Skadarsko jezero i Crmnicu)
+- [x] Odluke o granicama i pretpostavke za svaku zonu: `methods/regions_zones_terrain.md`; uparivanje imena: `data/processed/origin_zones_matching.csv`; hektari: `data/processed/terrain_by_region.csv`
+- [x] Stilovi: `gastro_regions.qml`, `origin_zones.qml`, `terrain.qml`, `katuni.qml` u `data/processed`; renderi `output/phase4_regions_terrain.png` i `output/phase4_njegusi_skadar.png`
+- [x] GeoNames (ME) kao dopunski spisak sela, `data/raw/geonames`
+
 ## Sljedeće
 
 - [ ] Djordje: uporediti 5 proizvoda sa Atlasom
 - [ ] Djordje: pregledati render podloge
 - [ ] CORINE 2018: ponovo pokrenuti skriptu kad EEA proradi ili preuzeti ručno
 - [ ] Djordje: provjeriti 10 mjesta iz `places_check_sample.csv` na Google Maps
-- [ ] Prompt 4: gastronomske regije i zone porijekla (tada se `region` u `places` računa iz poligona)
+- [ ] Djordje: pregledati regije i zone porijekla (render faze 4), posebno podjelu Bara i Cetinja i zonu Njeguškog pršuta
+- [ ] CORINE 2018: kad EEA proradi, zamijeniti OSM teren u `04_regions_zones_terrain.py` i ponovo izračunati hektare
+- [ ] Prompt 5: gastronomski kalendar
 
 | Faza | Promptovi | Status |
 |---|---|---|
 | 1. Inventar proizvoda i regije | 1 | urađeno, čeka provjeru (granice regija u promptu 4) |
 | 2. Podloga i gastronomska mjesta | 2, 3 | urađeno, čeka provjeru (CORINE fali) |
-| 3. Zone porijekla i teren | 4 | nije počelo |
+| 3. Zone porijekla i teren | 4 | urađeno, čeka provjeru (teren privremen, CORINE fali) |
 | 4. Gastronomski kalendar | 5 | nije počelo |
 | 5. Dostupnost i prilike | 6 | nije počelo |
 | 6. Tematske rute | 7 | nije počelo |
@@ -62,6 +70,8 @@ _Ažurirano: 15. 12. 2026._
 6. **Mjesta bez lokacije (7):** Radević Estate i Bogojević (izvor ne navodi selo), gazdinstva Feratović (Budoviće), Gardašević (Podkuk, Vrmac), Kovači (Draginje), Sukalić (Ymer) i Pavićević (Kovačica, Žabljak) – naselja nisu nađena ni u OSM-u ni u Nominatimu. Treba tačna lokacija.
 7. **Atlas ne imenuje proizvođače:** FAO Atlas ne navodi nijednog proizvođača, samo organizacije (montegastro.me, ruralholiday.me, katunroads.me), pa su gazdinstva uzeta iz Gorske trpeze.
 8. **ruralholiday.me** ima 100+ domaćinstava, ali bez podataka o hrani; uzeta su samo kao potvrda za gazdinstva Gorske trpeze.
+9. **Zone porijekla bez tačne granice:** Kolašinski lisnati sir (17 mjesnih zajednica nepoznato, uzete cijele opštine), Vino Nudo (oaze bez granice), Institutova lozova rakija (samo „dio Lješkopolja“), Jadransko zaleđe (cijele KO umjesto oaza). Za 1–31 ime po zoni nije nađeno naselje (spisak u `methods/regions_zones_terrain.md`).
+10. **Maslinjaci:** OSM ima samo 364 ha ucrtanih maslinjaka, što je sigurno manje od stvarnog; vinogradi u OSM-u (oko 2.950 ha) su blizu Monstata za 2024. (2.673 ha), ali raspored po regijama nije pouzdan.
 
 ## Napomene
 
@@ -75,5 +85,7 @@ _Ažurirano: 15. 12. 2026._
 - `places.verification`: `multi_source` (2+ izvora), `official_source` (samo turistička organizacija ili Gorska trpeza), `unverified` (samo OSM ili jedan neslužbeni sajt).
 - `places.geocode_method`: `osm_feature` (tačka iz OSM-a), `settlement` (centar sela ili katuna iz `osm_settlements`), `nominatim` (centar sela iz Nominatima). Za `settlement` i `nominatim` tačka je selo, ne kuća.
 - `places.products_basis`: `stated` (izvor navodi ponudu) ili `regional_typical` (tipični proizvodi regije, jer izvor ne navodi ponudu). Vino je vezano za zaštićenu oznaku po opštini; tačno u promptu 4.
-- `places.region` je privremen (po opštini; Bar iza obalnog grebena i istok Cetinja idu u Skadarsko jezero i Crmnicu).
+- `places.region` se računa iz `gastro_regions` (prompt 4).
+- Granica katastarske opštine je približna: naselje istog imena (OSM granica u HN, Baru, Budvi, Tivtu i Zeti; drugdje Thiessen ćelija oko tačke sela).
+- Na pozadinskoj karti su uključene zone Njeguškog pršuta, Pljevaljskog sira, Durmitorskog skorupa i Kolašinskog lisnatog sira; Crnogorski pršut, goveđa pršuta i stelja i vina su u legendi, ali isključeni (prevelike površine, prekrivaju regije).
 - Radno vrijeme i telefoni su samo iz izvora; prazno znači da izvor ne navodi. Dva telefona su izostavljena (nepotpuni na izvoru), dva zbog istog broja kod dva gazdinstva.
