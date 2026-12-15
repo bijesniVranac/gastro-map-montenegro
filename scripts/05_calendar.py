@@ -243,11 +243,26 @@ COLORS = {  # category -> (main, edge, text)
     "festival": ("#2f5f8c", "#bfd2e4", "#1f3f5e"),
 }
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
+# Print variant for page 2 of the map: same fonts and paper colour as the layout, bilingual
+PRINT = False
+PRINT_FONT = "Open Sans, Segoe UI, Arial, sans-serif"
+PRINT_BG = "#fbf7ef"
+OUT_SVG_PRINT = os.path.join(ROOT, "output", "calendar_page2_print.svg")
+ACTIVITY_EN = {
+    "Berba grožđa": "Grape harvest",
+    "Berba maslina": "Olive harvest",
+    "Katuni: mladi sir i kajmak (skorup)": "Summer dairies: fresh cheese and kajmak",
+    "Borovnice (Plav, Prokletije)": "Blueberries (Plav, Prokletije)",
+    "Riba: ukljeva sa Skadarskog jezera": "Fish: Skadar Lake bleak",
+    "Riba: ribarske večeri na primorju": "Fish: fishermen's nights on the coast",
+    "Pečenje rakije": "Rakija distilling",
+}
+MONTH_EN = {5: "May", 8: "Aug", 10: "Oct"}
 
 
 def t(x, y, s, size=15, weight="normal", fill="#2b2b2b", anchor="start", style=""):
     return (f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}" '
-            f'text-anchor="{anchor}" font-family="{FONT}" {style}>{escape(s)}</text>')
+            f'text-anchor="{anchor}" font-family="{PRINT_FONT if PRINT else FONT}" {style}>{escape(s)}</text>')
 
 
 def month_runs(ms):
@@ -291,22 +306,29 @@ def build_svg(rows):
 
     parts = []
     y = 40
-    parts.append(t(40, y + 10, "Gastronomski kalendar Crne Gore", 30, "700", "#2b2b2b"))
-    parts.append(t(40, y + 38, "Šta je u sezoni i kada se slavi – po mjesecima", 16, "normal", "#666"))
-    y = 120
+    if not PRINT:
+        parts.append(t(40, y + 10, "Gastronomski kalendar Crne Gore", 30, "700", "#2b2b2b"))
+        parts.append(t(40, y + 38, "Šta je u sezoni i kada se slavi – po mjesecima", 16, "normal", "#666"))
+    y = 120 if not PRINT else 56
     # month header and column bands
     n_prod = len(prod_rows)
     body_top = y + 18
     fest_lines = max(len(v) for v in fest_by_month.values())
     fest_h = 18 + fest_lines * 46
-    body_h = 30 + n_prod * ROW_H + 30 + len(ACTIVITIES) * ROW_H + 30 + fest_h
+    rh0 = ROW_H + (8 if PRINT else 0)
+    body_h = 30 + n_prod * rh0 + 30 + len(ACTIVITIES) * rh0 + 30 + fest_h
     for i in range(12):
         x = X0 + i * COL_W
         if i % 2 == 0:
             parts.append(f'<rect x="{x}" y="{body_top}" width="{COL_W}" height="{body_h}" fill="#f3efe7"/>')
         parts.append(t(x + COL_W / 2, y + 8, MONTHS[i].upper(), 16, "700", "#444", "middle"))
+        if PRINT and (i + 1) in MONTH_EN:
+            parts.append(t(x + COL_W / 2 + 26, y + 8, MONTH_EN[i + 1], 11, "normal", "#888", "start"))
     # season brackets
     seasons = [(12, 2, "zima"), (3, 5, "proljeće"), (6, 8, "ljeto"), (9, 11, "jesen")]
+    if PRINT:
+        seasons = [(12, 2, "zima · winter"), (3, 5, "proljeće · spring"), (6, 8, "ljeto · summer"),
+                   (9, 11, "jesen · autumn")]
     for a, b, name in seasons:
         if a > b:  # winter wraps: show Jan–Feb and Dec separately
             spans = [(1, 2), (12, 12)]
@@ -325,15 +347,20 @@ def build_svg(rows):
         parts.append(f'<line x1="40" y1="{y + 24}" x2="{X0 + 12 * COL_W}" y2="{y + 24}" stroke="{COLORS[cat][0]}" stroke-width="1.2"/>')
         y += 30
 
-    section("Proizvodi (sezona po Atlasu FAO)", "product")
+    en_names = {}
+    if PRINT:
+        with open(os.path.join(ROOT, "data", "processed", "products.csv"), encoding="utf-8-sig") as fh:
+            en_names = {r["name_me"]: r["name_en"] for r in csv.DictReader(fh)}
+    rh = ROW_H + (8 if PRINT else 0)
+    section("Proizvodi (sezona po Atlasu FAO)" + (" · Products (season per FAO Atlas)" if PRINT else ""), "product")
     for name, ms in prod_rows.items():
-        parts += bar_row(y, name, ms, [], "product")
-        y += ROW_H
-    section("Sezonski poslovi i priroda", "activity")
+        parts += bar_row(y, name, ms, [], "product", en_names.get(name, ""))
+        y += rh
+    section("Sezonski poslovi i priroda" + (" · Seasonal work and nature" if PRINT else ""), "activity")
     for a in ACTIVITIES:
-        parts += bar_row(y, a[1], a[2], a[3], "activity")
-        y += ROW_H
-    section("Festivali", "festival")
+        parts += bar_row(y, a[1], a[2], a[3], "activity", ACTIVITY_EN.get(a[1], "") if PRINT else "")
+        y += rh
+    section("Festivali" + (" · Festivals" if PRINT else ""), "festival")
     c_main, _, c_text = COLORS["festival"]
     for m in range(1, 13):
         x = X0 + (m - 1) * COL_W + 8
@@ -359,19 +386,27 @@ def build_svg(rows):
     # legend + notes
     y += 10
     lx = 40
-    for col, label in ((COLORS["activity"][0], "glavna sezona"), (COLORS["activity"][1], "početak ili kraj sezone")):
+    leg = (("glavna sezona · main season", "početak ili kraj · start or end") if PRINT
+           else ("glavna sezona", "početak ili kraj sezone"))
+    for col, label in ((COLORS["activity"][0], leg[0]), (COLORS["activity"][1], leg[1])):
         parts.append(f'<rect x="{lx}" y="{y}" width="34" height="14" rx="7" fill="{col}"/>')
         parts.append(t(lx + 42, y + 12, label, 13, "normal", "#444"))
         lx += 220
-    parts.append(t(lx, y + 12, "Festivali: uobičajeni mjesec; tačan datum provjeriti kod organizatora. "
+    if PRINT:
+        lx += 60
+        parts.append(t(lx, y + 12, "Festivali: uobičajeni mjesec, datum provjerite kod organizatora · "
+                       "Festivals: usual month, check the date with the organiser", 13, "normal", "#444"))
+    else:
+      parts.append(t(lx, y + 12, "Festivali: uobičajeni mjesec; tačan datum provjeriti kod organizatora. "
                    "Izvor za svaku stavku je u tabeli kalendara (calendar.csv).", 13, "normal", "#444"))
     y += 34
     parts.append(t(40, y, "Izvori: FAO Atlas tipične hrane iz Crne Gore (2021); Plantaže; NP Skadarsko jezero; "
                    "Slow Food; turističke organizacije (bar.travel, montenegro.travel, hercegnovi.me); "
                    "kalendari manifestacija.", 11.5, "normal", "#888"))
     H = y + 24
+    bg = PRINT_BG if PRINT else "#fbf8f2"
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
-            f'<rect width="{W}" height="{H}" fill="#fbf8f2"/>' + "".join(parts) + "</svg>"), H
+            f'<rect width="{W}" height="{H}" fill="{bg}"/>' + "".join(parts) + "</svg>"), H
 
 
 def to_png(svg_path, png_path, w, h):
@@ -400,6 +435,13 @@ def main():
     with open(OUT_SVG, "w", encoding="utf-8") as f:
         f.write(svg)
     to_png(OUT_SVG, OUT_PNG, W, int(h))
+    # bilingual print variant for page 2 of the map
+    global PRINT
+    PRINT = True
+    svg_p, _ = build_svg(rows)
+    PRINT = False
+    with open(OUT_SVG_PRINT, "w", encoding="utf-8") as f:
+        f.write(svg_p)
     by_cat = {}
     for r in rows:
         by_cat[r["category"]] = by_cat.get(r["category"], 0) + 1

@@ -128,13 +128,20 @@ def ensure_routes_layer():
     lyr = add_gpkg_layer('routes', 'Thematic routes')
     casing = QgsSimpleLineSymbolLayer(QColor('white'), 2.3)
     line = QgsSimpleLineSymbolLayer(QColor('#9e1b32'), 1.3)
+    # page-2 mini maps (ids route1..route5) show only their own route
+    only_own = ("left(coalesce(@map_id, ''), 5) <> 'route' OR "
+                "@map_id = 'route' || to_string(\"route_no\")")
     for sl in (casing, line):
         sl.setPenCapStyle(Qt.RoundCap); sl.setPenJoinStyle(Qt.RoundJoin)
+        sl.setDataDefinedProperty(QgsSymbolLayer.Property.LayerEnabled, dd(f'coalesce({only_own}, true)'))
     lyr.setRenderer(QgsSingleSymbolRenderer(QgsLineSymbol([casing, line])))
     s = QgsPalLayerSettings()
     s.fieldName = 'route_no'
     s.placement = Qgis.LabelPlacement.Line
     s.repeatDistance = 0
+    _p = s.dataDefinedProperties()
+    _p.setProperty(QgsPalLayerSettings.Property.Show, dd("left(coalesce(@map_id, ''), 5) <> 'route'"))
+    s.setDataDefinedProperties(_p)
     s.priority = 9
     s.placementSettings().setOverlapHandling(Qgis.LabelOverlapHandling.PreventOverlap)
     tf = QgsTextFormat(); tf.setFont(QFont(SANS)); tf.setForcedBold(True)
