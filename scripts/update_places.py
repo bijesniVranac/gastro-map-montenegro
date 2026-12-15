@@ -58,7 +58,7 @@ FIELDS = ["id", "submitted", "name", "type", "tastes", "offer", "address", "sett
 
 # form question -> column; matched on the start of the header, case and accents ignored
 QUESTIONS = {
-    "timestamp": ["timestamp", "vremenska oznaka", "zeitstempel"],
+    "timestamp": ["timestamp", "vremenska oznaka", "временска ознака", "zeitstempel"],
     "name": ["naziv"], "type": ["vrsta mjesta"], "offer_choice": ["sta nudite"],
     "offer_text": ["opis ponude"], "address": ["adresa"], "settlement": ["mjesto"],
     "municipality": ["opstina"], "location": ["lokacija na mapi"], "hours": ["radno vrijeme"],
@@ -243,7 +243,7 @@ def parse_row(raw, cols):
 def iso_time(ts):
     """Google Forms timestamps depend on the form's locale; store them as ISO."""
     ts = re.sub(r"\s*GMT[+-]?\d*$", "", (ts or "").strip())
-    for f in ("%Y/%m/%d %I:%M:%S %p", "%m/%d/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S", "%d.%m.%Y %H:%M:%S",
+    for f in ("%Y/%m/%d %I:%M:%S %p", "%d.%m.%Y. %H:%M:%S", "%d. %m. %Y %H:%M:%S", "%m/%d/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S", "%d.%m.%Y %H:%M:%S",
               "%d. %m. %Y. %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%Y/%m/%d %H:%M:%S"):
         try:
             return dt.datetime.strptime(ts, f).strftime("%Y-%m-%d %H:%M:%S")

@@ -62,7 +62,7 @@ _Ažurirano: 15. 12. 2026._
 
 ## Sljedeće
 
-- [ ] Djordje: napraviti Google formu po `methods/google_form.md` i poslati link (upisuje se u `docs/i18n.json`, polje `form_url`)
+- [x] Google forma napravljena: https://forms.gle/pNBjBeMWFj8SjQ3W6 (upisana u `docs/i18n.json`, `form_url`)
 
 - [ ] Djordje: skenirati QR kod sa štampane karte i otvoriti link preko mobilnog interneta
 
