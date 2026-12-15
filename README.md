@@ -78,7 +78,7 @@ Producers add themselves through a Google Form ("Add your business" button in th
 
 A test file with four sample answers is in [methods/google_form_test.csv](methods/google_form_test.csv): `python scripts/update_places.py methods/google_form_test.csv` adds two pending places, flags one duplicate and skips one without consent. Remove the test rows from `places_submissions.csv` afterwards.
 
-The print map is not updated automatically: after many new places, re-run `scripts/10_web_data.py` and the layout scripts in QGIS (it merges `places_submissions.csv`) and export the PDFs again.
+Submitted places go to the app only; the printed map shows them from its next edition. `scripts/10_web_data.py` keeps them when it rebuilds the app data, because it merges `places_submissions.csv`.
 
 ## Key sources
 

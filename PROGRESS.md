@@ -49,6 +49,8 @@ _Ažurirano: 15. 12. 2026._
 - [x] Prompt 11: repo preimenovan u `gastro-map-montenegro`, javan, GitHub Pages iz `main` /docs. LICENSE (kod MIT, karte i tekstovi CC BY 4.0, OSM podaci ODbL), README kostur, `.gitignore` (data/raw, tmp, fajlovi > 50 MB). QR kod pravi `scripts/11_qr_code.py` → `assets/qr_web_app.svg`, na obje strane karte. Jagnjetina na ražnju i Kajmak (P065, P066) dodati na stranu 2 i u web aplikaciju
 - [x] Prompt 12: README na engleskom (hero slika, rezultati sa brojkama, ograničenja, puni citati), `output/pitch_one_pager.pdf` (A4, crnogorski; izvor `scripts/12_pitch.html`). Na strani 1 dodata napomena da 326 od 384 mjesta nije potvrđeno. Dva opisa (P022, P031) preformulisana jer su imala 5 riječi zaredom kao u Atlasu
 
+- [x] Prompt 13: prijava mjesta. Forma: `methods/google_form.md` (16 pitanja, podešavanja). `scripts/update_places.py` čita CSV iz forme, geokodira (link ili koordinate, pa Nominatim), traži duplikate (slično ime u krugu 1 km ili isti telefon), upisuje `data/processed/places_submissions.csv` i `docs/data/places.geojson` sa `verification = pending` i pravi izvještaj. Dugme „Dodajte svoje gazdinstvo" u aplikaciji (karta i O projektu); dok link forme nije upisan u `docs/i18n.json` (`form_url`), dugme otvara e-mail. Probni unos (`methods/google_form_test.csv`): 2 nova mjesta kao pending, 1 duplikat, 1 bez saglasnosti preskočen; u aplikaciji piše „Prijavio vlasnik …, još nije provjereno"
+
 ## Završna kontrola (15. 12. 2026)
 
 - [x] Licence i atribucije: svi izvori u `SOURCES.md`; karta (footer obje strane) navodi FAO Atlas sa DOI, registre, OSM (ODbL), Copernicus DEM, Monstat i ikone; aplikacija prikazuje OSM, OpenFreeMap/OpenMapTiles, FAO i registre; `LICENSE` razdvaja kod (MIT), karte i tekstove (CC BY 4.0) i OSM podatke (ODbL)
@@ -59,6 +61,8 @@ _Ažurirano: 15. 12. 2026._
 - [ ] Novi PDF-ovi i README su na grani `claude/project-thread-933buy`; da bi se vidjeli na GitHub-u treba ih spojiti u `main`
 
 ## Sljedeće
+
+- [ ] Djordje: napraviti Google formu po `methods/google_form.md` i poslati link (upisuje se u `docs/i18n.json`, polje `form_url`)
 
 - [ ] Djordje: skenirati QR kod sa štampane karte i otvoriti link preko mobilnog interneta
 
