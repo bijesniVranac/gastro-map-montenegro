@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sr-Latn-ME">
+<head>
+<meta charset="utf-8">
+<title>Okusi Crnu Goru – gastronomska karta i aplikacija</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  .contact p { margin: 0 0 1mm; }
+  body { width: 210mm; height: 297mm; overflow: hidden; font-family: "Open Sans", "Segoe UI", Arial, sans-serif;
+         color: #2f2a26; background: #fbf7ef; font-size: 9.3pt; line-height: 1.34; }
+  .page { padding: 10mm 13mm 8mm; height: 297mm; display: flex; flex-direction: column; }
+  h1, h2 { font-family: Georgia, serif; color: #7a2a1e; margin: 0; }
+  h1 { font-size: 25pt; line-height: 1.1; }
+  .kicker { font-size: 10.5pt; color: #5a514b; margin: 1.5mm 0 0; }
+  h2 { font-size: 12.5pt; margin: 0 0 1.5mm; }
+  .hero { display: grid; grid-template-columns: 96mm 1fr; gap: 6mm; margin-top: 4mm; align-items: start; }
+  .hero img { width: 100%; border: 0.3mm solid #d8cfc3; display: block; }
+  p { margin: 0 0 2mm; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 4mm 0 3mm; }
+  .stat { background: #fff; border-top: 1.2mm solid #7a2a1e; padding: 2.5mm 3mm; }
+  .stat b { display: block; font-family: Georgia, serif; font-size: 20pt; color: #7a2a1e; line-height: 1.05; }
+  .stat span { font-size: 8.6pt; color: #4a423c; }
+  .offer { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 1mm; }
+  .card { background: #fff; padding: 3mm 3.5mm; border-left: 1.2mm solid #9e1b32; }
+  .card h3 { margin: 0 0 1mm; font-size: 10.5pt; color: #2f2a26; }
+  .card p { margin: 0; font-size: 9pt; }
+  .card .for { color: #7a2a1e; font-size: 8.4pt; font-weight: 600; margin-top: 1mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 4mm; }
+  ul { margin: 0; padding-left: 4.5mm; }
+  li { margin-bottom: 1mm; }
+  .contact { margin-top: auto; display: grid; grid-template-columns: 26mm 1fr; gap: 5mm; align-items: center;
+             background: #7a2a1e; color: #fff; padding: 3mm 5mm; }
+  .contact img { width: 26mm; height: 26mm; background: #fff; display: block; }
+  .contact h2 { color: #fff; font-size: 13pt; }
+  .contact a { color: #fff; }
+  .small { font-size: 7.6pt; color: #6a615a; margin-top: 2mm; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Okusi Crnu Goru</h1>
+  <p class="kicker">Gastronomska karta i web aplikacija: gdje probati i kupiti domaću hranu i vino. Ponuda za turističke organizacije, vinare i proizvođače.</p>
+
+  <div class="hero">
+    <img src="../assets/readme_hero.jpg" alt="Karta za štampu, strana 1">
+    <div>
+      <h2>Problem</h2>
+      <p>Gost na primorju ne zna šta da proba, odakle to dolazi ni ko to prodaje. Primorske opštine Budva, Herceg Novi, Ulcinj, Tivat i Kotor imale su 2025. godine <b>78% svih noćenja</b>, a samo <b>5% potvrđenih</b> gastronomskih mjesta. Proizvođači su u zaleđu, sat vožnje dalje, i gost do njih ne stiže.</p>
+      <h2>Rješenje</h2>
+      <p>Jedna karta i jedna aplikacija povezuju gosta sa proizvodom, mjestom i sezonom. Aplikacija nudi „Blizu mene", „Šta želim da probam", „Šta je u sezoni" i „Isplaniraj dan", uz dugmad Pozovi i Navigacija.</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>66</b><span>tradicionalnih proizvoda, od toga 24 zaštićena (ZOP, ZGO, GTS)</span></div>
+    <div class="stat"><b>384</b><span>mjesta za degustaciju i kupovinu, sa telefonom i navigacijom</span></div>
+    <div class="stat"><b>5</b><span>gotovih jednodnevnih ruta, 6,4–8,8 sati</span></div>
+    <div class="stat"><b>13</b><span>potvrđenih mjesta na sat vožnje od Budve, a u samoj Budvi nijedno</span></div>
+  </div>
+
+  <h2>Šta nudimo</h2>
+  <div class="offer">
+    <div class="card"><h3>Karta za štampu</h3><p>Dvostrana karta A1 na crnogorskom i engleskom: mjesta, regije, rute, kalendar i proizvodi. Spremna za štampu, a može se prilagoditi vašem logu i vašoj regiji.</p><p class="for">Za turističke organizacije, hotele i info-centre</p></div>
+    <div class="card"><h3>Web aplikacija</h3><p>Radi na telefonu bez instalacije, preko QR koda sa karte, plakata ili menija. Podaci se ažuriraju bez nove štampe.</p><p class="for">Za turističke organizacije i gradove</p></div>
+    <div class="card"><h3>Istaknuto mjesto za proizvođače</h3><p>Provjeren unos sa vašim proizvodima, radnim vremenom, telefonom i degustacijom. Vaše mjesto se pojavljuje u filterima i rutama.</p><p class="for">Za vinare, sirare, pršutare i gazdinstva</p></div>
+    <div class="card"><h3>Gotove gastro rute</h3><p>Jednodnevne rute sa redoslijedom stanica i vremenom vožnje, od Crmnice i Njeguša do sjevera. Mogu se praviti i nove, za vašu grupu.</p><p class="for">Za turističke agencije i vodiče</p></div>
+  </div>
+
+  <div class="two">
+    <div>
+      <h2>Na čemu se zasniva</h2>
+      <ul>
+        <li>FAO Atlas tipične hrane iz Crne Gore (2021) i registri zaštićenih oznaka Ministarstva poljoprivrede</li>
+        <li>OpenStreetMap, zvanični turistički portali i stranice proizvođača; svako mjesto ima izvor</li>
+        <li>Neprovjerena mjesta su jasno označena. Proizvođači ih potvrđuju jednim javljanjem.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Za Udruženje vinara</h2>
+      <ul>
+        <li>19 vinarija na karti, 14 vina sa zaštićenom oznakom (12 ZOP, 2 ZGO)</li>
+        <li>Rute Crmnica i Podgorica vode gosta direktno u podrume</li>
+        <li>Kalendar berbe i festivala vina, na dva jezika</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact">
+    <img src="../assets/qr_web_app.svg" alt="QR kod ka aplikaciji">
+    <div>
+      <h2>Pogledajte aplikaciju i javite se</h2>
+      <p>bijesnivranac.github.io/gastro-map-montenegro</p>
+      <p><b>Djordje</b> · <a href="mailto:djordje.dajkovic@gmail.com">djordje.dajkovic@gmail.com</a></p>
+      <p>Niste na karti ili je podatak netačan? Pišite nam i ispravićemo ga.</p>
+    </div>
+  </div>
+  <p class="small">Izvori: FAO (2021) Atlas tipične hrane iz Crne Gore, doi.org/10.4060/ca8339b; Ministarstvo poljoprivrede, šumarstva i vodoprivrede, registri oznaka; MONSTAT, noćenja 2025; © OpenStreetMap saradnici. Tekst i fotografije iz Atlasa nisu preneseni.</p>
+</div>
+</body>
+</html>

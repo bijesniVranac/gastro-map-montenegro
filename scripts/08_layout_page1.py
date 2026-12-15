@@ -615,8 +615,10 @@ label('<b>Web karta · Web map</b><br>bijesnivranac.github.io/<br>gastro-map-mon
 # footer
 L_FOOT_Y = 555
 box(15, L_FOOT_Y, 811, 24, opacity=1, stroke='#6d625a')
-label('<b>Provjerite radno vrijeme i najavite posjetu · <i>Check opening hours and call ahead</i></b>',
-      15, L_FOOT_Y + 2, 811, 8, 13, align=Qt.AlignHCenter, color='#7a2a1e', html=True)
+label('<b>Provjerite radno vrijeme i najavite posjetu · <i>Check opening hours and call ahead</i></b> · '
+      '326 od 384 mjesta nije potvrđeno iz zvaničnog ili drugog izvora; status svakog mjesta je u web aplikaciji · '
+      '<i>326 of 384 places are unverified; the web app shows the status of each</i>',
+      15, L_FOOT_Y + 2, 811, 8, 10, align=Qt.AlignHCenter, color='#7a2a1e', html=True)
 label('<b>Izvori · Sources:</b> FAO. 2021. <i>Atlas tipične hrane iz Crne Gore / Atlas of typical food from Montenegro</i>. '
       'FAO–EBRD, Rim. doi:10.4060/ca8339b (CC BY-NC-SA 3.0 IGO; korišćene samo činjenice, uz navođenje stranica). '
       'Ministarstvo poljoprivrede, šumarstva i vodoprivrede: <i>Registar šema kvaliteta</i> i <i>Registar oznaka porijekla '
