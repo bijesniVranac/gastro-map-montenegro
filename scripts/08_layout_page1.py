@@ -47,8 +47,8 @@ def add_gpkg_layer(table, name, group=None):
     layout still points to can crash QGIS), otherwise add it."""
     old = layer(name)
     if old:
-        old.dataProvider().reloadData()
-        old.reload()
+        # re-point to the table: picks up a table that another script rewrote
+        old.setDataSource(f'{GPKG}|layername={table}', name, 'ogr')
         old.triggerRepaint()
         return old
     lyr = QgsVectorLayer(f'{GPKG}|layername={table}', name, 'ogr')
@@ -134,6 +134,9 @@ def ensure_routes_layer():
     s = QgsPalLayerSettings()
     s.fieldName = 'route_no'
     s.placement = Qgis.LabelPlacement.Line
+    s.repeatDistance = 0
+    s.priority = 9
+    s.placementSettings().setOverlapHandling(Qgis.LabelOverlapHandling.PreventOverlap)
     tf = QgsTextFormat(); tf.setFont(QFont(SANS)); tf.setForcedBold(True)
     tf.setSize(9); tf.setColor(QColor('white'))
     bgs = tf.background(); bgs.setEnabled(True); bgs.setType(QgsTextBackgroundSettings.ShapeCircle)
@@ -491,7 +494,7 @@ for lyr, title in ((symbols, 'Mjesta · Places'), (routes, 'Tematske rute · The
     n.setCustomProperty('legend/title-label', title)
     QgsLegendRenderer.setNodeLegendStyle(n, QgsLegendStyle.Subgroup)
 rnode = lroot.findLayer(routes.id())
-rnode.setCustomProperty('legend/label-0', 'Rute sa brojem (u pripremi)|Numbered routes (in preparation)')
+rnode.setCustomProperty('legend/label-0', 'Jednodnevna ruta (broj)|One-day route (number)')
 leg.model().refreshLayerLegend(rnode)
 leg.setColumnCount(2)
 leg.setSplitLayer(False)
@@ -507,6 +510,13 @@ leg.setBackgroundEnabled(False)
 leg.setResizeToContents(False)
 place(leg, LEG_X + 3, LEG_Y + 13, LEG_W - 6, LEG_H - 62)
 leg.adjustBoxSize()
+# list of routes (from the routes table written by 07_routes.py)
+_rl = []
+for f in sorted(routes.getFeatures(), key=lambda f: f['route_no']):
+    _rl.append(f"<b>{f['route_no']}</b>&nbsp; {f['name_me']} · <i>{f['name_en']}</i> "
+               f"<span style=\"color:#5a514b\">({str(f['total_h']).replace('.', ',')} h)</span>")
+if _rl:
+    label('<br>'.join(_rl), LEG_X + 4, LEG_Y + 88, 88, 34, 8, html=True)
 badge_demo = QgsLayoutItemShape(L)
 badge_demo.setShapeType(QgsLayoutItemShape.Ellipse)
 badge_demo.setSymbol(QgsFillSymbol.createSimple({'color': 'white', 'outline_color': '#c2551a', 'outline_width': '0.3'}))
@@ -516,7 +526,7 @@ label('<b>3</b>', LEG_X + 4, LEG_Y + LEG_H - 46.75, BADGE_MM + 0.4, BADGE_MM + 0
       align=Qt.AlignHCenter, valign=Qt.AlignVCenter)
 label('&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Broj mjesta u grupi · Number of places in the group<br>'
       'Tanka linija vodi do tačne lokacije · A thin line leads to the exact location<br>'
-      'Rute (brojevi) se dodaju posle faze 7 · Numbered routes are added after step 7<br>'
+      'Vožnja bez gužvi; stanice i vremena na strani 2 · Free-flow driving; stops and times on page 2<br>'
       '<span style="color:#5a514b">Teren: OSM, privremeno umjesto CORINE 2018 · Terrain: OSM, '
       'provisional until CORINE 2018</span>',
       LEG_X + 4, LEG_Y + LEG_H - 47, LEG_W - 8, 22, 8.5, html=True)
