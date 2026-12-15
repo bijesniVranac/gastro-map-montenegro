@@ -126,6 +126,9 @@ for f in ds.GetLayerByName("places"):
     props = {k: v for k, v in props.items() if v not in ("", [], False, None) or k in ("id", "name", "type")}
     places.append({"type": "Feature", "geometry": geom_json(g), "properties": props})
 
+# places owners submitted through the form (scripts/update_places.py), status pending until checked
+places = load("update_places", "update_places.py").merge_into_places(places)
+
 # ----------------------------------------------------------------------- regions, zones
 regions = []
 for f in ds.GetLayerByName("gastro_regions"):

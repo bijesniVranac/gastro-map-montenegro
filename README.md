@@ -64,8 +64,21 @@ QGIS 3.44 LTR, driven step by step through the QGIS MCP server with Claude (Anth
 To rebuild:
 
 1. Install QGIS 3.44 LTR.
-2. Run `scripts/01_download_base.py` to `scripts/11_qr_code.py` in order. The FAO Atlas PDF and registers go in `data/raw/`, which is not in this repository.
+2. Run `scripts/01_download_base.py` to `scripts/11_qr_code.py` in order (`update_places.py` is for later updates, see below). The FAO Atlas PDF and registers go in `data/raw/`, which is not in this repository.
 3. Serve the app locally: `python -m http.server` in `docs/`.
+
+## Updating places
+
+Producers add themselves through a Google Form ("Add your business" button in the app). The form's questions and settings are in [methods/google_form.md](methods/google_form.md).
+
+1. **Download the answers.** In Google Forms: Responses → ⋮ → Download responses (.csv). Save the file in `data/raw/forms/` (kept out of the repository, because it holds contact e-mails).
+2. **Run the script.** `python scripts/update_places.py` (plain Python 3, no QGIS needed). For each new answer with consent it finds the location (map link or coordinates from the form, else the address through Nominatim), checks for duplicates (similar name within 1 km, or the same phone), and adds the place to `docs/data/places.geojson` with `verification = pending`. The app shows these as "submitted by the owner, not yet checked".
+3. **Check.** Read the report in `data/processed/update_report_<date>.md`: new places, possible duplicates (not added, compare by hand) and answers without a location. After a call or a visit, set the place's `verification` in `data/processed/places_submissions.csv` to `official_source` (or delete the row) and run the script again.
+4. **Publish.** Commit `docs/data/places.geojson`, `data/processed/places_submissions.csv` and the report, and push to `main`. GitHub Pages updates the app in a minute or two.
+
+A test file with four sample answers is in [methods/google_form_test.csv](methods/google_form_test.csv): `python scripts/update_places.py methods/google_form_test.csv` adds two pending places, flags one duplicate and skips one without consent. Remove the test rows from `places_submissions.csv` afterwards.
+
+The print map is not updated automatically: after many new places, re-run `scripts/10_web_data.py` and the layout scripts in QGIS (it merges `places_submissions.csv`) and export the PDFs again.
 
 ## Key sources
 

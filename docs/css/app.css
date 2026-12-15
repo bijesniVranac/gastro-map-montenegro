@@ -101,6 +101,9 @@ legend { font-weight: 700; margin-bottom: 8px; }
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
 }
 .act .emoji { font-size: 22px; }
+.add-biz { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 8px;
+  border: 1px dashed var(--wine); border-radius: 12px; color: var(--wine); font-weight: 600; text-decoration: none; font-size: 16px; }
+.add-biz:hover, .add-biz:focus-visible { background: #f6ebe3; }
 .act[aria-pressed="true"] { border-color: var(--wine); background: #f6ebe3; color: var(--wine); }
 .filter-bar {
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
@@ -117,6 +120,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
 }
 .sheet-body { overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 8px 2px 4px; overscroll-behavior: contain; }
 .panel.open .actions { display: none; }
+.panel.open .add-biz { display: none; }
 .panel.open { max-height: 64%; }
 
 @media (min-width: 800px) {
@@ -126,6 +130,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
   }
   .panel.open { max-height: none; }
   .panel.open .actions { display: grid; }
+  .panel.open .add-biz { display: flex; }
   .sheet { flex: 1; }
 }
 
