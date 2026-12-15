@@ -2,7 +2,7 @@
 
 _Ažurirano: 15. 12. 2026._
 
-**Stanje:** prompt 2 je urađen (bez CORINE) i čeka tvoju provjeru rendera. Sljedeći je prompt 3.
+**Stanje:** prompt 3 je urađen i čeka tvoju provjeru 10 mjesta na Google Maps (`data/processed/places_check_sample.csv`). Sljedeći je prompt 4.
 
 ## Urađeno
 
@@ -23,17 +23,24 @@ _Ažurirano: 15. 12. 2026._
 - [x] Rasteri u `data/processed`: `dem_32634.tif` (30 m) i `hillshade_32634.tif` (višesmjerno senčenje, blago zaglađen DEM)
 - [x] Podloga u QGIS projektu i renderi `output/phase2_montenegro.png` i `output/phase2_njegusi_cetinje.png`
 
+- [x] Prompt 3: sloj `places` u `gastro_map.gpkg` (384 mjesta: 277 konoba/restorana, 38 gazdinstava, 33 pijace, 19 vinarija, 11 prodavnica, 6 festivala)
+- [x] `scripts/02_places_osm.py` (OSM izvod → `data/processed/osm_places.csv`) i `scripts/03_build_places.py` (spajanje, geokodiranje, duplikati, proizvodi → `places`)
+- [x] Ručno prikupljeni javni izvori: `data/processed/places_public_sources.csv`; nepronađena mjesta: `places_unlocated.csv` (7)
+- [x] Render `output/phase3_places.png`, stil `data/processed/places.qml`
+- [x] `data/processed/tmp` ispražnjen (kraj faze 2)
+
 ## Sljedeće
 
 - [ ] Djordje: uporediti 5 proizvoda sa Atlasom
 - [ ] Djordje: pregledati render podloge
 - [ ] CORINE 2018: ponovo pokrenuti skriptu kad EEA proradi ili preuzeti ručno
-- [ ] Prompt 3: gastronomska mjesta
+- [ ] Djordje: provjeriti 10 mjesta iz `places_check_sample.csv` na Google Maps
+- [ ] Prompt 4: gastronomske regije i zone porijekla (tada se `region` u `places` računa iz poligona)
 
 | Faza | Promptovi | Status |
 |---|---|---|
 | 1. Inventar proizvoda i regije | 1 | urađeno, čeka provjeru (granice regija u promptu 4) |
-| 2. Podloga i gastronomska mjesta | 2, 3 | podloga urađena (prompt 2), CORINE fali |
+| 2. Podloga i gastronomska mjesta | 2, 3 | urađeno, čeka provjeru (CORINE fali) |
 | 3. Zone porijekla i teren | 4 | nije počelo |
 | 4. Gastronomski kalendar | 5 | nije počelo |
 | 5. Dostupnost i prilike | 6 | nije počelo |
@@ -52,6 +59,10 @@ _Ažurirano: 15. 12. 2026._
 4. **Repozitorijum:** zove se `gastro_map_montenegro` (u briefu `gastro-map-montenegro`) i privatan je. Za besplatan GitHub Pages mora biti javan (faza 9).
 5. **CORINE 2018:** 11. 12. i ponovo 15. 12. 2026. svi EEA servisi (discomap, sdi katalog, land.copernicus.eu) vraćaju HTTP 503 („Temporary disruption“). Javnu kopiju CLC 2018 van EEA nisam našao. Skripta ga preuzima sama kad servis proradi. Ručni put preko land.copernicus.eu traži besplatan EU Login.
 
+6. **Mjesta bez lokacije (7):** Radević Estate i Bogojević (izvor ne navodi selo), gazdinstva Feratović (Budoviće), Gardašević (Podkuk, Vrmac), Kovači (Draginje), Sukalić (Ymer) i Pavićević (Kovačica, Žabljak) – naselja nisu nađena ni u OSM-u ni u Nominatimu. Treba tačna lokacija.
+7. **Atlas ne imenuje proizvođače:** FAO Atlas ne navodi nijednog proizvođača, samo organizacije (montegastro.me, ruralholiday.me, katunroads.me), pa su gazdinstva uzeta iz Gorske trpeze.
+8. **ruralholiday.me** ima 100+ domaćinstava, ali bez podataka o hrani; uzeta su samo kao potvrda za gazdinstva Gorske trpeze.
+
 ## Napomene
 
 - `products.csv`: `atlas_page` je štampana stranica crnogorskog teksta. Prazno znači da proizvod nije iz Atlasa. `TSG` je garantovano tradicionalni specijalitet (dodato uz PDO/PGI/none).
@@ -61,3 +72,8 @@ _Ažurirano: 15. 12. 2026._
 - Opštine: OSM (admin_level=6) ima svih 25, uključujući Tuzi (2018) i Zetu (2022), pa dopuna nije trebala. geoBoundaries (23 jedinice, 2017) je samo referenca.
 - More (`sea`) je izvedeno iz DEM-a (visina <= 0,3 m), jer Geofabrik izvod nema poligon mora. `country_land` je državna granica bez teritorijalnog mora.
 - Rasteri ostaju kao GeoTIFF u `data/processed`, a vektori su u `gastro_map.gpkg`.
+- `places.verification`: `multi_source` (2+ izvora), `official_source` (samo turistička organizacija ili Gorska trpeza), `unverified` (samo OSM ili jedan neslužbeni sajt).
+- `places.geocode_method`: `osm_feature` (tačka iz OSM-a), `settlement` (centar sela ili katuna iz `osm_settlements`), `nominatim` (centar sela iz Nominatima). Za `settlement` i `nominatim` tačka je selo, ne kuća.
+- `places.products_basis`: `stated` (izvor navodi ponudu) ili `regional_typical` (tipični proizvodi regije, jer izvor ne navodi ponudu). Vino je vezano za zaštićenu oznaku po opštini; tačno u promptu 4.
+- `places.region` je privremen (po opštini; Bar iza obalnog grebena i istok Cetinja idu u Skadarsko jezero i Crmnicu).
+- Radno vrijeme i telefoni su samo iz izvora; prazno znači da izvor ne navodi. Dva telefona su izostavljena (nepotpuni na izvoru), dva zbog istog broja kod dva gazdinstva.

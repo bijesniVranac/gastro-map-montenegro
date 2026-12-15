@@ -1,6 +1,6 @@
 # Sources
 
-_Last updated: 2026-12-11. A copy is kept in `data/raw/SOURCES.md`._
+_Last updated: 2026-12-15. A copy is kept in `data/raw/SOURCES.md`._
 
 ## In use
 
@@ -15,6 +15,9 @@ _Last updated: 2026-12-11. A copy is kept in `data/raw/SOURCES.md`._
 | © OpenStreetMap contributors. Geofabrik extract `montenegro-latest.osm.pbf` (file date 2026-12-11). https://download.geofabrik.de/europe/montenegro.html | Roads, settlements, rivers, lakes, coastline, 25 municipalities, state border | ODbL 1.0; attribution "© OpenStreetMap contributors" required | 2026-12-11 |
 | Copernicus DEM GLO-30, 8 tiles from the AWS open data bucket `copernicus-dem-30m` | Elevation, hillshade, sea mask | © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; free use with attribution | 2026-12-11 |
 | geoBoundaries gbOpen MNE ADM1 (2017, 23 units). https://www.geoboundaries.org | Reference only; the map uses the newer OSM boundaries | ODbL 1.0 | 2026-12-11 |
+| Places (prompt 3), read 2026-12-15: [montenegro.travel wine roads](https://montenegro.travel/en/explore-montenegro/food-wine/wine-roads) and [food routes](https://www.montenegro.travel/en/explore-montenegro/food-wine/food-routes) (National Tourism Organisation); [podgorica.travel wine tourism](https://podgorica.travel/en/category/wine-tourism/); [cetinje.travel gastro routes](https://www.cetinje.travel/gastroroutes); [bar.travel events](https://bar.travel/events-and-festivals/) and [olive trails](https://bar.travel/olive-honey-trails/); [Gorska trpeza gastro route](https://www.montegastro.me/gastro-ruta/) (44 pages); [ruralholiday.me](https://www.ruralholiday.me); [WineTourism.com](https://www.winetourism.com/wine-regions/montenegro/wineries/) winery pages; [Luštica Bay magazine](https://lusticabay.com/for-the-love-of-wine/) | Wineries, farms, festivals, offers, phones and hours where the page states them. Each place keeps its own `source_url`. | Facts only; no text or photos copied | 2026-12-15 |
+| OpenStreetMap places from the same Geofabrik extract (craft=winery; shop=wine/cheese/farm/deli; amenity=marketplace; restaurants with local cuisine or "konoba" in the name) | `places` layer | ODbL 1.0, "© OpenStreetMap contributors" | 2026-12-15 |
+| Nominatim (OpenStreetMap geocoder), for village names not found in `osm_settlements` | Village-level coordinates | ODbL 1.0; usage policy max 1 request/s, followed | 2026-12-15 |
 
 ## Planned (not downloaded yet)
 
@@ -24,6 +27,5 @@ Licences and dates will be confirmed when each source is downloaded.
 |---|---|
 | CORINE Land Cover 2018 (EEA services returned HTTP 503 on 2026-12-11) | Vineyards, olive groves, orchards, pastures |
 | Monstat tourism statistics | Overnight stays by municipality |
-| montenegro.travel, local tourism organisations, winegrowers' association, producers' official websites | Places, festivals, routes |
 | OpenFreeMap | Web basemap |
 | Maki / Temaki icons | Map symbols |
