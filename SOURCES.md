@@ -1,20 +1,26 @@
 # Sources
 
-_Last updated: 2026-12-11. A copy is kept in `data/raw/SOURCES.md`._
+_Last updated: 2026-12-15. A copy is kept in `data/raw/SOURCES.md`._
 
 ## In use
 
 | Source | Used for | Licence / terms | Accessed |
 |---|---|---|---|
 | FAO. 2021. *Atlas tipične hrane iz Crne Gore / Atlas of typical food from Montenegro*. Rome. https://doi.org/10.4060/ca8339b | Traditional products, origin, regions (cited by printed page) | CC BY-NC-SA 3.0 IGO. Facts only: no text or photos reproduced. The PDF stays local. | 2026-12-11 |
-| Ministry of Agriculture, Forestry and Water Management (Montenegro). *Registar šema kvaliteta* (quality schemes register), published 2026-12-11. [Public registers page](https://www.gov.me/clanak/javni-registri-i-javne-evidencije-4) | Protection status of food products (5 PDO, 2 PGI, 2 TSG) | Official public register; reuse terms not stated | 2026-12-11 |
-| Ministry of Agriculture, Forestry and Water Management (Montenegro). *Register of protected designations of origin and geographical indications of wine*, published 2026-12-08, and 14 [wine specifications](https://www.gov.me/clanak/zastita-geografskog-porijekla-vina) | Wine protection status (12 PDO, 2 PGI) and zones | Official public register; reuse terms not stated | 2026-12-11 |
+| Ministry of Agriculture, Forestry and Water Management (Montenegro). *Registar šema kvaliteta* (quality schemes register), published 2026-12-11. [Public registers page](https://www.gov.me/clanak/javni-registri-i-javne-evidencije-4), [xlsx](https://wapi.gov.me/download/4cb124ed-bfbd-47ed-9d62-b5771d855e81?version=1.0) | Protection status of food products (5 PDO, 2 PGI, 2 TSG). Also lists one "Viši kvalitet" label (honey "Cvjetni med"), which is not a PDO/PGI and is not used. | Official public register; reuse terms not stated | 2026-12-11, re-checked 2026-12-15 (no change) |
+| Ministry of Agriculture, Forestry and Water Management (Montenegro). *Register of protected designations of origin and geographical indications of wine*, published 2026-12-08, and 14 [wine specifications](https://www.gov.me/clanak/zastita-geografskog-porijekla-vina) | Wine protection status (12 PDO, 2 PGI) and zones | Official public register; reuse terms not stated | 2026-12-11, re-checked 2026-12-15 (no change) |
 | Product specifications on gov.me: [beef prosciutto](https://wapi.gov.me/download/70882c3f-de2b-4088-86af-392716288c49?version=1.0), [stelja](https://wapi.gov.me/download/17f3aec6-6586-46e8-a037-9b003f79a918?version=1.0), [Crnogorski pršut](https://wapi.gov.me/download/cf9b0cde-bd0f-4557-bc2f-fcd0593c48d8?version=1.0), [Pljevlja cheese](https://wapi.gov.me/download/5696bc83-ed60-47eb-b193-3fb661afd8c0?version=1.0) | Origin zones | Official documents; reuse terms not stated | 2026-12-11 |
 | Ministry announcements on gov.me: [Njeguški pršut](https://www.gov.me/clanak/167818--zasticena-geografska-oznaka-njeguski-prsut) (2016), [Durmitorski skorup](https://www.gov.me/clanak/197422--durmitorski-skorup-sesti-zasticeni-proizvod-u-crnoj-gori) (2019), [Kolašinski lisnati sir](https://www.gov.me/clanak/198986--kolasinski-lisnati-sir-sedmi-po-redu-zasticeni-proizvod-u-crnoj-gori) (2019) | Origin zones where the specification link on gov.me no longer works | Official announcements | 2026-12-11 |
-| [Biznis CG](https://bizniscg.me/zasticena-geografska-oznaka-jakog-alkoholnog-pica-institutova-lozova-rakija/), 2026-09-04, and [Montenegro Business](https://monte.business/montenegro-seeks-new-food-labels-after-registering-10-products/), both quoting the Ministry | PGI status of Institutova lozova rakija (spirits register not found online) | Media; facts only | 2026-12-11 |
+| [Biznis CG](https://bizniscg.me/zasticena-geografska-oznaka-jakog-alkoholnog-pica-institutova-lozova-rakija/), 2026-09-04, and [Montenegro Business](https://monte.business/montenegro-seeks-new-food-labels-after-registering-10-products/), both quoting the Ministry | PGI status of Institutova lozova rakija (the published spirits register lists producers only, not the GI). Monte Business (2026-11-19) also confirms the full list of 10 registered food/spirit names and that no new applications were announced, so no product is marked `in_process`. | Media; facts only | 2026-12-11, re-checked 2026-12-15 |
 | © OpenStreetMap contributors. Geofabrik extract `montenegro-latest.osm.pbf` (file date 2026-12-11). https://download.geofabrik.de/europe/montenegro.html | Roads, settlements, rivers, lakes, coastline, 25 municipalities, state border | ODbL 1.0; attribution "© OpenStreetMap contributors" required | 2026-12-11 |
 | Copernicus DEM GLO-30, 8 tiles from the AWS open data bucket `copernicus-dem-30m` | Elevation, hillshade, sea mask | © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; free use with attribution | 2026-12-11 |
 | geoBoundaries gbOpen MNE ADM1 (2017, 23 units). https://www.geoboundaries.org | Reference only; the map uses the newer OSM boundaries | ODbL 1.0 | 2026-12-11 |
+
+## Files and how they use the sources
+
+- `data/processed/products.csv`: 66 rows. P001–P047, P065 and P066 come from the FAO Atlas (`atlas_page` = printed page of the Montenegrin text; the PDF page is that number + 20). P048–P064 come only from the registers above (`atlas_page` empty). `short_description_en` is written from scratch, not translated or copied; it was checked automatically for any 5-word overlap with the Atlas text (none found).
+- `protection_status`: `PDO`, `PGI`, `none`, plus `TSG` for the two guaranteed traditional specialities. `in_process` is allowed but currently unused.
+- `data/processed/origin_zones.csv`: origin zone of each of the 24 protected names, in Montenegrin as written in the specification (or the Ministry summary where the specification link is dead).
 
 ## Planned (not downloaded yet)
 

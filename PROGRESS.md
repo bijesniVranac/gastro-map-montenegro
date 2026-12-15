@@ -1,6 +1,6 @@
 # PROGRESS – Gastronomska karta Crne Gore
 
-_Ažurirano: 11. 12. 2026._
+_Ažurirano: 15. 12. 2026._
 
 **Stanje:** prompt 2 je urađen (bez CORINE) i čeka tvoju provjeru rendera. Sljedeći je prompt 3.
 
@@ -14,7 +14,7 @@ _Ažurirano: 11. 12. 2026._
 - [x] Pročitani sistemski prompt, promptovi i FAO Atlas
 - [x] `PROGRESS.md` i `SOURCES.md`
 
-- [x] Prompt 1: `data/processed/products.csv` (64 stavke: 47 iz Atlasa, 17 iz registara)
+- [x] Prompt 1: `data/processed/products.csv` (66 stavki: 49 iz Atlasa, 17 iz registara). 15. 12. dodati Jagnjetina na ražnju i Kajmak, ispravljena 3 opisa, registri ponovo provjereni (bez promjena)
 - [x] `data/processed/origin_zones.csv`: zone porijekla za 24 registrovana proizvoda (tekst iz specifikacija)
 - [x] Registri i specifikacije sačuvani u `data/raw/registar_oznaka` (ne idu na GitHub)
 
@@ -25,7 +25,7 @@ _Ažurirano: 11. 12. 2026._
 
 ## Sljedeće
 
-- [ ] Djordje: uporediti 5 proizvoda sa Atlasom
+- [x] Provjera 5 nasumičnih proizvoda sa Atlasom (Tatlije, maslinovo ulje, heljdino brašno, stelja, kastradina)
 - [ ] Djordje: pregledati render podloge
 - [ ] CORINE 2018: ponovo pokrenuti skriptu kad EEA proradi ili preuzeti ručno
 - [ ] Prompt 3: gastronomska mjesta
