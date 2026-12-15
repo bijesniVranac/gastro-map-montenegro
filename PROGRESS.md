@@ -1,8 +1,8 @@
 # PROGRESS – Gastronomska karta Crne Gore
 
-_Ažurirano: 15. 12. 2026. (prompt 4)_
+_Ažurirano: 15. 12. 2026. (prompt 6)_
 
-**Stanje:** prompt 4 je urađen i čeka tvoju provjeru regija i zona porijekla na karti. Teren je privremeno iz OSM-a jer CORINE nije dostupan. Sljedeći je prompt 5.
+**Stanje:** prompt 6 je urađen (izohrone i analiza turisti/ponuda) i čeka tvoju provjeru. Sljedeći je prompt 7 (tematske rute).
 
 ## Urađeno
 
@@ -36,8 +36,13 @@ _Ažurirano: 15. 12. 2026. (prompt 4)_
 - [x] GeoNames (ME) kao dopunski spisak sela, `data/raw/geonames`
 - [x] Prompt 5: `scripts/05_calendar.py` pravi `data/processed/calendar.csv` (90 redova: 6 proizvoda iz `season_months`, 7 sezonskih poslova, 39 festivala; svaki red ima izvor) i `output/calendar_page2.svg` + `.png` za stranu 2 karte. Na grafici je 20 ključnih festivala (`on_map=1`)
 
+- [x] Prompt 6: `scripts/06_accessibility.py` pravi mrežu puteva sa brzinama (klasa puta × krivine × nagib, trajekt Kamenari–Lepetane 15 min), slojeve `road_speeds`, `tourism_centers`, `isochrones` (30/60/90 min za 7 centara) i `municipal_tourism` u `gastro_map.gpkg`
+- [x] Monstat noćenja 2025 (preliminarno, saopštenje 27/2026): `data/processed/monstat_nights_2025.csv`, PDF u `data/raw/monstat`
+- [x] Tabele: `accessibility_by_center.csv`, `tourism_vs_supply.csv`, `places_travel_times.csv` (minuti od svakog centra do svakog mjesta, za rute u promptu 7), `accessibility_checks.csv`; metod i zaključci: `methods/accessibility.md`; renderi `output/phase6_isochrones_panels.png` i `output/phase6_budva_isochrones.png`
+
 ## Sljedeće
 
+- [ ] Djordje: provjeriti izohrone (render faze 6) i vremena u `accessibility_checks.csv`
 - [ ] Djordje: uporediti 5 proizvoda sa Atlasom
 - [ ] Djordje: pregledati render podloge
 - [ ] CORINE 2018: ponovo pokrenuti skriptu kad EEA proradi ili preuzeti ručno
@@ -52,7 +57,7 @@ _Ažurirano: 15. 12. 2026. (prompt 4)_
 | 2. Podloga i gastronomska mjesta | 2, 3 | urađeno, čeka provjeru (CORINE fali) |
 | 3. Zone porijekla i teren | 4 | urađeno, čeka provjeru (teren privremen, CORINE fali) |
 | 4. Gastronomski kalendar | 5 | urađeno, čeka provjeru |
-| 5. Dostupnost i prilike | 6 | nije počelo |
+| 5. Dostupnost i prilike | 6 | urađeno, čeka provjeru |
 | 6. Tematske rute | 7 | nije počelo |
 | 7. Karta za štampu | 8, 9 | nije počelo |
 | 8. Web aplikacija | 10 | nije počelo |
@@ -77,6 +82,8 @@ _Ažurirano: 15. 12. 2026. (prompt 4)_
 11. **Kalendar, slabi izvori:** pečenje rakije i ribarske večeri na primorju su izvedeni (crnogorski izvor sa mjesecima nije nađen, propis o lovostaju za more nije pročitan). Lovostaj ukljeve (15. 3.–31. 10.) je iz pretrage, tekst naredbe NP nije pročitan. Za 2027. nijedan datum festivala nije potvrđen; Praznik mimoze ima dva različita datuma, Petrovačka noć i Maslinijada po dva za 2026. Dani vina i ukljeve: obično decembar, ali izdanje 2026. bilo je 28. 2.–1. 3. „Miris lipe i meda“ (Cetinje) nema mjesec.
 12. **Sezona za 58 proizvoda** i dalje je prazna u `products.csv`; kalendar ih pokriva preko sezonskih poslova (katuni → sirevi i skorup, berba → vino, maslina → ulje, ukljeva), ali `season_months` nije mijenjano.
 
+13. **Dostupnost:** vremena su bez gužvi (ljeti na primorju duže), bez jednosmjernih ulica i čekanja na granici. „Provjereno“ mjesto je samo `multi_source` ili `official_source` (58 od 384), pa ponuda restorana na primorju izgleda manja nego što jeste. Monstat 2025 je preliminaran; Petnjica nema poseban podatak.
+
 ## Napomene
 
 - `products.csv`: `atlas_page` je štampana stranica crnogorskog teksta. Prazno znači da proizvod nije iz Atlasa. `TSG` je garantovano tradicionalni specijalitet (dodato uz PDO/PGI/none).
@@ -91,6 +98,7 @@ _Ažurirano: 15. 12. 2026. (prompt 4)_
 - `places.products_basis`: `stated` (izvor navodi ponudu) ili `regional_typical` (tipični proizvodi regije, jer izvor ne navodi ponudu). Vino je vezano za zaštićenu oznaku po opštini; tačno u promptu 4.
 - `calendar.csv`: `date_text` je „obično u <mjesec>“, a datum 2026. stoji samo gdje ga izvor daje. `intensity` glavno/rubno, `confidence` visoka/srednja/niska, `official_url` samo kad je nađena zvanična stranica (7 od 39).
 - `places.region` se računa iz `gastro_regions` (prompt 4).
+- `isochrones` su ugniježđene (≤30 je dio ≤60); u QGIS-u je filter `center = 'Budva'`, mijenja se u Layer Properties → Source → Query Builder.
 - Granica katastarske opštine je približna: naselje istog imena (OSM granica u HN, Baru, Budvi, Tivtu i Zeti; drugdje Thiessen ćelija oko tačke sela).
 - Na pozadinskoj karti su uključene zone Njeguškog pršuta, Pljevaljskog sira, Durmitorskog skorupa i Kolašinskog lisnatog sira; Crnogorski pršut, goveđa pršuta i stelja i vina su u legendi, ali isključeni (prevelike površine, prekrivaju regije).
 - Radno vrijeme i telefoni su samo iz izvora; prazno znači da izvor ne navodi. Dva telefona su izostavljena (nepotpuni na izvoru), dva zbog istog broja kod dva gazdinstva.

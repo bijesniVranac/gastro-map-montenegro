@@ -23,6 +23,8 @@ _Last updated: 2026-12-15. A copy is kept in `data/raw/SOURCES.md`._
 | OpenStreetMap land use from the same Geofabrik extract (landuse=vineyard/orchard/meadow, natural=grassland), settlement boundaries (admin_level 8) and katuns | Provisional product terrain while CORINE is unavailable; origin zones; katuni | ODbL 1.0, "© OpenStreetMap contributors" | 2026-12-15 |
 | Wine specifications (14) and product specifications listed above | Cadastral municipalities and villages digitised into `origin_zones` | as above | 2026-12-15 |
 
+| Statistical Office of Montenegro (MONSTAT). *Dolasci i noćenja turista, ukupno, 2025. godina*, release 27/2026, preliminary, 5 March 2026. https://monstat.org/uploads/files/TURIZAM/ukupno/2025/Dolasci%20i%20no%C4%87enja%20turista%20ukupno%202025.%20godina.pdf | Overnight stays by municipality (Table 2), `monstat_nights_2025.csv` | "Data source: Statistical Office - MONSTAT" | 2026-12-15 |
+
 ## Planned (not downloaded yet)
 
 Licences and dates will be confirmed when each source is downloaded.
@@ -30,6 +32,5 @@ Licences and dates will be confirmed when each source is downloaded.
 | Source | Planned use |
 |---|---|
 | CORINE Land Cover 2018 (EEA services returned HTTP 503 on 2026-12-11 and 2026-12-15; OSM land use is used meanwhile) | Vineyards, olive groves, orchards, pastures |
-| Monstat tourism statistics | Overnight stays by municipality |
 | OpenFreeMap | Web basemap |
 | Maki / Temaki icons | Map symbols |
