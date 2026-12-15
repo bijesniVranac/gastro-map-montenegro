@@ -24,6 +24,8 @@ _Last updated: 2026-12-15. A copy is kept in `data/raw/SOURCES.md`._
 | Wine specifications (14) and product specifications listed above | Cadastral municipalities and villages digitised into `origin_zones` | as above | 2026-12-15 |
 
 | Statistical Office of Montenegro (MONSTAT). *Dolasci i noćenja turista, ukupno, 2025. godina*, release 27/2026, preliminary, 5 March 2026. https://monstat.org/uploads/files/TURIZAM/ukupno/2025/Dolasci%20i%20no%C4%87enja%20turista%20ukupno%202025.%20godina.pdf | Overnight stays by municipality (Table 2), `monstat_nights_2025.csv` | "Data source: Statistical Office - MONSTAT" | 2026-12-15 |
+| Maki icons (Mapbox), https://github.com/mapbox/maki: `restaurant`, `farm`, `grocery`, `shop`, `star`; Temaki icons (iD editor), https://github.com/ideditor/temaki: `grapes`. Copies in `assets/icons/` (fill set to `param(fill)` so QGIS can colour them) | Place symbols on the print map (6 categories) | CC0 1.0 Universal (public domain dedication); no attribution required, credited on the map anyway | 2026-12-15 |
+| Natural Earth countries, as shipped with QGIS 3.44 (`resources/data/world_map.gpkg`) | Locator map | Public domain | 2026-12-15 |
 
 ## Planned (not downloaded yet)
 
@@ -33,4 +35,3 @@ Licences and dates will be confirmed when each source is downloaded.
 |---|---|
 | CORINE Land Cover 2018 (EEA services returned HTTP 503 on 2026-12-11 and 2026-12-15; OSM land use is used meanwhile) | Vineyards, olive groves, orchards, pastures |
 | OpenFreeMap | Web basemap |
-| Maki / Temaki icons | Map symbols |

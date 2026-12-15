@@ -40,7 +40,11 @@ _Ažurirano: 15. 12. 2026. (prompt 6)_
 - [x] Monstat noćenja 2025 (preliminarno, saopštenje 27/2026): `data/processed/monstat_nights_2025.csv`, PDF u `data/raw/monstat`
 - [x] Tabele: `accessibility_by_center.csv`, `tourism_vs_supply.csv`, `places_travel_times.csv` (minuti od svakog centra do svakog mjesta, za rute u promptu 7), `accessibility_checks.csv`; metod i zaključci: `methods/accessibility.md`; renderi `output/phase6_isochrones_panels.png` i `output/phase6_budva_isochrones.png`
 
+- [x] Prompt 8 (nacrt, čeka odobrenje, PDF nije izvezen): layout „Gastronomska karta Crne Gore – strana 1", A1 položeno, glavna karta 1:345 000, isječci A Boka i Budva (1:135 000) i B Skadarsko jezero, Crmnica i Bar (1:150 000). `scripts/08_map_symbols.py` pravi `map_symbols`, `map_symbol_leaders` i `map_labels` (grupisanje + razmicanje, 0 preklapanja), `scripts/08_layout_page1.py` pravi stilove i layout. Prazan sloj `routes` čeka prompt 7. Ikone Maki/Temaki (CC0) u `assets/icons`. Pregled `output/page1_preview.png` (120 dpi)
+
 ## Sljedeće
+
+- [ ] Djordje: pregledati `output/page1_preview.png`, odobriti izvoz PDF-a; odlučiti da li prvo prompt 7 (rute); upisati puno ime autora u footer
 
 - [ ] Djordje: provjeriti izohrone (render faze 6) i vremena u `accessibility_checks.csv`
 - [ ] Djordje: uporediti 5 proizvoda sa Atlasom
@@ -59,7 +63,7 @@ _Ažurirano: 15. 12. 2026. (prompt 6)_
 | 4. Gastronomski kalendar | 5 | urađeno, čeka provjeru |
 | 5. Dostupnost i prilike | 6 | urađeno, čeka provjeru |
 | 6. Tematske rute | 7 | nije počelo |
-| 7. Karta za štampu | 8, 9 | nije počelo |
+| 7. Karta za štampu | 8, 9 | strana 1 u nacrtu, čeka odobrenje i rute iz prompta 7 |
 | 8. Web aplikacija | 10 | nije počelo |
 | 9. GitHub Pages | 11 | nije počelo |
 | 10. README i pitch | 12 | nije počelo |
