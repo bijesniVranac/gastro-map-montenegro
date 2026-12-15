@@ -1,0 +1,67 @@
+﻿product_id,name_me,name_en,category,region,municipalities,protection_status,season_months,short_description_en,atlas_page
+P001,Crnogorska goveđa pršuta,Montenegrin beef prosciutto,cured_meat,North,Plužine; Šavnik; Žabljak; Pljevlja; Bijelo Polje; Mojkovac; Kolašin; Berane; Andrijevica; Petnjica; Rožaje; Plav; Gusinje,PDO,1; 2; 11; 12,"Lean beef that is salted, smoked over hardwood and air-cured in the cold highlands. It slices thin and keeps a firm but tender bite.",3
+P002,Crnogorski pršut,Montenegrin ham prosciutto,cured_meat,Katunska nahija and Njeguši; Skadar Lake and Crmnica; Central Montenegro,Cetinje; Nikšić; Danilovgrad; Podgorica; Bar,PGI,,"Dry-cured pork ham from the historic heartland known as Old Montenegro. Made above 500 m, and a fixture of any welcome platter.",7
+P003,Crnogorska stelja,Montenegrin dried and smoked sheep meat,cured_meat,North,Plužine; Šavnik; Žabljak; Pljevlja; Bijelo Polje; Mojkovac; Kolašin; Berane; Andrijevica; Petnjica; Rožaje; Plav; Gusinje,PDO,1; 2; 12,"Mutton from the whole carcass, salted and smoked over beech or hornbeam, then dried in mountain air. Usually ends up in a winter pot with cabbage or collard greens.",11
+P004,Njeguški pršut,Njeguši prosciutto,cured_meat,Katunska nahija and Njeguši,Cetinje,PGI,,"The country's best-known ham: sea-salted pork leg, beech-smoked and aged for most of a year. Njeguši's mix of sea and mountain air does the rest.",15
+P005,Kastradina,Dried goat and sheep meat,cured_meat,Central Montenegro; Coast and Boka,,none,,"Smoked leg of castrated ram or billy goat with a strong aroma. Once a trade good shipped to Venice, today often cooked with collard greens.",19
+P006,Mušnice,Flour sausage,cured_meat,Central Montenegro; Coast and Boka,,none,1; 2; 12,"A humble pork-casing sausage filled with corn and wheat flour and fat. Boiled or grilled, with potatoes on the side.",23
+P007,Njeguška kobasica,Njeguši sausage,cured_meat,Katunska nahija and Njeguši,Cetinje,none,,"Coarse pork sausage with garlic and pepper, given a short beech smoke and then matured for a few weeks.",27
+P008,Sudžuk,Beef sausage (sudžuk),cured_meat,North,,none,,"Garlicky dried beef sausage, traditionally bent into a horseshoe. An Ottoman-era legacy eaten in thin slices.",31
+P009,Svježe jagnjeće i ovčije meso,Fresh lamb and mutton,other,North; Central Montenegro,Tuzi,none,,"Meat from flocks raised on mountain grass and hay. The base for roasts, broths and milk-braised dishes.",35
+P010,Zatop,Seasoned offal,cured_meat,North,,none,11; 12,"A cooked, spiced mix of beef offal set in fat and then smoked. Strong in flavour, so a small portion goes a long way.",39
+P011,Pljevaljski sir,Pljevlja cheese,cheese,North,Pljevlja,PDO,,"Soft, full-fat white cheese ripened in brine. A signature of the Pljevlja highlands.",45
+P012,Kolašinski lisnati sir,Kolašin layered cheese,cheese,North,Kolašin; Mojkovac,PDO,,"Cow's milk cheese that pulls apart into thin sheets, mild and slightly tangy. It also melts well into hot corn dishes.",49
+P013,Njeguški sir,Njeguši cheese,cheese,Katunska nahija and Njeguši,Cetinje,none,,"Semi-hard sheep's cheese with a golden rind, sometimes kept in olive oil. Pairs naturally with ham and red wine.",53
+P014,Prljo sir,Prljo cheese,cheese,North,Plužine; Žabljak; Šavnik,none,,"Hard, crumbly skimmed-milk cheese from Piva, aged for about a year inside an animal skin. Think of it as a local grating cheese.",57
+P015,Durmitorski skorup,Durmitor skorup (aged kajmak),cheese,North,Žabljak; Plužine; Šavnik,PDO,,"Rich matured milk cream, somewhere between butter and cheese. The version aged in sheepskin is the most prized.",61
+P016,Heljdino brašno,Buckwheat flour,other,North,,none,,"Gluten-free flour milled from an old local buckwheat variety. Used for breads, pies and porridges.",67
+P017,Sušena ukljeva,Dried Skadar Lake bleak,fish_seafood,Skadar Lake and Crmnica,,none,,"Small lake fish, salted and dried over a gentle fire until golden. A classic snack with local wine.",73
+P018,Dimljeni krap,Smoked carp,fish_seafood,Skadar Lake and Crmnica,Bar; Cetinje,none,,"Skadar Lake carp cured in salt and smoked for days. Virpazar and Rijeka Crnojevića are the places to try it, ideally marinated.",77
+P019,Crnogorsko maslinovo ulje,Montenegrin olive oil,olive_oil,Coast and Boka,Herceg Novi; Kotor; Tivat; Budva; Bar; Ulcinj,none,,"Cold-pressed coastal oil made mostly from the Žutica olive, the dominant local variety around Bar and Ulcinj. Some trees on this coast are around 2,000 years old.",83
+P020,Crnogorski med,Montenegrin honey,honey,All Montenegro,all,none,,"Mostly multi-floral honey, from Mediterranean scrub up to alpine meadows. Local names such as Cetinje or Crmnica honey point to where it comes from.",89
+P021,Kačamak,Kačamak (potato and corn porridge),dish,North; Central Montenegro,,none,,"Potato and cornmeal pounded into a thick mash and finished with cheese and kajmak. Filling mountain food, best with cold yoghurt.",95
+P022,Kuvani raštan,Collard green stew (raštan),dish,Central Montenegro,Cetinje; Podgorica,none,1; 2; 12,"Slow-cooked leafy greens with smoked meat, a typical winter lunch around Cetinje and Podgorica.",99
+P023,Cicvara,Cicvara (corn porridge with kajmak),dish,North; Central Montenegro,,none,,"Cornmeal stirred into melted kajmak until smooth and glossy. Simple ingredients, but it takes skill.",103
+P024,Priganice,Fried dough balls (priganice),dish,All Montenegro,all,none,,"Small fried dough puffs offered to guests, with honey or jam on the sweet side and cheese on the savoury one.",107
+P025,Tarhana,Tarhana (dried dough pasta),dish,Coast and Boka,Ulcinj,none,,"Sun-dried crumbs of yoghurt dough from Ulcinj, fried in olive oil and served with meat.",111
+P026,Jagnjetina ispod sača,Lamb under the bell,dish,North,,none,,Lamb and potatoes roasted in an earthenware dish under an ember-covered iron lid. Juicy and smoky.,115
+P027,Jagnjetina u mlijeku,Lamb in milk,dish,North,,none,,Lamb shoulder simmered gently in milk with vegetables and herbs. A celebration dish of the highlands.,115
+P028,Riblja čorba,Lake fish soup,dish,Skadar Lake and Crmnica,,none,,Fish broth served in homes and taverns around Skadar Lake.,119
+P029,Krap sa suvim šljivama,Carp with prunes,dish,Skadar Lake and Crmnica,,none,,Lake carp paired with dried plums for a sweet and savoury contrast.,119
+P030,Pastrmka na podgorički način,Podgorica-style trout,dish,Central Montenegro; Skadar Lake and Crmnica,Podgorica,none,,Fried trout layered with garlic and lightly salted yoghurt. It began as a way to keep fish through hot summers.,119
+P031,Jegulja na žaru ili ispod sača,Grilled or bell-roasted eel,dish,Skadar Lake and Crmnica,,none,,Rich Skadar Lake eel cooked on the grill or under the iron bell.,119
+P032,Jegulja sa pirinčem i suvim šljivama,Eel with rice and prunes,dish,Skadar Lake and Crmnica,,none,1; 2; 12,Eel baked on rice with dried plums that cut through the richness. Most popular in winter.,119
+P033,Patišpanj,Patišpanj (sponge cake),bakery,All Montenegro,all,none,,"A plain sponge made with just eggs, sugar and flour. The old standby for family celebrations.",123
+P034,Gurabije,Gurabije (shortbread),bakery,All Montenegro,all,none,,"Long-keeping shortbread biscuits, at times topped with a walnut or a sugar cube.",123
+P035,Hačalija,Hačalija (syrup-soaked walnut biscuits),bakery,North,Plav,none,,"Walnut-topped butter biscuits steeped in syrup, a speciality of Plav.",123
+P036,Torotan,Torotan cheese,cheese,North,,none,,"A lean, hard mountain cheese from skimmed milk, a relative of prljo.",57
+P037,Mrvljeni sir,Crumbled cheese,cheese,North,,none,,"A lean, crumbly mountain cheese from skimmed milk, a relative of prljo.",57
+P038,Čukan,Čukan cheese,cheese,North,,none,,"A lean, hard mountain cheese from skimmed milk, a relative of prljo.",57
+P039,Popara,Popara (bread and cheese mash),dish,North,,none,,"A homely hot dish of soaked bread, enriched with layered cheese.",49
+P040,Baklava,Baklava,bakery,All Montenegro,all,none,,"Nut-filled pastry in thick syrup, part of the Ottoman legacy.",123
+P041,Halva,Halva,bakery,All Montenegro,all,none,,Dense sweet of Ottoman origin.,123
+P042,Urmašice,Urmašice,bakery,All Montenegro,all,none,,Syrup-soaked dough sweets of Ottoman origin.,123
+P043,Kadaif,Kadaif,bakery,All Montenegro,all,none,,"Shredded pastry in syrup, part of the Ottoman legacy.",123
+P044,Ašure,Ashure (sweet grain pudding),bakery,All Montenegro,all,none,,Sweet grain pudding of Ottoman origin.,123
+P045,Tufahije,Tufahije (stuffed apples),bakery,All Montenegro,all,none,,"Poached apples with a nut filling, part of the Ottoman legacy.",123
+P046,Tulumbe,Tulumbe,bakery,All Montenegro,all,none,,"Fried dough fingers in syrup, part of the Ottoman legacy.",123
+P047,Tatlije,Tatlije,bakery,All Montenegro,all,none,,Syrup-soaked sweets of Ottoman origin.,124
+P048,Vino Crmnica,Crmnica wine,wine,Skadar Lake and Crmnica,Bar,PDO,,"Wine from stone terraces above Skadar Lake, the historic home of the Vranac and Kratošija grapes. Full, dark reds dominate.",
+P049,Vino Podgorički subregion,Podgorica subregion wine,wine,Central Montenegro,Podgorica; Tuzi; Zeta,PDO,,"Wine from the country's largest vineyard area, around Podgorica. Ranges from Vranac reds to whites, rosés and sparkling.",
+P050,Vino Ulcinjski subregion,Ulcinj subregion wine,wine,Coast and Boka,Ulcinj,PDO,,"Wine from the country's southernmost coastal vineyards, with warm-climate reds as the main style.",
+P051,Vino Crnogorski basen Skadarskog jezera,Montenegrin Skadar Lake basin wine,wine,Skadar Lake and Crmnica; Central Montenegro; Katunska nahija and Njeguši,Podgorica; Danilovgrad; Bar; Nikšić; Cetinje; Kolašin; Tuzi; Zeta,PGI,,Regional label covering seven inland wine subregions around Skadar Lake.,
+P052,Vino Nudo,Nudo wine,wine,Central Montenegro,Nikšić,PDO,,"Wine from a tiny, isolated valley in the far west, where Žilavka is the lead grape.",
+P053,Vino Boka kotorska,Boka Kotorska wine,wine,Coast and Boka,Herceg Novi; Kotor; Tivat,PDO,,Wine from small vineyards around the Bay of Kotor.,
+P054,Vino Crnogorsko primorje,Montenegrin coast wine,wine,Coast and Boka,Herceg Novi; Kotor; Tivat; Budva; Bar; Ulcinj,PGI,,Regional label for wines from along the whole Montenegrin coast.,
+P055,Vino Katunska nahija,Katunska nahija wine,wine,Katunska nahija and Njeguši,Podgorica; Danilovgrad; Nikšić,PDO,,"Wine from small karst vineyards between Podgorica, Danilovgrad and Nikšić.",
+P056,Vino Bjelopavlići,Bjelopavlići wine,wine,Central Montenegro,Danilovgrad; Nikšić,PDO,,Wine from the Zeta river plain between Danilovgrad and Nikšić.,
+P057,Vino Riječka nahija,Riječka nahija wine,wine,Skadar Lake and Crmnica,Cetinje,PDO,,"Wine from the hills around Rijeka Crnojevića, on the north-western side of Skadar Lake.",
+P058,Vino Piperi,Piperi wine,wine,Central Montenegro,Podgorica,PDO,,"Cool-climate wine from high vineyards north of Podgorica, mostly above 500 m.",
+P059,Vino Kuči,Kuči wine,wine,Central Montenegro,Podgorica,PDO,,Wine from scattered vineyard pockets in the Kuči hills near Podgorica.,
+P060,Vino Budvansko-barski subregion,Budva-Bar subregion wine,wine,Coast and Boka,Budva; Bar,PDO,,Powerful coastal reds and fresh rosés from the hills between Budva and Bar.,
+P061,Vino Jadransko zaleđe,Adriatic hinterland wine,wine,Coast and Boka,Herceg Novi; Kotor; Tivat; Budva; Bar,PDO,,Wine from high vineyard pockets behind the coast.,
+P062,Institutova lozova rakija,Institute grape brandy,spirits,Central Montenegro,Podgorica,PGI,,Grape brandy from the university vineyards in Lješkopolje near Podgorica. Also made in a Muscat version.,
+P063,Bamija na ulcinjski način,Ulcinj-style okra,dish,Coast and Boka,Ulcinj,TSG,,Ulcinj's traditional way of cooking okra.,
+P064,Peraška torta,Perast cake,bakery,Coast and Boka,Kotor,TSG,,The celebrated cake of Perast in the Bay of Kotor.,
+P065,Jagnjetina na ražnju,Spit-roasted lamb,dish,North,,none,,Whole young lamb turned slowly over an open fire. Traditionally kept for feast days and honoured guests.,115
+P066,Kajmak,Kajmak (clotted milk cream),cheese,North; Central Montenegro,,none,,Salted cream skimmed from heated milk and left to mature in wooden tubs. A staple topping and the key fat in kačamak and cicvara.,61

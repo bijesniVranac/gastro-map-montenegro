@@ -1,0 +1,33 @@
+﻿route_no,route_me,seq,stop_kind,place_id,name,settlement,drive_from_prev_min,visit_min,taste_me,taste_en,call_ahead,verification,check,phone,opening_hours,source_url
+1,Crmnička vinska ruta,0,start,,Bar,Bar,0,0,polazište,start,,,,,,
+1,Crmnička vinska ruta,1,winery,PL0368,Garnet,Virpazar,33,75,"vranac i kratošija, Vino Crmnica (ZOP)","Vranac and Kratošija, Crmnica wine (PDO)",najavite posjetu / call ahead,multi_source,,,Mo-Su 12:00-19:00,https://lusticabay.com/for-the-love-of-wine/
+1,Crmnička vinska ruta,2,winery,PL0369,Kalimut,Boljevići,18,75,vino Crmnica (ZOP),Crmnica wine (PDO),najavite posjetu / call ahead,unverified,provjeriti,,,https://www.openstreetmap.org/node/13767460802
+1,Crmnička vinska ruta,3,winery,PL0370,Vinarija Kopitović,Donji Brčeli,19,75,"vino Crmnica (ZOP), degustacija u podrumu","Crmnica wine (PDO), cellar tasting",najavite posjetu / call ahead,multi_source,,+382 67 212 044,,https://montenegro.travel/en/explore-montenegro/food-wine/wine-roads
+1,Crmnička vinska ruta,4,winery,PL0366,Buk,Bukovik,9,75,vino Crmnica (ZOP),Crmnica wine (PDO),najavite posjetu / call ahead,multi_source,,,,https://lusticabay.com/for-the-love-of-wine/
+1,Crmnička vinska ruta,5,end,,Bar,Bar,31,0,povratak,return,,,,,,
+2,Njeguši – Cetinje,0,start,,Kotor,Kotor,0,0,polazište,start,,,,,,
+2,Njeguši – Cetinje,1,restaurant,PL0177,Konoba Njeguška sijela,Vrpolje,47,75,"ručak: pršut, sir, kačamak (ponuda iz OSM-a, provjeriti)","lunch: prosciutto, cheese, kačamak (offer from OSM, to be checked)",najavite posjetu / call ahead,unverified,provjeriti,+382 67 527 346,,https://www.openstreetmap.org/node/5808540353
+2,Njeguši – Cetinje,2,village,,Njeguši,Njeguši,2,45,Njeguški pršut (ZGO) i Njeguški sir u selu; proizvođači još nijesu u bazi,Njeguški pršut (PGI) and Njeguši cheese in the village; producers not yet in the data,,settlement,,,,
+2,Njeguši – Cetinje,3,winery,PL0374,Vinarija Rakčević,Rijeka Crnojevića,49,75,vino Riječka nahija (ZOP),Riječka nahija wine (PDO),najavite posjetu / call ahead,official_source,,,,https://www.cetinje.travel/gastroroutes
+2,Njeguši – Cetinje,4,village,,Cetinje,Cetinje,30,45,prijestonica; festival „Miris lipe i meda“ (crnogorski med),old royal capital; 'Scent of linden and honey' festival (Montenegrin honey),,settlement,,,,
+2,Njeguši – Cetinje,5,end,,Kotor,Kotor,55,0,povratak,return,,,,,,
+3,Sjeverna sirarska ruta,0,start,,Žabljak,Žabljak,0,0,polazište,start,,,,,,
+3,Sjeverna sirarska ruta,1,farm,PL0038,Domaćinstvo Šarović,Virak,9,60,"Durmitorski skorup (ZOP), sir, kajmak","Durmitor skorup (PDO), cheese, kajmak",najavite posjetu / call ahead,official_source,,+382 69 494 601,,https://montegastro.me/gastro-ruta/domacinstvo-sarovic/
+3,Sjeverna sirarska ruta,2,farm,PL0037,Domaćinstvo Stevović,Tmajevci,11,60,prljo sir,prljo cheese,najavite posjetu / call ahead,multi_source,,+382 69 171 764,,https://montegastro.me/gastro-ruta/domacinstvo-stevovic/
+3,Sjeverna sirarska ruta,3,farm,PL0032,Domaćinstvo Popović,Hoćevina,89,60,Pljevaljski sir (ZOP),Pljevlja cheese (PDO),najavite posjetu / call ahead,multi_source,,+382 68 883 181,,https://montegastro.me/gastro-ruta/domacinstvo-popovic/
+3,Sjeverna sirarska ruta,4,farm,PL0033,Domaćinstvo Ćirović,Odžak,40,60,Pljevaljski sir (ZOP),Pljevlja cheese (PDO),najavite posjetu / call ahead,official_source,,+382 67 814 375,,https://montegastro.me/gastro-ruta/domacinstvo-cirovic/
+3,Sjeverna sirarska ruta,5,farm,PL0036,Domaćinstvo Kaljević,Podgora,64,60,"Durmitorski skorup (ZOP), sir","Durmitor skorup (PDO), cheese",najavite posjetu / call ahead,official_source,,+382 69 264 201,,https://montegastro.me/gastro-ruta/domacinstvo-kaljevic/
+3,Sjeverna sirarska ruta,6,end,,Žabljak,Žabljak,15,0,povratak,return,,,,,,
+4,Boka: plodovi mora i ulje,0,start,,Kotor,Kotor,0,0,polazište,start,,,,,,
+4,Boka: plodovi mora i ulje,1,market,PL0063,Gradska pijaca - Markat,Kotor,0,40,"jutarnja pijaca: riba, maslinovo ulje, sir (ponudu provjeriti)","morning market: fish, olive oil, cheese (offer to be checked)",,unverified,provjeriti,,08:00-17:00,https://www.openstreetmap.org/way/146404591
+4,Boka: plodovi mora i ulje,2,winery,PL0377,Storia di Pietra,Mirac,30,75,vino Boka kotorska (ZOP),Bay of Kotor wine (PDO),najavite posjetu / call ahead,multi_source,,+38269301303,Tue–Sun 12:00–22:00,https://www.winetourism.com/winery/storia-di-pietra/
+4,Boka: plodovi mora i ulje,3,restaurant,PL0238,Konoba Ribar,Kostanjica,57,75,"riba (OSM, provjeriti)","fish (OSM, to be checked)",najavite posjetu / call ahead,unverified,provjeriti,,Mo-Su 11:00-00:00,https://www.openstreetmap.org/node/4983711622
+4,Boka: plodovi mora i ulje,4,restaurant,PL0237,Konoba Portun,Dobrota,27,75,"riba i plodovi mora (OSM, provjeriti)","fish and seafood (OSM, to be checked)",najavite posjetu / call ahead,unverified,provjeriti,+382 68 086 101,Mo-Sa 08:00-24:00,https://www.openstreetmap.org/node/4335109493
+4,Boka: plodovi mora i ulje,5,end,,Kotor,Kotor,5,0,povratak,return,,,,,,
+5,Vina oko Podgorice,0,start,,Podgorica,Podgorica,0,0,polazište,start,,,,,,
+5,Vina oko Podgorice,1,winery,PL0380,Vinarija Krgović – Arhonto,Rogami,8,75,"porodična vinarija, Podgorički subregion (ZOP)","family winery, Podgorica subregion (PDO)",najavite posjetu / call ahead,multi_source,,,,https://podgorica.travel/en/vinarija-krgovic-copy/
+5,Vina oko Podgorice,2,winery,PL0381,Vinarija Mola,Rogami,0,75,"porodična vinarija, Podgorički subregion (ZOP)","family winery, Podgorica subregion (PDO)",najavite posjetu / call ahead,multi_source,,+382 67 867 691,,https://podgorica.travel/en/mola-winery/
+5,Vina oko Podgorice,3,winery,PL0382,Vinarija Vukićević,Beri,23,75,"porodična vinarija, Podgorički subregion (ZOP)","family winery, Podgorica subregion (PDO)",najavite posjetu / call ahead,multi_source,,+382 67 254 115,Mon–Sun 09:00–18:00,https://podgorica.travel/en/vinarija-vukicevic-copy/
+5,Vina oko Podgorice,4,farm,PL0035,Domaćinstvo Miranović,Balabani,26,60,"priganice, med, domaće vino","priganice, honey, home wine",najavite posjetu / call ahead,official_source,,+382 67 392 545,,https://montegastro.me/gastro-ruta/domacinstvo-miranovic/
+5,Vina oko Podgorice,5,winery,PL0384,13. Jul Plantaže – podrum Šipčanik,Šipčanik,16,75,"Plantaže, podrum Šipčanik: vranac, Podgorički subregion (ZOP)","Plantaže, Šipčanik cellar: Vranac, Podgorica subregion (PDO)",najavite posjetu / call ahead,multi_source,,,Mon–Sun 09:00–16:00,https://montenegro.travel/en/explore-montenegro/food-wine/wine-roads
+5,Vina oko Podgorice,6,end,,Podgorica,Podgorica,12,0,povratak,return,,,,,,

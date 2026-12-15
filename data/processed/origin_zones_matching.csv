@@ -1,0 +1,929 @@
+product_id,municipality,listed_name,matched_as
+P004,Cetinje,Dugi Do,thiessen:Dugi Do
+P004,Cetinje,Erakovići,thiessen:Erakovići
+P004,Cetinje,Raićevići,thiessen:Raičevići
+P004,Cetinje,Kopito,thiessen:Kopito
+P004,Cetinje,Vrba,thiessen:Vrba
+P004,Kotor,Mali Zalazi,thiessen:Mali Zalazi
+P004,Kotor,Velji Zalazi,thiessen:Velji Zalazi
+P004,Kotor,Zalazi,"all of: Velji Zalazi, Mali Zalazi"
+P004,Cetinje,Žanjev Do,thiessen:Žanjev Do
+P004,Kotor,Mirac,thiessen:Mirac
+P004,Cetinje,Majstori,thiessen:Majstori
+P004,Cetinje,Bukovica,thiessen:Bukovica
+P004,Cetinje,Podi,not found (homonym thiessen:Podi is > 12 km from Njeguši)
+P004,Cetinje,Velji Kraj,thiessen:Velji Kraj
+P004,Kotor,Čavori,thiessen:Čavori
+P004,Cetinje,Krstac,thiessen:Krstac
+P004,Cetinje,Njeguši,thiessen:Njeguši
+P002,Cetinje, Bajice,thiessen:Bajice
+P002,,Baloča ili Baloče,not found
+P002,Cetinje,Barjamovica,thiessen:Barjamovica
+P002,Podgorica,Beri,thiessen:Beri
+P002,Cetinje,Bijele Poljane,thiessen:Bijele Poljane
+P002,Cetinje,Bjeloši,thiessen:Bjeloši
+P002,Cetinje,Bobija,thiessen:Bobija
+P002,Nikšić,Bogmilovići,thiessen:Bogmilovići
+P002,Cetinje,Boguti,thiessen:Boguti
+P002,Cetinje,Bokovo,thiessen:Bokovo
+P002,Bar,Boljevići,osm_boundary:Boljevići
+P002,Bar,Braćeni,osm_boundary:Braćeni
+P002,Bar,Brijege,osm_boundary:Brijege
+P002,Cetinje,Bukovik,thiessen:Bukovik
+P002,,Buronje,not found
+P002,Cetinje,Ceklin,thiessen:Ceklin
+P002,Nikšić,Cerovo,thiessen:Cerovo
+P002,Cetinje,Cetinje,thiessen:Cetinje
+P002,Podgorica,Crvena Paprat,thiessen:Crvena Paprat
+P002,Podgorica,Ćepetići,thiessen:Ćepetići
+P002,Cetinje,Češljari,thiessen:Češljari
+P002,Cetinje,Čukovići,thiessen:Čukovići
+P002,Podgorica,Ćava ili Ćafa,thiessen:Ćafa
+P002,Cetinje,Dide,thiessen:Dide
+P002,Cetinje,Do,"all of: Velji Do, Mali do, Gornji do"
+P002,Cetinje,Dobrsko Selo,thiessen:Dobrsko selo
+P002,Cetinje,Dobrska Župa,thiessen:Dobrska Župa
+P002,Cetinje,Dodoši,thiessen:Dodoši
+P002,Bar,Donji Brčeli,osm_boundary:Donji Brčeli
+P002,Cetinje,Donji Kraj (Cetinje),thiessen:Donji Kraj
+P002,Cetinje,Donji kraj (Pleme Ozrinići),thiessen:Donji Kraj
+P002,Cetinje,Dolovi,thiessen:Dolovi
+P002,Cetinje,Dragomi-Do,thiessen:Dragomi Do
+P002,Podgorica,Draževina,thiessen:Draževina
+P002,Nikšić,Drenovštica,thiessen:Drenovštica
+P002,Cetinje,Drušići,thiessen:Drušići
+P002,Cetinje,Dub,thiessen:Dub
+P002,,Dubova,not found
+P002,Cetinje,Dubovik,thiessen:Dubovik
+P002,Cetinje,Dugi Do,thiessen:Dugi Do
+P002,Cetinje,Dujeva,thiessen:Dujeva
+P002,Bar,Dupilo,osm_boundary:Dupilo
+P002,Cetinje,Đalci,thiessen:Đalci
+P002,,Đeđeza,not found
+P002,Cetinje,Đinovići,thiessen:Đinovići
+P002,Danilovgrad,Đuričkovići,thiessen:Đuričkovići
+P002,Podgorica,Farmaci ili Varmaci,thiessen:Farmaci
+P002,,Gađe,not found
+P002,Cetinje,Gluhi Do,thiessen:Gluhi Do
+P002,,Gnjevin Do,not found
+P002,Bar,Godinje,osm_boundary:Godinje
+P002,Cetinje,Gornič,thiessen:Gornić
+P002,Podgorica,Gornja Draževina,thiessen:Gornja Draževina
+P002,Cetinje,Gornja Zaljut,thiessen:Gornja Zaljut
+P002,Bar,Gornji Brčeli,osm_boundary:Gornji Brčeli
+P002,,Gornji Kokoti sa Lekićima,not found
+P002,Podgorica,Gradac,thiessen:Gradac
+P002,Cetinje,Građani,thiessen:Građani
+P002,,Grepca,not found
+P002,Cetinje,Humci,thiessen:Humci
+P002,Cetinje,Izvori,thiessen:Izvori
+P002,Cetinje,Jabuka,thiessen:Jabuka
+P002,Cetinje,Jankovići,thiessen:Jankovići
+P002,Cetinje,Jezer,thiessen:Jezer
+P002,,Kčevo (Čevo),not found
+P002,Cetinje,Kobilji Do,thiessen:Kobilji Do
+P002,Bar,Komarno,osm_boundary:Komarno
+P002,Podgorica,Kornet,thiessen:Kornet
+P002,Cetinje,Kosijeri,thiessen:Kosijeri
+P002,Cetinje,Krajnji do ili Pod-Bukovicu,thiessen:Krajnji Do
+P002,Podgorica,Kruse,thiessen:Kruse
+P002,Cetinje,Kruševica (pleme Utrg),thiessen:Kruševica
+P002,,Kruševice,not found
+P002,Cetinje,Kućišta,thiessen:Kućišta
+P002,Cetinje,Lastva,thiessen:Lastva
+P002,Cetinje,Lipa,thiessen:Lipa
+P002,,Lješev Stup,not found
+P002,Bar,Mačuge,osm_boundary:Mačuge
+P002,Cetinje,Mali Bostur,thiessen:Mali Bostur
+P002,Cetinje,Malošin Do,thiessen:Malošin Do
+P002,Cetinje,Meterizi,thiessen:Meterizi
+P002,,Mijogost,not found
+P002,,Milate Bandićske,not found
+P002,,Milate „Komanske,not found
+P002,Cetinje,Mikulići,thiessen:Mikulići
+P002,Cetinje,Milijevići,thiessen:Milijevići
+P002,Nikšić,Milojevići,thiessen:Milojevići
+P002,,Mokanje,not found
+P002,Danilovgrad,Mugošina livada ili Livada,thiessen:Mugošina livada
+P002,Cetinje,Mužovići,thiessen:Mužovići
+P002,Cetinje,Njive,thiessen:Njive
+P002,Cetinje,Očinići,thiessen:Očinići
+P002,Bar,Orahovo,osm_boundary:Orahovo
+P002,,Ora'ovica,not found
+P002,Podgorica,Orasi,thiessen:Orasi
+P002,Cetinje,Osoje,thiessen:Osoje
+P002,Cetinje,Ožegovice,thiessen:Ožegovice
+P002,Bar,Ovtočići ili Optočići,osm_boundary:Ovtočići
+P002,,Papratnica,not found
+P002,Podgorica,Parci,thiessen:Parci
+P002,Cetinje,Petrov Do,thiessen:Petrov Do
+P002,Cetinje,Podbukovica,thiessen:Podbukovica
+P002,,Podnopoljine ili Podnopolje,not found
+P002,,Poljane (sa Sedlom),not found
+P002,Bar,Popratnica,osm_boundary:Popratnica
+P002,Cetinje,Poseljani,thiessen:Poseljani
+P002,,Povija,not found
+P002,Cetinje,Prediš,thiessen:Prediš
+P002,Cetinje,Prekornica,thiessen:Prekornica
+P002,Cetinje,Prentin Do ili Prentin Do,thiessen:Prentin Do
+P002,Cetinje,Prevlaka,thiessen:Prevlaka
+P002,Cetinje,Prisoje,thiessen:Prisoje
+P002,Podgorica,Progonovići,thiessen:Progonovići
+P002,,Prvopoljina ili Prvopolje,not found
+P002,Podgorica,Releza,thiessen:Releza
+P002,Cetinje,Resna,thiessen:Resna
+P002,,Riječka okolina,not found
+P002,Cetinje,Rijeka Crnojevića,thiessen:Rijeka Crnojevića
+P002,Cetinje,Rokoči,thiessen:Rokoči
+P002,Cetinje,Rovine,thiessen:Rovine
+P002,Cetinje,Rvaši,thiessen:Rvaši
+P002,Cetinje,Ržani Do,thiessen:Ržani Do
+P002,Cetinje,Selišta,thiessen:Selišta
+P002,Cetinje,Smokovci,thiessen:Smokovci
+P002,Bar,Sotonići,osm_boundary:Sotonići
+P002,,Stanisaljići,not found
+P002,Cetinje,Strugari,thiessen:Strugari
+P002,Danilovgrad,Stubica,thiessen:Stubica
+P002,Cetinje,Šišojevići ili Šišovići,thiessen:Šišovići
+P002,Podgorica,Šteke ili Šteci,thiessen:Šteci
+P002,Cetinje,Štitari,thiessen:Štitari
+P002,Cetinje,Tomiči (Pleme Bjelice),thiessen:Tomići
+P002,Cetinje,Tomići (Pleme Brčeli),thiessen:Tomići
+P002,Cetinje,Trešnjevo,thiessen:Trešnjevo
+P002,Cetinje,Trnjine,thiessen:Trnjine
+P002,Bar,Trnovo,osm_boundary:Trnovo
+P002,Cetinje,Ubli,thiessen:Ubli
+P002,Cetinje,Ublice,thiessen:Ublice
+P002,,Ugne (Ugnji),not found
+P002,Cetinje,Ulići,thiessen:Ulići
+P002,Bar,Utrg,osm_boundary:Utrg
+P002,Cetinje,Velestovo,thiessen:Veleštovo
+P002,Cetinje,Velji Bostur,thiessen:Velji Bostur
+P002,Cetinje,Vignjevići,thiessen:Vignjevići
+P002,,Vir,not found
+P002,,Vitasovići,not found
+P002,Cetinje,Vojkovići,thiessen:Vojkovići
+P002,Podgorica,Vranjina,osm_boundary:Vranjina (opština Zeta)
+P002,Cetinje,Vrela,thiessen:Vrela
+P002,,Vrljerog,not found
+P002,Cetinje,Vuči Do,thiessen:Vuči Do
+P002,Cetinje,Začir,thiessen:Začir
+P002,Cetinje,Zagora,thiessen:Zagora
+P002,Danilovgrad,Zagorak,thiessen:Zagorak
+P002,Danilovgrad,Zagreda,thiessen:Zagreda
+P002,Cetinje,Zaljut,"all of: Gornja Zaljut, Donja Zaljut"
+P002,,Zeleni Dolovi,not found
+P002,Cetinje,Žabljak (Crnojevića),thiessen:Žabljak
+P002,,Župa Bandićska,not found
+P002,,Župa Bezdanska,not found
+P002,,Župa Gradačka,not found
+P048,Bar,Arbnež,osm_boundary:Arbnež
+P048,Bar,Limljani,osm_boundary:Limljani
+P048,Bar,Bobovište,osm_boundary:Bobovište
+P048,Bar,Livari,osm_boundary:Livari
+P048,Bar,Boljevići,osm_boundary:Boljevići
+P048,Bar,Martići,osm_boundary:Martići
+P048,Bar,Braćeni,osm_boundary:Braćeni
+P048,Bar,Orahovo,osm_boundary:Orahovo
+P048,Bar,Brčeli,"all of: Donji Brčeli, Gornji Brčeli"
+P048,Bar,Ostros,geonames_ppll 'Ostros' in osm_boundary:Veliki Ostros
+P048,Bar,Brijege,osm_boundary:Brijege
+P048,Bar,Ovtočići,osm_boundary:Ovtočići
+P048,Bar,Bukovik,osm_boundary:Bukovik
+P048,Bar,Pinčići,village 'Pinčići' in osm_boundary:Piničići
+P048,Bar,Ckla,osm_boundary:Ckla
+P048,Bar,Popratnice,geonames_ppl 'Popratnice' in osm_boundary:Popratnica
+P048,Bar,Dedići,osm_boundary:Dedići
+P048,Bar,Seoca,osm_boundary:Seoca
+P048,Bar,Donji Murići,osm_boundary:Donji Murići
+P048,Bar,Sotonići,osm_boundary:Sotonići
+P048,Bar,Dupilo,osm_boundary:Dupilo
+P048,Bar,Tejani,osm_boundary:Tejani
+P048,Bar,Gluhi Do,osm_boundary:Gluhi Do
+P048,Bar,Godinje,osm_boundary:Godinje
+P048,Bar,Tomići,osm_boundary:Tomići
+P048,Bar,Trnovo,osm_boundary:Trnovo
+P048,Bar,Komarno,osm_boundary:Komarno
+P048,Bar,Utrg,osm_boundary:Utrg
+P048,Bar,Koštanjica,osm_boundary:Koštanjica
+P048,Bar,Virpazar,osm_boundary:Virpazar
+P048,Bar,Krnjice,osm_boundary:Krnjice
+P049,Podgorica,Beri,thiessen:Beri
+P049,Podgorica,Bijelo Polje,osm_boundary:Bijelo Polje (opština Zeta)
+P049,Podgorica,Bioče,thiessen:Bioče
+P049,Podgorica,Blizna,thiessen:Blizna
+P049,Podgorica,Brežine,thiessen:Brežine
+P049,Podgorica,Budza,thiessen:Budža (opština Tuzi)
+P049,Podgorica,Buronje,not found
+P049,Podgorica,Cerovica,not found
+P049,Podgorica,Cijevna,thiessen:Cijevna (opština Tuzi)
+P049,Podgorica,Crnci,thiessen:Crnci
+P049,Podgorica,Cvilin,thiessen:Cvilin
+P049,Podgorica,Dajbabe,thiessen:Dajbabe
+P049,Podgorica,Dinoša,thiessen:Dinoša (opština Tuzi)
+P049,Podgorica,Doljani,thiessen:Doljani
+P049,Podgorica,Donja Gorica,thiessen:Donja Gorica
+P049,Podgorica,Donji Kokoti,thiessen:Donji Kokoti
+P049,Podgorica,Donji Zatrijebač,base name: thiessen:Zatrijebač (opština Tuzi)
+P049,Podgorica,Draževina,thiessen:Draževina
+P049,Podgorica,Đurkovići,thiessen:Đurkovići
+P049,Podgorica,Farmaci,thiessen:Farmaci
+P049,Podgorica,Fundaci,not found
+P049,Podgorica,Goljemadi,thiessen:Goljemadi
+P049,Podgorica,Golubovci,osm_boundary:Golubovci (opština Zeta)
+P049,Podgorica,Gornji Zatrijebač,base name: thiessen:Zatrijebač (opština Tuzi)
+P049,Podgorica,Gostilj,osm_boundary:Gostilj (opština Zeta)
+P049,Podgorica,Gradac,thiessen:Gradac
+P049,Podgorica,Grbavci,thiessen:Grbavci
+P049,Podgorica,Gruda,not found
+P049,Podgorica,Hoti,not found
+P049,Podgorica,Klopot,thiessen:Klopot
+P049,Podgorica,Liješnje,thiessen:Liješnje
+P049,Podgorica,Lutovo,thiessen:Lutovo
+P049,Podgorica,Mahala,osm_boundary:Mahala (opština Zeta)
+P049,Podgorica,Masline,thiessen:Masline
+P049,Podgorica,Mataguži,osm_boundary:Mataguži (opština Zeta)
+P049,Podgorica,Mrke,"all of: Donje Mrke, Gornje Mrke"
+P049,Podgorica,Prelev Brijeg,not found
+P049,Podgorica,Podgorica,thiessen:Podgorica
+P049,Podgorica,Progonovići,thiessen:Progonovići
+P049,Podgorica,Radeća,thiessen:Radeća
+P049,Podgorica,Rijeka,not found
+P049,Podgorica,Rogami,all of: Gornji Rogami
+P049,Podgorica,Stanjevića Rupa,not found
+P049,Podgorica,Stari Trabojin,not found
+P049,Podgorica,Tološi,thiessen:Tološi
+P049,Podgorica,Trmanje,thiessen:Trmanje
+P049,Podgorica,Ubli,thiessen:Ubli
+P049,Podgorica,Velje Brdo,thiessen:Velje Brdo
+P049,Podgorica,Vranj,thiessen:Vranj
+P049,Podgorica,Vranjina,osm_boundary:Vranjina (opština Zeta)
+P049,Podgorica,Vrbica,"all of: Gornja Vrbica, Donja Vrbica"
+P049,Podgorica,Vuksanlekići,thiessen:Vuksanlekići (opština Tuzi)
+P049,Tuzi,*,cijela opština
+P049,Zeta,*,cijela opština
+P050,Ulcinj,Bojke,thiessen:Bojke - Bojka
+P050,Ulcinj,Brajša,not found
+P050,Ulcinj,Bratica,thiessen:Bratica - Braticë
+P050,Ulcinj,Briska Gora,thiessen:Briska Gora
+P050,Ulcinj,Darza,thiessen:Darza - Darzë
+P050,Ulcinj,Donji Štoj,thiessen:Donji Štoj - Shtoji i Poshtëm
+P050,Ulcinj,Fraskanjel,thiessen:Fraskanjel - Freskanjel
+P050,Ulcinj,Gornji Štoj,thiessen:Gornji Štoj - Shtoji i Epërm
+P050,Ulcinj,Klezna,"all of: Gornja Klezna - Kllezna e Epërme, Donja Klezna - Kllezna e Poshtme"
+P050,Ulcinj,Kolomza,not found
+P050,Ulcinj,Kravari,thiessen:Kravari
+P050,Ulcinj,Kruče,thiessen:Kruče - Kërruçi
+P050,Ulcinj,Krute Ulcinjske,thiessen:Krute Ulcinjske - Krytha e Ulqinit
+P050,Ulcinj,Krute Vladimirske,not found
+P050,Ulcinj,Leskovac,thiessen:Leskovac
+P050,Ulcinj,Lisna Bori,thiessen:Lisna Bori
+P050,Ulcinj,Mide,thiessen:Mide
+P050,Ulcinj,Pistula,thiessen:Pistula - Pistullë
+P050,Ulcinj,Rastiš,thiessen:Rastiš - Rastish
+P050,Ulcinj,Reč,thiessen:Reč
+P050,Ulcinj,Salč,thiessen:Salč
+P050,Ulcinj,Sukobin,thiessen:Sukobin - Sukobina
+P050,Ulcinj,Sveti Đorđe,thiessen:Sveti Đorđe - Shëngjergji
+P050,Ulcinj,Šas,thiessen:Šas - Shas
+P050,Ulcinj,Štodra,thiessen:Štodra
+P050,Ulcinj,Ulcinj,thiessen:Ulcinj - Ulqin
+P050,Ulcinj,Ulcinjsko Polje,thiessen:Ulcinjsko Polje
+P050,Ulcinj,Vladimir,thiessen:Vladimir - Katërkollë
+P050,Ulcinj,Zoganje,thiessen:Zоganje - Zogaj
+P051,Podgorica,Baloči,thiessen:Baloči
+P051,Podgorica,Beri,thiessen:Beri
+P051,Podgorica,Bezjovo,thiessen:Bezjovo
+P051,Podgorica,Bijelo Polje,osm_boundary:Bijelo Polje (opština Zeta)
+P051,Podgorica,Bioče,thiessen:Bioče
+P051,Podgorica,Blizna,thiessen:Blizna
+P051,Podgorica,Botun,osm_boundary:Botun (opština Zeta)
+P051,Podgorica,Brežine,thiessen:Brežine
+P051,Podgorica,Budza,thiessen:Budža (opština Tuzi)
+P051,Podgorica,Buronje,not found
+P051,Podgorica,Cerovica,not found
+P051,Podgorica,Cijevna,thiessen:Cijevna (opština Tuzi)
+P051,Podgorica,Crnci,thiessen:Crnci
+P051,Podgorica,Cvilin,thiessen:Cvilin
+P051,Podgorica,Dajbabe,thiessen:Dajbabe
+P051,Podgorica,Dinoša,thiessen:Dinoša (opština Tuzi)
+P051,Podgorica,Doljani,thiessen:Doljani
+P051,Podgorica,Dolovi,thiessen:Dolovi
+P051,Podgorica,Donja Gorica,thiessen:Donja Gorica
+P051,Podgorica,Donji Kokoti,thiessen:Donji Kokoti
+P051,Podgorica,Donji Zatrijebac,base name: thiessen:Zatrijebač (opština Tuzi)
+P051,Podgorica,Draževina,thiessen:Draževina
+P051,Podgorica,Đurkovići,thiessen:Đurkovići
+P051,Podgorica,Farmaci,thiessen:Farmaci
+P051,Podgorica,Fundina,thiessen:Fundina
+P051,Podgorica,Goljemadi,thiessen:Goljemadi
+P051,Podgorica,Golubovci,osm_boundary:Golubovci (opština Zeta)
+P051,Podgorica,Gornji Zatrijebac,base name: thiessen:Zatrijebač (opština Tuzi)
+P051,Podgorica,Gostilj,osm_boundary:Gostilj (opština Zeta)
+P051,Podgorica,Gradac,thiessen:Gradac
+P051,Podgorica,Grbavci,thiessen:Grbavci
+P051,Podgorica,Gruda,not found
+P051,Podgorica,Hoti,not found
+P051,Podgorica,Klopot,thiessen:Klopot
+P051,Podgorica,Koći,thiessen:Koči (opština Tuzi)
+P051,Podgorica,Kopilje,thiessen:Kopilje
+P051,Podgorica,Liješnje,thiessen:Liješnje
+P051,Podgorica,Lutovo,thiessen:Lutovo
+P051,Podgorica,Mahala,osm_boundary:Mahala (opština Zeta)
+P051,Podgorica,Masline,thiessen:Masline
+P051,Podgorica,Metaguži,not found
+P051,Podgorica,Medun,thiessen:Medun
+P051,Podgorica,Momče,thiessen:Momče
+P051,Podgorica,Mrke,"all of: Donje Mrke, Gornje Mrke"
+P051,Podgorica,Orasi,thiessen:Orasi
+P051,Podgorica,Pelev Brijeg,thiessen:Pelev Brijeg
+P051,Podgorica,Podgorica,thiessen:Podgorica
+P051,Podgorica,Progonovići,thiessen:Progonovići
+P051,Podgorica,Radeća,thiessen:Radeća
+P051,Podgorica,Rijeka,not found
+P051,Podgorica,Rogami,all of: Gornji Rogami
+P051,Podgorica,Stanjevića Rupa,not found
+P051,Podgorica,Stari Trabojin,not found
+P051,Podgorica,Tološi,thiessen:Tološi
+P051,Podgorica,Trmanje,thiessen:Trmanje
+P051,Podgorica,Ubli,thiessen:Ubli
+P051,Podgorica,Velje Brdo,thiessen:Velje Brdo
+P051,Podgorica,Vranj,thiessen:Vranj
+P051,Podgorica,Vranjina,osm_boundary:Vranjina (opština Zeta)
+P051,Podgorica,Vrbica,"all of: Gornja Vrbica, Donja Vrbica"
+P051,Podgorica,Vukovci,osm_boundary:Vukovci (opština Zeta)
+P051,Podgorica,Vuksanlekići,thiessen:Vuksanlekići (opština Tuzi)
+P051,Tuzi,*,cijela opština
+P051,Zeta,*,cijela opština
+P051,Danilovgrad,Bandići,thiessen:Bandići
+P051,Danilovgrad,Bare,not found
+P051,Danilovgrad,Brijestovo,thiessen:Brijestovo
+P051,Danilovgrad,Ćurčići,thiessen:Ćurćići
+P051,Danilovgrad,Ćurilac,thiessen:Ćurilac
+P051,Danilovgrad,Danilovgrad,thiessen:Danilovgrad
+P051,Danilovgrad,Donji Zagarač,thiessen:Donji Zagarač
+P051,Danilovgrad,Glavica,thiessen:Glavica
+P051,Danilovgrad,Glizice,not found
+P051,Danilovgrad,Gorica,thiessen:Gorica
+P051,Danilovgrad,Gornji Zagarač,base name: thiessen:Zagarač
+P051,Danilovgrad,Grbe,thiessen:Grbe
+P051,Danilovgrad,Grlić,thiessen:Grlić
+P051,Danilovgrad,Jastreb,thiessen:Jastreb
+P051,Danilovgrad,Jelenak,thiessen:Jelenak
+P051,Danilovgrad,Kosić,thiessen:Kosić
+P051,Danilovgrad,Kujava,thiessen:Kujava
+P051,Danilovgrad,Martinići,not found
+P051,Danilovgrad,Međeđe,not found
+P051,Danilovgrad,Novo Selo,thiessen:Novo Selo
+P051,Danilovgrad,Pažići,thiessen:Pažići
+P051,Danilovgrad,Podglavice,not found
+P051,Danilovgrad,Podkraj,not found
+P051,Danilovgrad,Ržišta,thiessen:Ržišta
+P051,Danilovgrad,Slap,thiessen:Slap
+P051,Danilovgrad,Slatina,thiessen:Slatina
+P051,Danilovgrad,Spuž,thiessen:Spuž
+P051,Danilovgrad,Vrela,not found
+P051,Danilovgrad,Zagorak,thiessen:Zagorak
+P051,Danilovgrad,Zagreda,thiessen:Zagreda
+P051,Bar,Arbnež,osm_boundary:Arbnež
+P051,Bar,Bobovište,osm_boundary:Bobovište
+P051,Bar,Boljevići,osm_boundary:Boljevići
+P051,Bar,Braćeni,osm_boundary:Braćeni
+P051,Bar,Brčeli,"all of: Donji Brčeli, Gornji Brčeli"
+P051,Bar,Brijege,osm_boundary:Brijege
+P051,Bar,Bukovik,osm_boundary:Bukovik
+P051,Bar,Ckla,osm_boundary:Ckla
+P051,Bar,Dedići,osm_boundary:Dedići
+P051,Bar,Donji Murići,osm_boundary:Donji Murići
+P051,Bar,Dupilo,osm_boundary:Dupilo
+P051,Bar,Gluhi Do,osm_boundary:Gluhi Do
+P051,Bar,Godinje,osm_boundary:Godinje
+P051,Bar,Komarno,osm_boundary:Komarno
+P051,Bar,Koštanjica,osm_boundary:Koštanjica
+P051,Bar,Krnjice,osm_boundary:Krnjice
+P051,Bar,Limljani,osm_boundary:Limljani
+P051,Bar,Livari,osm_boundary:Livari
+P051,Bar,Martići,osm_boundary:Martići
+P051,Bar,Orahovo,osm_boundary:Orahovo
+P051,Bar,Ostros,geonames_ppll 'Ostros' in osm_boundary:Veliki Ostros
+P051,Bar,Ovtočići,osm_boundary:Ovtočići
+P051,Bar,Pinčići,village 'Pinčići' in osm_boundary:Piničići
+P051,Bar,Popratnice,geonames_ppl 'Popratnice' in osm_boundary:Popratnica
+P051,Bar,Sotonići,osm_boundary:Sotonići
+P051,Bar,Seoca,osm_boundary:Seoca
+P051,Bar,Tejani,osm_boundary:Tejani
+P051,Bar,Tomići,osm_boundary:Tomići
+P051,Bar,Trnovo,osm_boundary:Trnovo
+P051,Bar,Utrg,osm_boundary:Utrg
+P051,Bar,Virpazar,osm_boundary:Virpazar
+P051,Nikšić,Bogetići,thiessen:Bogetići
+P051,Nikšić,Drenovštica,thiessen:Drenovštica
+P051,Nikšić,Milojevići,thiessen:Milojevići
+P051,Nikšić,Povija,not found
+P051,Nikšić,Stubica,thiessen:Stubica
+P051,Nikšić,Stubički Kraj,thiessen:Stubički Kraj
+P051,Cetinje,Bobija,thiessen:Bobija
+P051,Cetinje,Ceklin,thiessen:Ceklin
+P051,Cetinje,Čukovići,thiessen:Čukovići
+P051,Cetinje,Đinovići,thiessen:Đinovići
+P051,Cetinje,Dobrsko Selo,thiessen:Dobrsko selo
+P051,Cetinje,Dodoši,thiessen:Dodoši
+P051,Cetinje,Drušići,thiessen:Drušići
+P051,Cetinje,Građani,thiessen:Građani
+P051,Cetinje,Ljubotinj,thiessen:Ljubotinj
+P051,Cetinje,Meterizi,thiessen:Meterizi
+P051,Cetinje,Mihailovići,not found
+P051,Cetinje,Prevlaka,thiessen:Prevlaka
+P051,Cetinje,Riječani,thiessen:Riječani
+P051,Cetinje,Rijeka Crnojevića,thiessen:Rijeka Crnojevića
+P051,Cetinje,Rvaši,thiessen:Rvaši
+P051,Cetinje,Štitari,thiessen:Štitari
+P051,Cetinje,Žabljak Crnojevića,thiessen:Žabljak Crnojevića
+P051,Kolašin,Međuriječje,thiessen:Međuriječje
+P051,Kolašin,Vlahovići,thiessen:Vlahovići
+P051,Kolašin,Bulatovići,not found
+P052,Nikšić,Nudo,thiessen:Nudo
+P053,Herceg Novi,Babunci,geonames_ppl 'Babunci' in osm_boundary:Luštica
+P053,Herceg Novi,Baošići,osm_boundary:Baošići
+P053,Herceg Novi,Bijela,osm_boundary:Bijela
+P053,Herceg Novi,Bijelske Kruševice,osm_boundary:Bijelske Kruševice
+P053,Herceg Novi,Brguli,hamlet 'Brguli' in osm_boundary:Luštica
+P053,Herceg Novi,Ćurići,not found
+P053,Herceg Novi,Đenovići,osm_boundary:Đenovići
+P053,Herceg Novi,Herceg Novi,osm_boundary:Herceg Novi
+P053,Herceg Novi,Jošice,osm_boundary:Jošice
+P053,Herceg Novi,Kameno,osm_boundary:Kameno
+P053,Herceg Novi,Kumbor,osm_boundary:Kumbor
+P053,Herceg Novi,Kuti,osm_boundary:Kuti
+P053,Herceg Novi,Mojdež,osm_boundary:Mojdež
+P053,Herceg Novi,Mokrine,osm_boundary:Mokrine
+P053,Herceg Novi,Mrkovi,hamlet 'Mrkovi' in osm_boundary:Luštica
+P053,Herceg Novi,Podi,osm_boundary:Podi
+P053,Herceg Novi,Radanovići,geonames_ppl 'Radanovići' in osm_boundary:Mokrine
+P053,Herceg Novi,Ratiševina,osm_boundary:Ratiševina
+P053,Herceg Novi,Rose,hamlet 'Rose' in osm_boundary:Luštica
+P053,Herceg Novi,Sasovići,osm_boundary:Sasovići
+P053,Herceg Novi,Sutorina,osm_boundary:Sutorina
+P053,Herceg Novi,Topla,quarter 'Topla' in osm_boundary:Herceg Novi
+P053,Herceg Novi,Trebesinj,geonames_ppl 'Trebesinj' in osm_boundary:Trebesin
+P053,Herceg Novi,Zabrđe,hamlet 'Zabrđe' in osm_boundary:Luštica
+P053,Kotor,Dobrota,thiessen:Dobrota
+P053,Kotor,Dub,thiessen:Dub
+P053,Kotor,Glavati,thiessen:Glavati
+P053,Kotor,Glavatići,not found
+P053,Kotor,Gorovići,thiessen:Gorovići
+P053,Kotor,Kavač,thiessen:Kavač
+P053,Kotor,Kostanjica,thiessen:Kostanjica
+P053,Kotor,Kotor,thiessen:Kotor
+P053,Kotor,Kovači,thiessen:Kovači
+P053,Kotor,Krimovice,thiessen:Krimovice
+P053,Kotor,Kubasi,thiessen:Kubasi
+P053,Kotor,Lastva,thiessen:Lastva
+P053,Kotor,Lješevići,thiessen:Lješevići
+P053,Kotor,Mirac,thiessen:Mirac
+P053,Kotor,Morinj,thiessen:Morinj
+P053,Kotor,Muo,thiessen:Muo
+P053,Kotor,Nalježići,thiessen:Nalježići
+P053,Kotor,Orahovac,"all of: Donji Orahovac, Donji Orahovac, Gornji Orahovac"
+P053,Kotor,Pelinovo,thiessen:Pelinovo
+P053,Kotor,Perast,thiessen:Perast
+P053,Kotor,Pobrđe,thiessen:Pobrđe
+P053,Kotor,Prčanj,thiessen:Prčanj
+P053,Kotor,Prijeradi,thiessen:Prijeradi
+P053,Kotor,Risan,thiessen:Risan
+P053,Kotor,Šišići,thiessen:Šišići
+P053,Kotor,Škaljari,thiessen:Škaljari
+P053,Kotor,Špiljari,thiessen:Špiljari
+P053,Kotor,Stoliv,thiessen:Stoliv
+P053,Kotor,Strp,thiessen:Strp
+P053,Kotor,Lipci,thiessen:Lipci
+P053,Kotor,Sutvara,thiessen:Sutvara
+P053,Kotor,Višnjevo,thiessen:Višnjevo
+P053,Kotor,Vranovići,thiessen:Vranovići
+P053,Kotor,Zagora,thiessen:Zagora
+P053,Tivat,Bogdašići,osm_boundary:Bogdašići
+P053,Tivat,Bogišići,osm_boundary:Bogišići
+P053,Tivat,Donja Lastva,osm_boundary:Donja Lastva
+P053,Tivat,Đuraševići,not found
+P053,Tivat,Gornja Lastva,osm_boundary:Gornja Lastva
+P053,Tivat,Gošići,osm_boundary:Gošići
+P053,Tivat,Krašići,osm_boundary:Krašići
+P053,Tivat,Lepetane,osm_boundary:Lepetane
+P053,Tivat,Milovići,osm_boundary:Milovići
+P053,Tivat,Mrčevac,osm_boundary:Mrčevac
+P053,Tivat,Nikovići,not found
+P053,Tivat,Radovići,osm_boundary:Radovići
+P053,Tivat,Tivat,osm_boundary:Tivat
+P054,Ulcinj,Bojke,thiessen:Bojke - Bojka
+P054,Ulcinj,Brajša,not found
+P054,Ulcinj,Bratica,thiessen:Bratica - Braticë
+P054,Ulcinj,Briska Gora,thiessen:Briska Gora
+P054,Ulcinj,Darza,thiessen:Darza - Darzë
+P054,Ulcinj,Donji Štoj,thiessen:Donji Štoj - Shtoji i Poshtëm
+P054,Ulcinj,Fraskanjel,thiessen:Fraskanjel - Freskanjel
+P054,Ulcinj,Gornji Štoj,thiessen:Gornji Štoj - Shtoji i Epërm
+P054,Ulcinj,Klezna,"all of: Gornja Klezna - Kllezna e Epërme, Donja Klezna - Kllezna e Poshtme"
+P054,Ulcinj,Kolomza,not found
+P054,Ulcinj,Kravari,thiessen:Kravari
+P054,Ulcinj,Kruče,thiessen:Kruče - Kërruçi
+P054,Ulcinj,Krute Ulcinjske,thiessen:Krute Ulcinjske - Krytha e Ulqinit
+P054,Ulcinj,Krute Vladimirske,not found
+P054,Ulcinj,Leskovac,thiessen:Leskovac
+P054,Ulcinj,Lisna Bori,thiessen:Lisna Bori
+P054,Ulcinj,Mide,thiessen:Mide
+P054,Ulcinj,Pistula,thiessen:Pistula - Pistullë
+P054,Ulcinj,Rastiš,thiessen:Rastiš - Rastish
+P054,Ulcinj,Reč,thiessen:Reč
+P054,Ulcinj,Salč,thiessen:Salč
+P054,Ulcinj,Sukobin,thiessen:Sukobin - Sukobina
+P054,Ulcinj,Sveti Đorđe,thiessen:Sveti Đorđe - Shëngjergji
+P054,Ulcinj,Šas,thiessen:Šas - Shas
+P054,Ulcinj,Štodra,thiessen:Štodra
+P054,Ulcinj,Ulcinj,thiessen:Ulcinj - Ulqin
+P054,Ulcinj,Ulcinjsko Polje,thiessen:Ulcinjsko Polje
+P054,Ulcinj,Vladimir,thiessen:Vladimir - Katërkollë
+P054,Ulcinj,Zoganje,thiessen:Zоganje - Zogaj
+P054,Herceg Novi,Babunci,geonames_ppl 'Babunci' in osm_boundary:Luštica
+P054,Herceg Novi,Baošići,osm_boundary:Baošići
+P054,Herceg Novi,Bijela,osm_boundary:Bijela
+P054,Herceg Novi,Bijelske Kruševice,osm_boundary:Bijelske Kruševice
+P054,Herceg Novi,Brguli,hamlet 'Brguli' in osm_boundary:Luštica
+P054,Herceg Novi,Ćurići,not found
+P054,Herceg Novi,Đenovići,osm_boundary:Đenovići
+P054,Herceg Novi,Herceg Novi,osm_boundary:Herceg Novi
+P054,Herceg Novi,Jošice,osm_boundary:Jošice
+P054,Herceg Novi,Kameno,osm_boundary:Kameno
+P054,Herceg Novi,Kumbor,osm_boundary:Kumbor
+P054,Herceg Novi,Kuti,osm_boundary:Kuti
+P054,Herceg Novi,Mojdež,osm_boundary:Mojdež
+P054,Herceg Novi,Mokrine,osm_boundary:Mokrine
+P054,Herceg Novi,Mrkovi,hamlet 'Mrkovi' in osm_boundary:Luštica
+P054,Herceg Novi,Podi,osm_boundary:Podi
+P054,Herceg Novi,Radanovići,geonames_ppl 'Radanovići' in osm_boundary:Mokrine
+P054,Herceg Novi,Ratiševina,osm_boundary:Ratiševina
+P054,Herceg Novi,Rose,hamlet 'Rose' in osm_boundary:Luštica
+P054,Herceg Novi,Sasovići,osm_boundary:Sasovići
+P054,Herceg Novi,Sutorina,osm_boundary:Sutorina
+P054,Herceg Novi,Topla,quarter 'Topla' in osm_boundary:Herceg Novi
+P054,Herceg Novi,Trebesinj,geonames_ppl 'Trebesinj' in osm_boundary:Trebesin
+P054,Herceg Novi,Zabrđe,hamlet 'Zabrđe' in osm_boundary:Luštica
+P054,Herceg Novi,Hercegnovske Kruševice,not found
+P054,Herceg Novi,Radovanići,hamlet 'Radovanići' in osm_boundary:Luštica
+P054,Kotor,Dobrota,thiessen:Dobrota
+P054,Kotor,Dub,thiessen:Dub
+P054,Kotor,Glavati,thiessen:Glavati
+P054,Kotor,Glavatići,not found
+P054,Kotor,Gorovići,thiessen:Gorovići
+P054,Kotor,Kavač,thiessen:Kavač
+P054,Kotor,Kostanjica,thiessen:Kostanjica
+P054,Kotor,Kotor,thiessen:Kotor
+P054,Kotor,Kovači,thiessen:Kovači
+P054,Kotor,Krimovice,thiessen:Krimovice
+P054,Kotor,Kubasi,thiessen:Kubasi
+P054,Kotor,Lastva,thiessen:Lastva
+P054,Kotor,Lješevići,thiessen:Lješevići
+P054,Kotor,Mirac,thiessen:Mirac
+P054,Kotor,Morinj,thiessen:Morinj
+P054,Kotor,Muo,thiessen:Muo
+P054,Kotor,Nalježići,thiessen:Nalježići
+P054,Kotor,Orahovac,"all of: Donji Orahovac, Donji Orahovac, Gornji Orahovac"
+P054,Kotor,Pelinovo,thiessen:Pelinovo
+P054,Kotor,Perast,thiessen:Perast
+P054,Kotor,Pobrđe,thiessen:Pobrđe
+P054,Kotor,Prčanj,thiessen:Prčanj
+P054,Kotor,Prijeradi,thiessen:Prijeradi
+P054,Kotor,Risan,thiessen:Risan
+P054,Kotor,Šišići,thiessen:Šišići
+P054,Kotor,Škaljari,thiessen:Škaljari
+P054,Kotor,Špiljari,thiessen:Špiljari
+P054,Kotor,Stoliv,thiessen:Stoliv
+P054,Kotor,Strp,thiessen:Strp
+P054,Kotor,Lipci,thiessen:Lipci
+P054,Kotor,Sutvara,thiessen:Sutvara
+P054,Kotor,Višnjevo,thiessen:Višnjevo
+P054,Kotor,Vranovići,thiessen:Vranovići
+P054,Kotor,Zagora,thiessen:Zagora
+P054,Kotor,Krivošije Donje,not found
+P054,Kotor,Ledenice Donje,not found
+P054,Kotor,Ledenice Gornje,not found
+P054,Tivat,Bogdašići,osm_boundary:Bogdašići
+P054,Tivat,Bogišići,osm_boundary:Bogišići
+P054,Tivat,Donja Lastva,osm_boundary:Donja Lastva
+P054,Tivat,Đuraševići,not found
+P054,Tivat,Gornja Lastva,osm_boundary:Gornja Lastva
+P054,Tivat,Gošići,osm_boundary:Gošići
+P054,Tivat,Krašići,osm_boundary:Krašići
+P054,Tivat,Lepetane,osm_boundary:Lepetane
+P054,Tivat,Milovići,osm_boundary:Milovići
+P054,Tivat,Mrčevac,osm_boundary:Mrčevac
+P054,Tivat,Nikovići,not found
+P054,Tivat,Radovići,osm_boundary:Radovići
+P054,Tivat,Tivat,osm_boundary:Tivat
+P054,Budva,Bečići,osm_boundary:Bečići
+P054,Budva,Brajići,osm_boundary:Brajići
+P054,Budva,Budva,osm_boundary:Budva
+P054,Budva,Buljarica,osm_boundary:Buljarica
+P054,Budva,Kruševica,geonames_ppl 'Kruševica' in osm_boundary:Grabovica
+P054,Budva,Kuljače,village 'Kuljače' in osm_boundary:Vojnići
+P054,Budva,Maini,locality 'Maini' in osm_boundary:Stanišići
+P054,Budva,Petrovac,longer name: Petrovac centar
+P054,Budva,Pobori,village 'Pobori' in osm_boundary:Donji Pobori
+P054,Budva,Prijevor,village 'Prijevor' in osm_boundary:Seoce
+P054,Budva,Reževići,geonames_ppl 'Reževići' in osm_boundary:Donji Katun
+P054,Budva,Sveti Stefan,osm_boundary:Sveti Stefan
+P054,Budva,Tudorovići,osm_boundary:Tudorovići
+P054,Budva,Višnjevo,not found
+P054,Bar,Bartula,osm_boundary:Bartula
+P054,Bar,Dabezići,osm_boundary:Dabezići
+P054,Bar,Dobra Voda,osm_boundary:Dobra Voda
+P054,Bar,Kunje,osm_boundary:Kunje
+P054,Bar,Mala Gorana,osm_boundary:Mala Gorana
+P054,Bar,Mišići,osm_boundary:Mišići
+P054,Bar,Novi Bar,not found
+P054,Bar,Pečurice,osm_boundary:Pečurice
+P054,Bar,Pelinkovići,osm_boundary:Pelinkovići
+P054,Bar,Polje,osm_boundary:Polje
+P054,Bar,Stari Bar,osm_boundary:Stari Bar
+P054,Bar,Šušanj,osm_boundary:Šušanj
+P054,Bar,Sutomore,osm_boundary:Sutomore
+P054,Bar,Tomba,osm_boundary:Tomba
+P054,Bar,Tuđemili,osm_boundary:Tuđemili
+P054,Bar,Turčini,osm_boundary:Turčini
+P054,Bar,Velja Gorana,osm_boundary:Velja Gorana
+P054,Bar,Velje Selo,osm_boundary:Velje Selo
+P054,Bar,Zaljevo,osm_boundary:Zaljevo
+P054,Bar,Zankovići,osm_boundary:Zankovići
+P054,Bar,Zupci,osm_boundary:Zupci
+P054,Bar,Arbnež,osm_boundary:Arbnež
+P055,Podgorica,Baloči,thiessen:Baloči
+P055,Podgorica,Dolovi,thiessen:Dolovi
+P055,Danilovgrad,Bandići,thiessen:Bandići
+P055,Danilovgrad,Komani,not found
+P055,Danilovgrad,Ćurčići,thiessen:Ćurćići
+P055,Danilovgrad,Donji Zagarač,thiessen:Donji Zagarač
+P055,Danilovgrad,Gornji Zagarač,base name: thiessen:Zagarač
+P055,Danilovgrad,Glavica,thiessen:Glavica
+P055,Danilovgrad,Kujava,thiessen:Kujava
+P055,Danilovgrad,Novo Selo,thiessen:Novo Selo
+P055,Danilovgrad,Ržišta,thiessen:Ržišta
+P055,Danilovgrad,Zagorak,thiessen:Zagorak
+P055,Danilovgrad,Zagreda,thiessen:Zagreda
+P055,Nikšić,Bogetići,thiessen:Bogetići
+P055,Nikšić,Drenovštica,thiessen:Drenovštica
+P055,Nikšić,Milojevići,thiessen:Milojevići
+P056,Danilovgrad,Bare,not found
+P056,Danilovgrad,Brijestovo,thiessen:Brijestovo
+P056,Danilovgrad,Ćurilac,thiessen:Ćurilac
+P056,Danilovgrad,Danilovgrad,thiessen:Danilovgrad
+P056,Danilovgrad,Donji Zagarač,thiessen:Donji Zagarač
+P056,Danilovgrad,Glavica,thiessen:Glavica
+P056,Danilovgrad,Gorica,thiessen:Gorica
+P056,Danilovgrad,Grbe,thiessen:Grbe
+P056,Danilovgrad,Grlić,thiessen:Grlić
+P056,Danilovgrad,Jastreb,thiessen:Jastreb
+P056,Danilovgrad,Jelenak,thiessen:Jelenak
+P056,Danilovgrad,Kosić,thiessen:Kosić
+P056,Danilovgrad,Kujava,thiessen:Kujava
+P056,Danilovgrad,Martinići,not found
+P056,Danilovgrad,Međeđe,not found
+P056,Danilovgrad,Glizice,not found
+P056,Danilovgrad,Novo Selo,thiessen:Novo Selo
+P056,Danilovgrad,Pažići,thiessen:Pažići
+P056,Danilovgrad,Podglavice,not found
+P056,Danilovgrad,Podkraj,not found
+P056,Danilovgrad,Ržišta,thiessen:Ržišta
+P056,Danilovgrad,Slap,thiessen:Slap
+P056,Danilovgrad,Slatina,thiessen:Slatina
+P056,Danilovgrad,Spuž,thiessen:Spuž
+P056,Danilovgrad,Vrela,not found
+P056,Danilovgrad,Zagorak,thiessen:Zagorak
+P056,Danilovgrad,Zagreda,thiessen:Zagreda
+P056,Nikšić,Bogetići,thiessen:Bogetići
+P056,Nikšić,Drenovštica,thiessen:Drenovštica
+P056,Nikšić,Milojevići,thiessen:Milojevići
+P056,Nikšić,Povija,not found
+P056,Nikšić,Stubica,thiessen:Stubica
+P057,Cetinje,Bobija,thiessen:Bobija
+P057,Cetinje,Ceklin,thiessen:Ceklin
+P057,Cetinje,Čukovići,thiessen:Čukovići
+P057,Cetinje,Đinovići,thiessen:Đinovići
+P057,Cetinje,Dobrsko Selo,thiessen:Dobrsko selo
+P057,Cetinje,Dodoši,thiessen:Dodoši
+P057,Cetinje,Drušići,thiessen:Drušići
+P057,Cetinje,Građani,thiessen:Građani
+P057,Cetinje,Ljubotinj,thiessen:Ljubotinj
+P057,Cetinje,Meterizi,thiessen:Meterizi
+P057,Cetinje,Mihailovići,not found
+P057,Cetinje,Prevlaka,thiessen:Prevlaka
+P057,Cetinje,Riječani,thiessen:Riječani
+P057,Cetinje,Rijeka Crnojevića,thiessen:Rijeka Crnojevića
+P057,Cetinje,Rvaši,thiessen:Rvaši
+P057,Cetinje,Štitari,thiessen:Štitari
+P057,Cetinje,Žabljak Crnojevića,thiessen:Žabljak Crnojevića
+P057,Cetinje,Kosijeri,thiessen:Kosijeri
+P058,Podgorica,Blizna,thiessen:Blizna
+P058,Podgorica,Radeća,thiessen:Radeća
+P058,Podgorica,Seoca,thiessen:Seoca
+P058,Podgorica,Crnci,thiessen:Crnci
+P058,Podgorica,Kopilje,thiessen:Kopilje
+P058,Podgorica,Cerovica,not found
+P059,Podgorica,Donji Zatrijebač,base name: thiessen:Zatrijebač (opština Tuzi)
+P059,Podgorica,Fundina,thiessen:Fundina
+P059,Podgorica,Ubli,thiessen:Ubli
+P059,Podgorica,Orahovo,thiessen:Orahovo
+P059,Podgorica,Koći,thiessen:Koči (opština Tuzi)
+P059,Podgorica,Doljani,thiessen:Doljani
+P059,Podgorica,Medun,thiessen:Medun
+P059,Podgorica,Bezjovo,thiessen:Bezjovo
+P059,Podgorica,Budza,thiessen:Budža (opština Tuzi)
+P059,Podgorica,Vrbica,"all of: Gornja Vrbica, Donja Vrbica"
+P059,Podgorica,Momče,thiessen:Momče
+P059,Podgorica,Cvilin,thiessen:Cvilin
+P059,Tuzi,Donji Zatrijebač,base name: thiessen:Zatrijebač
+P059,Tuzi,Fundina,thiessen:Fundina (opština Podgorica)
+P059,Tuzi,Koći,thiessen:Koči
+P060,Budva,Bečići,osm_boundary:Bečići
+P060,Budva,Brajići,osm_boundary:Brajići
+P060,Budva,Budva,osm_boundary:Budva
+P060,Budva,Buljarica,osm_boundary:Buljarica
+P060,Budva,Kruševica,geonames_ppl 'Kruševica' in osm_boundary:Grabovica
+P060,Budva,Kuljače,village 'Kuljače' in osm_boundary:Vojnići
+P060,Budva,Maini,locality 'Maini' in osm_boundary:Stanišići
+P060,Budva,Petrovac,longer name: Petrovac centar
+P060,Budva,Pobori,village 'Pobori' in osm_boundary:Donji Pobori
+P060,Budva,Prijevor,village 'Prijevor' in osm_boundary:Seoce
+P060,Budva,Reževići,geonames_ppl 'Reževići' in osm_boundary:Donji Katun
+P060,Budva,Sveti Stefan,osm_boundary:Sveti Stefan
+P060,Budva,Tudorovići,osm_boundary:Tudorovići
+P060,Budva,Višnjevo,not found
+P060,Bar,Bartula,osm_boundary:Bartula
+P060,Bar,Dabezići,osm_boundary:Dabezići
+P060,Bar,Dobra Voda,osm_boundary:Dobra Voda
+P060,Bar,Kunje,osm_boundary:Kunje
+P060,Bar,Mala Gorana,osm_boundary:Mala Gorana
+P060,Bar,Mišići,osm_boundary:Mišići
+P060,Bar,Novi Bar,not found
+P060,Bar,Pečurice,osm_boundary:Pečurice
+P060,Bar,Pelinkovići,osm_boundary:Pelinkovići
+P060,Bar,Polje,osm_boundary:Polje
+P060,Bar,Stari Bar,osm_boundary:Stari Bar
+P060,Bar,Šušanj,osm_boundary:Šušanj
+P060,Bar,Sutomore,osm_boundary:Sutomore
+P060,Bar,Tomba,osm_boundary:Tomba
+P060,Bar,Tuđemili,osm_boundary:Tuđemili
+P060,Bar,Turčini,osm_boundary:Turčini
+P060,Bar,Velja Gorana,osm_boundary:Velja Gorana
+P060,Bar,Velje Selo,osm_boundary:Velje Selo
+P060,Bar,Zaljevo,osm_boundary:Zaljevo
+P060,Bar,Zankovići,osm_boundary:Zankovići
+P060,Bar,Zupci,osm_boundary:Zupci
+P061,Herceg Novi,Babunci,geonames_ppl 'Babunci' in osm_boundary:Luštica
+P061,Herceg Novi,Bijelske Kruševice,osm_boundary:Bijelske Kruševice
+P061,Herceg Novi,Hercegnovske Kruševice,not found
+P061,Herceg Novi,Kameno,osm_boundary:Kameno
+P061,Herceg Novi,Mrkovi,hamlet 'Mrkovi' in osm_boundary:Luštica
+P061,Herceg Novi,Podi,osm_boundary:Podi
+P061,Herceg Novi,Radovanići,hamlet 'Radovanići' in osm_boundary:Luštica
+P061,Herceg Novi,Sasovići,osm_boundary:Sasovići
+P061,Herceg Novi,Kuti,osm_boundary:Kuti
+P061,Herceg Novi,Mojdež,osm_boundary:Mojdež
+P061,Herceg Novi,Mokrine,osm_boundary:Mokrine
+P061,Herceg Novi,Sutorina,osm_boundary:Sutorina
+P061,Herceg Novi,Zabrđe,hamlet 'Zabrđe' in osm_boundary:Luštica
+P061,Kotor,Kavač,thiessen:Kavač
+P061,Kotor,Muo,thiessen:Muo
+P061,Kotor,Orahovac,"all of: Donji Orahovac, Donji Orahovac, Gornji Orahovac"
+P061,Kotor,Prčanj,thiessen:Prčanj
+P061,Kotor,Krivošije Donje,not found
+P061,Kotor,Ledenice Donje,not found
+P061,Kotor,Ledenice Gornje,not found
+P061,Kotor,Morinj,thiessen:Morinj
+P061,Kotor,Škaljari,thiessen:Škaljari
+P061,Kotor,Stoliv,thiessen:Stoliv
+P061,Tivat,Bogdašići,osm_boundary:Bogdašići
+P061,Tivat,Gornja Lastva,osm_boundary:Gornja Lastva
+P061,Tivat,Mrčevac,osm_boundary:Mrčevac
+P061,Tivat,Krašići,osm_boundary:Krašići
+P061,Tivat,Lepetane,osm_boundary:Lepetane
+P061,Tivat,Tivat,osm_boundary:Tivat
+P061,Budva,Buljarica,osm_boundary:Buljarica
+P061,Budva,Pobori,village 'Pobori' in osm_boundary:Donji Pobori
+P061,Budva,Reževići,geonames_ppl 'Reževići' in osm_boundary:Donji Katun
+P061,Budva,Kruševica,geonames_ppl 'Kruševica' in osm_boundary:Grabovica
+P061,Budva,Maini,locality 'Maini' in osm_boundary:Stanišići
+P061,Bar,Bartula,osm_boundary:Bartula
+P061,Bar,Dabezići,osm_boundary:Dabezići
+P061,Bar,Dobra Voda,osm_boundary:Dobra Voda
+P061,Bar,Pečurice,osm_boundary:Pečurice
+P061,Bar,Stari Bar,osm_boundary:Stari Bar
+P061,Bar,Tuđemili,osm_boundary:Tuđemili
+P061,Bar,Turčini,osm_boundary:Turčini
+P061,Bar,Velje Selo,osm_boundary:Velje Selo
+P061,Bar,Zaljevo,osm_boundary:Zaljevo
+P061,Bar,Zupci,osm_boundary:Zupci
+P062,Podgorica,Lješkopolje ili Lješko Polje,thiessen:Lješko Polje
+REGION,Bar,Bar,R1: nije na spisku; uz obalu
+REGION,Bar,Dobra Voda,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Arbnež,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Bartula,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Besa,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Bjeliši,R1: nije na spisku; uz obalu
+REGION,Bar,Bobovište,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Boljevići,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Braćeni,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Brca,R1: nije na spisku; uz obalu
+REGION,Bar,Brijege,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Bukovik,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Burtaiši,R1: nije na spisku; uz obalu
+REGION,Bar,Ckla,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Čeluga,R1: nije na spisku; uz obalu
+REGION,Bar,Čanj,R1: nije na spisku; uz obalu
+REGION,Bar,Dabezići,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Dedići,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Donja Briska,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Donji Brčeli,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Donja Poda,R1: nije na spisku; uz obalu
+REGION,Bar,Donji Murići,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Dračevica,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Dupilo,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Đinđinovići,R1: nije na spisku; uz obalu
+REGION,Bar,Đuravci,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Đurmani,R1: nije na spisku; uz obalu
+REGION,Bar,Gluhi Do,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Godinje,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Gornja Briska,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Gornji Brčeli,R1: nije na spisku; uz obalu
+REGION,Bar,Gornja Poda,R1: nije na spisku; uz obalu
+REGION,Bar,Gornji Murići,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Grdovići,R1: nije na spisku; uz obalu
+REGION,Bar,Gurza,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Karanikići,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Komarno,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Koštanjica,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Krnjice,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Kruševica,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Kunje,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Limljani,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Livari,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Lukići,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Mačuge,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Mala Gorana,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Mali Mikulići,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Madguž,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Mali Ostros,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Marstijepovići,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Martići,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Miljevci,R1: nije na spisku; uz obalu
+REGION,Bar,Mišići,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Menke,R1: nije na spisku; uz obalu
+REGION,Bar,Orahovo,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Ovtočići,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Papani,R1: nije na spisku; uz obalu
+REGION,Bar,Pečurice,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Pelinkovići,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Piničići,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Polje,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Seoca,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Sotonići,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Sozina,R1: nije na spisku; uz obalu
+REGION,Bar,Stari Bar,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Sustaš,R1: nije na spisku; uz obalu
+REGION,Bar,Sutomore,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Šušanj,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Tejani,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Tomba,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Tomići,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Popratnica,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Trnovo,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Tuđemili,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Turčini,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Utrg,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Velembusi,R1: nije na spisku; uz obalu
+REGION,Bar,Veliki Mikulići,R1: nije na spisku; uz obalu
+REGION,Bar,Veliki Ostros,"R2: nije na spisku; > 5,5 km od obale"
+REGION,Bar,Velja Gorana,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Velje Selo,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Virpazar,R2: u spisku KO Basena Skadarskog jezera
+REGION,Bar,Zagrađe,R1: nije na spisku; uz obalu
+REGION,Bar,Zaljevo,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Zankovići,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Bar,Zgrade,R1: nije na spisku; uz obalu
+REGION,Bar,Zupci,R1: u spisku KO Budvansko-barskog subregiona / Jadranskog zaleđa
+REGION,Cetinje,Bobija,R2: thiessen:Bobija
+REGION,Cetinje,Ceklin,R2: thiessen:Ceklin
+REGION,Cetinje,Čukovići,R2: thiessen:Čukovići
+REGION,Cetinje,Đinovići,R2: thiessen:Đinovići
+REGION,Cetinje,Dobrsko Selo,R2: thiessen:Dobrsko selo
+REGION,Cetinje,Dodoši,R2: thiessen:Dodoši
+REGION,Cetinje,Drušići,R2: thiessen:Drušići
+REGION,Cetinje,Građani,R2: thiessen:Građani
+REGION,Cetinje,Ljubotinj,R2: thiessen:Ljubotinj
+REGION,Cetinje,Meterizi,R2: thiessen:Meterizi
+REGION,Cetinje,Mihailovići,?: not found
+REGION,Cetinje,Prevlaka,R2: thiessen:Prevlaka
+REGION,Cetinje,Riječani,R2: thiessen:Riječani
+REGION,Cetinje,Rijeka Crnojevića,R2: thiessen:Rijeka Crnojevića
+REGION,Cetinje,Rvaši,R2: thiessen:Rvaši
+REGION,Cetinje,Štitari,R2: thiessen:Štitari
+REGION,Cetinje,Žabljak Crnojevića,R2: thiessen:Žabljak Crnojevića
+REGION,Cetinje,Kosijeri,R2: thiessen:Kosijeri

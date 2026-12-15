@@ -1,8 +1,8 @@
 # PROGRESS – Gastronomska karta Crne Gore
 
-_Ažurirano: 15. 12. 2026. (prompt 6)_
+_Ažurirano: 15. 12. 2026._
 
-**Stanje:** prompt 6 je urađen (izohrone i analiza turisti/ponuda) i čeka tvoju provjeru. Sljedeći je prompt 7 (tematske rute).
+**Stanje:** promptovi 1–10 su urađeni, karta (PDF) je izvezena, web aplikacija je u `docs/`. Sada je u toku prompt 11 (repozitorijum i GitHub Pages).
 
 ## Urađeno
 
@@ -14,7 +14,7 @@ _Ažurirano: 15. 12. 2026. (prompt 6)_
 - [x] Pročitani sistemski prompt, promptovi i FAO Atlas
 - [x] `PROGRESS.md` i `SOURCES.md`
 
-- [x] Prompt 1: `data/processed/products.csv` (64 stavke: 47 iz Atlasa, 17 iz registara)
+- [x] Prompt 1: `data/processed/products.csv` (66 stavki: 49 iz Atlasa, 17 iz registara). 15. 12. dodati Jagnjetina na ražnju i Kajmak, ispravljena 3 opisa, registri ponovo provjereni (bez promjena)
 - [x] `data/processed/origin_zones.csv`: zone porijekla za 24 registrovana proizvoda (tekst iz specifikacija)
 - [x] Registri i specifikacije sačuvani u `data/raw/registar_oznaka` (ne idu na GitHub)
 
@@ -41,18 +41,17 @@ _Ažurirano: 15. 12. 2026. (prompt 6)_
 - [x] Tabele: `accessibility_by_center.csv`, `tourism_vs_supply.csv`, `places_travel_times.csv` (minuti od svakog centra do svakog mjesta, za rute u promptu 7), `accessibility_checks.csv`; metod i zaključci: `methods/accessibility.md`; renderi `output/phase6_isochrones_panels.png` i `output/phase6_budva_isochrones.png`
 
 - [x] Prompt 7: `scripts/07_routes.py` pravi 5 jednodnevnih ruta (`routes`, `route_stops` u `gastro_map.gpkg`, `data/processed/routes.csv`), trajanje 6,4–8,8 h, redoslijed stanica najbrži od svih permutacija. Metod: `methods/routes.md`. 5 stanica treba provjeriti
-- [x] Prompt 8 (nacrt, čeka odobrenje, PDF nije izvezen): layout „Gastronomska karta Crne Gore – strana 1", A1 položeno, glavna karta 1:345 000, isječci A Boka i Budva (1:135 000) i B Skadarsko jezero, Crmnica i Bar (1:150 000). `scripts/08_map_symbols.py` pravi `map_symbols`, `map_symbol_leaders` i `map_labels` (grupisanje + razmicanje, 0 preklapanja), `scripts/08_layout_page1.py` pravi stilove i layout. Prazan sloj `routes` čeka prompt 7. Ikone Maki/Temaki (CC0) u `assets/icons`. Pregled `output/page1_preview.png` (120 dpi)
-- [x] Prompt 9 (nacrt, čeka odobrenje, PDF nije izvezen): layout „Gastronomska karta Crne Gore – strana 2" (`scripts/08_layout_page2.py`): dvojezični kalendar (`05_calendar.py` pravi `output/calendar_page2_print.svg`), 5 kartica ruta sa malim mapama, „Proizvodi Crne Gore" sa opisima svojim riječima (`scripts/product_blurbs.py`), QR i kontakt. Pregled `output/page2_preview.png`
+- [x] Prompt 8: layout „Gastronomska karta Crne Gore – strana 1", A1 položeno, glavna karta 1:345 000, isječci A Boka i Budva (1:135 000) i B Skadarsko jezero, Crmnica i Bar (1:150 000). `scripts/08_map_symbols.py` pravi `map_symbols`, `map_symbol_leaders` i `map_labels` (grupisanje + razmicanje, 0 preklapanja), `scripts/08_layout_page1.py` pravi stilove i layout. Prazan sloj `routes` čeka prompt 7. Ikone Maki/Temaki (CC0) u `assets/icons`. Pregled `output/page1_preview.png` (120 dpi)
+- [x] Prompt 9: layout „Gastronomska karta Crne Gore – strana 2" (`scripts/08_layout_page2.py`): dvojezični kalendar (`05_calendar.py` pravi `output/calendar_page2_print.svg`), 5 kartica ruta sa malim mapama, „Proizvodi Crne Gore" sa opisima svojim riječima (`scripts/product_blurbs.py`), QR i kontakt. Pregled `output/page2_preview.png`
+- [x] Strane 1 i 2 odobrene 15. 12. i izvezene: `output/gastro_map_side1.pdf` i `gastro_map_side2.pdf` (300 dpi, tekst vektorski, fontovi ugrađeni), PNG 150 dpi i `_web.png` (2400 px). Autor Djordje, kontakt djordje.dajkovic@gmail.com
 - [x] Prompt 10: web aplikacija u `docs/` (HTML + JS + CSS, MapLibre GL JS 5, OpenFreeMap positron). Podatke pravi `scripts/10_web_data.py` (EPSG:4326, uprošćeno, ukupno 0,85 MB): `places`, `routes`, `regions`, `origin_zones` (GeoJSON), `products.json`, `calendar.json`, `day_plans.json` (11 polazišta × pola/cijeli dan; cijeli dan iz grada gdje počinje ruta = ta ruta, ostalo obližnje stanice sa potvrđenim izvorom na mreži puteva iz faze 6). Svi tekstovi u `docs/i18n.json` (en podrazumijevano, me, prazan `de`). Testirano na 375 px i 1280 px; konzola bez grešaka (3 upozorenja dolaze iz stila OpenFreeMap na zumu 15). Screenshotovi u `output/web_screens/`
 
 ## Sljedeće
 
-- [ ] Djordje: kontakt (e-mail ili web) i link ka formi za proizvođače, za stranicu „O projektu" i stranu 2
-
-- [ ] Djordje: pregledati `output/page1_preview.png`, odobriti izvoz PDF-a; upisati puno ime autora u footer
-
+- [ ] Link ka formi za proizvođače, za stranicu „O projektu" i stranu 2
+- [ ] Dodati Jagnjetinu na ražnju i Kajmak (P065, P066) u kartu i web aplikaciju: dodati su u `products.csv` poslije izrade strane 2 i weba
+- [x] Provjera 5 nasumičnih proizvoda sa Atlasom (Tatlije, maslinovo ulje, heljdino brašno, stelja, kastradina)
 - [ ] Djordje: provjeriti izohrone (render faze 6) i vremena u `accessibility_checks.csv`
-- [ ] Djordje: uporediti 5 proizvoda sa Atlasom
 - [ ] Djordje: pregledati render podloge
 - [ ] CORINE 2018: ponovo pokrenuti skriptu kad EEA proradi ili preuzeti ručno
 - [ ] Djordje: provjeriti 10 mjesta iz `places_check_sample.csv` na Google Maps
@@ -68,7 +67,7 @@ _Ažurirano: 15. 12. 2026. (prompt 6)_
 | 4. Gastronomski kalendar | 5 | urađeno, čeka provjeru |
 | 5. Dostupnost i prilike | 6 | urađeno, čeka provjeru |
 | 6. Tematske rute | 7 | urađeno, čeka provjeru (5 stanica) |
-| 7. Karta za štampu | 8, 9 | strane 1 i 2 u nacrtu, čekaju odobrenje, ime autora i kontakt |
+| 7. Karta za štampu | 8, 9 | urađeno, PDF izvezen (QR kod se dodaje poslije objave) |
 | 8. Web aplikacija | 10 | prva verzija u `docs/`, čeka pregled |
 | 9. GitHub Pages | 11 | nije počelo |
 | 10. README i pitch | 12 | nije počelo |

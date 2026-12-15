@@ -1,15 +1,31 @@
-# Source documents (FAO Atlas etc.) stay local, never in the repo
-data/raw/*.pdf
+# Source documents stay local and never go to GitHub:
+# the FAO Atlas PDF, registers, Monstat releases, OSM extracts, DEM tiles
+data/raw/
+# Any PDF outside output/ (output/ holds only our own exported maps)
 *.pdf
+!output/gastro_map_side1.pdf
+!output/gastro_map_side2.pdf
+
+# Temporary files
 data/processed/tmp/
+*.aux.xml
 *.qgz~
 *.qgs~
 __pycache__/
 .DS_Store
 Thumbs.db
-
-# Local data, kept out of the repo
-data/raw/
 data/test_*
 *.gpkg-wal
 *.gpkg-shm
+
+# Files larger than 50 MB (GitHub warns at 50 MB and blocks at 100 MB).
+# Git cannot filter by size, so they are listed by name; scripts rebuild them.
+# Check before a commit: find . -size +50M -not -path "./.git/*"
+data/processed/dem_32634.tif
+data/processed/gastro_map.gpkg
+# Derived rasters and the QGIS project, which points to the files above
+data/processed/*.tif
+*.qgz
+
+# Draft previews, replaced by the exported maps
+output/page*_preview.png

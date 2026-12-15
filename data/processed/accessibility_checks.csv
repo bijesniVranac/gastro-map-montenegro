@@ -1,0 +1,15 @@
+from,to,model_min
+Budva,Njeguši,53
+Budva,Cetinje,32
+Budva,Kotor,24
+Kotor,Njeguši,48
+Podgorica,Kolašin,48
+Kolašin,Žabljak,103
+Podgorica,Žabljak,120
+Herceg Novi,Kotor,47
+Bar,Podgorica,49
+Budva,Podgorica,64
+Bar,Virpazar,21
+Herceg Novi,Budva,61
+Podgorica,Pljevlja,153
+Kolašin,Pljevlja,106

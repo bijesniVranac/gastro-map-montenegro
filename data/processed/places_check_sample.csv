@@ -1,0 +1,11 @@
+﻿place_id,name,type,municipality,settlement,verification,geocode_method,google_maps,check_result
+PL0027,Domaćinstvo Adrović,gazdinstvo,Petnjica,Bor,multi_source,settlement,"https://www.google.com/maps/search/?api=1&query=42.945442,20.020298",
+PL0036,Domaćinstvo Kaljević,gazdinstvo,Žabljak,Podgora,official_source,settlement,"https://www.google.com/maps/search/?api=1&query=43.194691,19.14286",
+PL0039,Dani vina i ukljeve,festival,Bar,Virpazar,multi_source,settlement,"https://www.google.com/maps/search/?api=1&query=42.246272,19.090606",
+PL0040,Festival grožđa,festival,Bar,Virpazar,official_source,settlement,"https://www.google.com/maps/search/?api=1&query=42.246272,19.090606",
+PL0097,Mornar,konoba/restoran,Bar,Bar,unverified,osm_feature,"https://www.google.com/maps/search/?api=1&query=42.098802,19.094056",
+PL0105,Steak & Fish,konoba/restoran,Bar,Tomba,unverified,osm_feature,"https://www.google.com/maps/search/?api=1&query=42.078924,19.125422",
+PL0159,Rivijera,konoba/restoran,Budva,Budva,unverified,osm_feature,"https://www.google.com/maps/search/?api=1&query=42.278574,18.837716",
+PL0208,Mondo,konoba/restoran,Herceg Novi,Kumbor,unverified,osm_feature,"https://www.google.com/maps/search/?api=1&query=42.438669,18.587269",
+PL0303,Treasures,konoba/restoran,Podgorica,Podgorica,unverified,osm_feature,"https://www.google.com/maps/search/?api=1&query=42.437806,19.233009",
+PL0308,Carrubba,konoba/restoran,Tivat,Tivat,unverified,osm_feature,"https://www.google.com/maps/search/?api=1&query=42.446355,18.686932",
