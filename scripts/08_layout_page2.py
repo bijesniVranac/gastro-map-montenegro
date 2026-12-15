@@ -212,10 +212,10 @@ for i, no in enumerate(sorted(rinfo)):
     lines = [f'<span style="color:#5a514b">{th_me}<br><i>{th_en}</i></span><br>']
     for r in rows:
         if r['stop_kind'] == 'start':
-            lines.append(f'<b>■</b> {escape(r["name"])} · <i>polazak / start</i>')
+            lines.append(f'<b style="color:{ROUTE}">Polazak · Start:</b> {escape(r["name"])}')
             continue
         if r['stop_kind'] == 'end':
-            lines.append(f'<b>■</b> {escape(r["name"])} · {r["drive_from_prev_min"]} min')
+            lines.append(f'<b style="color:{ROUTE}">Povratak · Return:</b> {escape(r["name"])} · {r["drive_from_prev_min"]} min')
             continue
         star = '*' if r['check'] else ''
         where = r['settlement'] if r['settlement'] and r['settlement'] not in r['name'] else ''

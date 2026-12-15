@@ -245,7 +245,7 @@ COLORS = {  # category -> (main, edge, text)
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
 # Print variant for page 2 of the map: same fonts and paper colour as the layout, bilingual
 PRINT = False
-PRINT_FONT = "Open Sans, Segoe UI, Arial, sans-serif"
+PRINT_FONT = "Open Sans"  # one family only: Qt SVG falls back to MS Shell Dlg on a list
 PRINT_BG = "#fbf7ef"
 OUT_SVG_PRINT = os.path.join(ROOT, "output", "calendar_page2_print.svg")
 ACTIVITY_EN = {
