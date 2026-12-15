@@ -99,4 +99,6 @@ BLURBS = {
     "P062": ("lozova rakija iz vinograda u Lješkopolju", "grape brandy from the Lješkopolje vineyards"),
     "P063": ("bamija spremljena na stari ulcinjski način", "okra cooked the old Ulcinj way"),
     "P064": ("čuveni kolač iz Perasta, sa bademima", "the famous almond cake of Perast"),
+    "P065": ("cijelo jagnje polako pečeno na ražnju, za slavlja i drage goste", "a whole lamb slowly turned over the fire, for feasts and guests"),
+    "P066": ("pavlaka skupljena sa zagrijanog mlijeka, posoljena i sazrela u drvenim kacama", "salted cream from heated milk, matured in wooden tubs"),
 }

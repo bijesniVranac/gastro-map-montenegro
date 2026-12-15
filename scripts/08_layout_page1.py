@@ -598,10 +598,12 @@ label('Crna Gora u Evropi<br><i>Montenegro in Europe</i>', 24, 157.5, 58, 9, 8, 
 
 # QR placeholder and web note (right column, beside inset B)
 box(741, 282, 85, 267, opacity=1)
-qr = box(748.5, 292, 70, 70, fill='#ffffff', opacity=1, stroke='#2f2a26', sw='0.5')
-label('QR<br><span style="font-size:9pt">mjesto za kod<br>placeholder</span>', 748.5, 312, 70, 30, 20,
-      align=Qt.AlignHCenter, valign=Qt.AlignVCenter, html=True, color='#8a7f76')
-label('<b>Web karta · Web map</b><br>Blizu mene, šta da probam, šta je u sezoni.<br>'
+qr = QgsLayoutItemPicture(L)  # made by scripts/11_qr_code.py
+qr.setPicturePath(ROOT + '/assets/qr_web_app.svg')
+qr.setResizeMode(QgsLayoutItemPicture.Zoom)
+L.addLayoutItem(qr)
+place(qr, 748.5, 292, 70, 70)
+label('<b>Web karta · Web map</b><br>bijesnivranac.github.io/<br>gastro-map-montenegro<br>Blizu mene, šta da probam, šta je u sezoni.<br>'
       '<i>Near me, what to taste, what is in season.</i><br><br>'
       '<b>Kako čitati kartu</b><br>Boja i ikona = vrsta mjesta. Pastelne površine su '
       'gastronomske regije, zeleno, ljubičasto i maslinasto je teren proizvoda.<br>'
