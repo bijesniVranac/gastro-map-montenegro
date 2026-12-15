@@ -303,7 +303,7 @@ label('<b>Web karta · Web map</b> (uskoro · coming soon)<br>'
       '<i>Near me, what to taste, what is in season, plan your day.</i><br><br>'
       '<b>Proizvođači · Producers</b><br>Niste na karti ili je podatak netačan? Javite nam se.<br>'
       '<i>Not on the map, or something is wrong? Get in touch.</i><br><br>'
-      '<b>Kontakt · Contact:</b> [e-mail / web – upisati prije štampe]',
+      '<b>Kontakt · Contact:</b> djordje.dajkovic@gmail.com',
       PX + 58, QY + 14, PW - 58, 52, 9, html=True)
 
 # ---------------------------------------------------------------- footer (same as page 1)

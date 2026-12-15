@@ -628,6 +628,8 @@
       <p class="note">${esc(t('about_form_soon'))}</p>
       <h3>${esc(t('about_contact'))}</h3>
       <p>${esc(t('about_contact_text'))}</p>
+      <p><a class="btn" style="display:inline-flex;padding:0 18px" href="mailto:${esc(t('about_email'))}">✉ ${esc(t('about_email'))}</a></p>
+      <p>${esc(t('about_author'))}</p>
       <p class="muted small">${esc(t('about_code'))}</p>`;
   }
 
