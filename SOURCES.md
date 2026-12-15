@@ -27,6 +27,13 @@ _Last updated: 2026-12-15. A copy is kept in `data/raw/SOURCES.md`._
 | Maki icons (Mapbox), https://github.com/mapbox/maki: `restaurant`, `farm`, `grocery`, `shop`, `star`; Temaki icons (iD editor), https://github.com/ideditor/temaki: `grapes`. Copies in `assets/icons/` (fill set to `param(fill)` so QGIS can colour them) | Place symbols on the print map (6 categories) | CC0 1.0 Universal (public domain dedication); no attribution required, credited on the map anyway | 2026-12-15 |
 | Natural Earth countries, as shipped with QGIS 3.44 (`resources/data/world_map.gpkg`) | Locator map | Public domain | 2026-12-15 |
 
+## Web app
+
+| Source | Use | Licence | Date |
+|---|---|---|---|
+| OpenFreeMap (positron style), tiles.openfreemap.org | Web basemap, no API key | Free to use; © OpenMapTiles, data © OpenStreetMap contributors (ODbL), attribution shown on the map | 2026-12-15 |
+| MapLibre GL JS 5.6, unpkg.com | Map library | BSD-3-Clause | 2026-12-15 |
+
 ## Planned (not downloaded yet)
 
 Licences and dates will be confirmed when each source is downloaded.
@@ -34,4 +41,3 @@ Licences and dates will be confirmed when each source is downloaded.
 | Source | Planned use |
 |---|---|
 | CORINE Land Cover 2018 (EEA services returned HTTP 503 on 2026-12-11 and 2026-12-15; OSM land use is used meanwhile) | Vineyards, olive groves, orchards, pastures |
-| OpenFreeMap | Web basemap |
