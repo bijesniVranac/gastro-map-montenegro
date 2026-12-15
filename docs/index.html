@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Taste Montenegro · Okusi Crnu Goru</title>
+  <meta name="description" content="Where to taste and buy traditional food and wine in Montenegro: map, seasons, day routes and products.">
+  <meta name="theme-color" content="#7a2a1e">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://tiles.openfreemap.org">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="nav_map">Map</a>
+  <header class="topbar">
+    <div class="brand">
+      <h1 data-i18n="app_title">Taste Montenegro</h1>
+      <p data-i18n="app_subtitle" class="sub"></p>
+    </div>
+    <nav class="tabs" aria-label="Main">
+      <button data-view="map" class="tab active" aria-current="page"><span aria-hidden="true">🗺️</span><span data-i18n="nav_map">Map</span></button>
+      <button data-view="plan" class="tab"><span aria-hidden="true">🚗</span><span data-i18n="nav_plan_short">Plan a day</span></button>
+      <button data-view="products" class="tab"><span aria-hidden="true">🧀</span><span data-i18n="nav_products">Products</span></button>
+      <button data-view="about" class="tab"><span aria-hidden="true">ℹ️</span><span data-i18n="nav_about">About</span></button>
+    </nav>
+    <button id="lang" class="lang" data-i18n="lang_switch" data-i18n-aria="lang_switch_label">Crnogorski</button>
+  </header>
+
+  <main id="main">
+    <section id="view-map" class="view active" aria-labelledby="map-h">
+      <h2 id="map-h" class="sr-only" data-i18n="nav_map">Map</h2>
+      <div id="map" role="region" data-i18n-aria="map_label"></div>
+      <aside id="panel" class="panel" aria-live="polite">
+        <div class="actions" role="group">
+          <button class="act" id="act-near" data-i18n="act_near">📍 Near me</button>
+          <button class="act" id="act-taste" data-i18n="act_taste">🍷 What to taste</button>
+          <button class="act" id="act-season" data-i18n="act_season">📅 In season now</button>
+        </div>
+        <div id="filter-bar" class="filter-bar" hidden>
+          <button id="filter-label" class="link-btn filter-label"></button>
+          <button id="filter-clear" class="link-btn" data-i18n="clear_filter">Show all places</button>
+        </div>
+        <div id="sheet" class="sheet" hidden>
+          <div class="sheet-head">
+            <button id="sheet-back" class="icon-btn" data-i18n-aria="back" hidden>‹</button>
+            <h2 id="sheet-title"></h2>
+            <button id="sheet-close" class="icon-btn" data-i18n-aria="close">✕</button>
+          </div>
+          <div id="sheet-body" class="sheet-body"></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="view-plan" class="view page" aria-labelledby="plan-h">
+      <div class="page-inner">
+        <h2 id="plan-h" data-i18n="plan_title">Plan a day</h2>
+        <p data-i18n="plan_intro"></p>
+        <fieldset>
+          <legend data-i18n="plan_from">Starting point</legend>
+          <div id="plan-starts" class="chips"></div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="plan_time">Time</legend>
+          <div class="chips" id="plan-modes">
+            <button class="chip" data-mode="half" aria-pressed="false" data-i18n="plan_half"></button>
+            <button class="chip" data-mode="full" aria-pressed="true" data-i18n="plan_full"></button>
+          </div>
+        </fieldset>
+        <div id="plan-result"></div>
+      </div>
+    </section>
+
+    <section id="view-products" class="view page" aria-labelledby="prod-h">
+      <div class="page-inner wide">
+        <h2 id="prod-h" data-i18n="products_title">Products of Montenegro</h2>
+        <p data-i18n="products_intro"></p>
+        <div id="prod-filters" class="chips"></div>
+        <div id="prod-list" class="cards"></div>
+      </div>
+    </section>
+
+    <section id="view-about" class="view page" aria-labelledby="about-h">
+      <div class="page-inner" id="about"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

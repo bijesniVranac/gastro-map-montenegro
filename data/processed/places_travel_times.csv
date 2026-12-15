@@ -1,0 +1,385 @@
+place_id,name,type,municipality,verification,snap_m,min_Budva,min_Kotor,min_Herceg Novi,min_Bar,min_Podgorica,min_Žabljak,min_Kolašin
+PL0001,Domaćinstvo Babović,farm,Andrijevica,multi_source,16,156,178,216,139,92,166,70
+PL0002,Domaćinstvo Ćirović – Kraljska koliba,farm,Andrijevica,multi_source,54,151,173,210,134,87,148,65
+PL0003,Domaćinstvo Babić,farm,Bar,official_source,34,49,71,109,14,61,177,107
+PL0004,Domaćinstvo Božović – Kuljačića potok,farm,Berane,multi_source,20,159,181,219,142,95,150,47
+PL0005,Domaćinstvo Božović – Mirna Luka,farm,Berane,multi_source,20,159,181,219,142,95,150,47
+PL0006,Domaćinstvo Bućković,farm,Berane,official_source,78,173,195,232,156,109,135,61
+PL0007,Domaćinstvo Delević,farm,Berane,official_source,77,164,186,224,147,101,135,52
+PL0008,Domaćinstvo Dubak,farm,Berane,official_source,10,175,197,234,158,111,166,63
+PL0009,Domaćinstvo Guberinić,farm,Berane,multi_source,8,169,191,228,152,105,131,57
+PL0010,Domaćinstvo Kljajić,farm,Berane,multi_source,19,146,168,205,129,82,136,34
+PL0011,Domaćinstvo Merdović,farm,Berane,multi_source,24,153,175,213,136,89,144,41
+PL0012,Domaćinstvo Raković,farm,Berane,multi_source,32,160,183,220,144,97,134,49
+PL0013,Domaćinstvo Ralević,farm,Berane,official_source,33,223,,,206,159,187,111
+PL0014,Domaćinstvo Tijanić,farm,Berane,official_source,37,170,193,230,154,107,122,60
+PL0015,Domaćinstvo Ćorović,farm,Berane,official_source,22,180,202,239,163,116,131,70
+PL0016,Domaćinstvo Šekularac,farm,Berane,multi_source,24,153,175,213,136,89,144,41
+PL0017,Domaćinstvo Pešić,farm,Bijelo Polje,multi_source,41,158,180,217,141,94,85,48
+PL0018,Domaćinstvo Ćatović,farm,Bijelo Polje,official_source,28,179,201,238,162,115,130,69
+PL0019,Domaćinstvo Đalović,farm,Bijelo Polje,official_source,58,178,200,238,161,114,129,68
+PL0020,Domaćinstvo Bojović,farm,Gusinje,official_source,44,198,220,,181,135,189,108
+PL0021,Domaćinstvo Murišić,farm,Herceg Novi,official_source,27,81,66,27,116,143,179,191
+PL0022,Domaćinstvo Bulatović,farm,Kolašin,official_source,50,123,145,182,106,59,99,13
+PL0023,Domaćinstvo Dulović,farm,Kolašin,multi_source,58,137,160,197,121,74,124,27
+PL0024,Domaćinstvo Tomović,farm,Mojkovac,official_source,11,130,152,189,113,66,86,20
+PL0025,Domaćinstvo Vukadinović,farm,Mojkovac,multi_source,58,144,166,204,127,80,97,34
+PL0026,Domaćinstvo Vuković,farm,Mojkovac,official_source,9,137,159,196,120,73,97,27
+PL0027,Domaćinstvo Adrović,farm,Petnjica,multi_source,30,206,228,,189,142,157,96
+PL0028,Domaćinstvo Ajdarpašić – Hamdina kula,farm,Petnjica,multi_source,14,198,220,,181,134,149,88
+PL0029,Domaćinstvo Jokić,farm,Plav,official_source,66,210,232,,193,146,200,120
+PL0030,Domaćinstvo Redžematović – Samelova koliba,farm,Plav,multi_source,67,221,,,204,157,211,130
+PL0031,Domaćinstvo Kušljević,farm,Pljevlja,official_source,67,,,,227,180,90,133
+PL0032,Domaćinstvo Popović,farm,Pljevlja,multi_source,101,,,,225,178,88,132
+PL0033,Domaćinstvo Ćirović,farm,Pljevlja,official_source,55,206,212,211,190,143,53,96
+PL0034,Domaćinstvo Hadžić – Sastanci,farm,Rožaje,multi_source,29,203,225,,186,139,165,91
+PL0035,Domaćinstvo Miranović,farm,Zeta,official_source,22,58,80,117,40,17,133,63
+PL0036,Domaćinstvo Kaljević,farm,Žabljak,official_source,85,190,174,173,179,134,15,114
+PL0037,Domaćinstvo Stevović,farm,Žabljak,multi_source,310,179,163,162,167,122,4,104
+PL0038,Domaćinstvo Šarović,farm,Žabljak,official_source,35,176,160,159,164,119,9,110
+PL0039,Dani vina i ukljeve,festival,Bar,multi_source,24,39,61,99,21,29,145,75
+PL0040,Festival grožđa,festival,Bar,official_source,24,39,61,99,21,29,145,75
+PL0041,Kestenijada,festival,Bar,official_source,13,94,116,153,57,93,209,139
+PL0042,Maslinijada,festival,Bar,official_source,32,45,68,105,9,57,174,104
+PL0043,Priganica fest,festival,Bar,official_source,24,39,61,99,21,29,145,75
+PL0044,Miris lipe i meda,festival,Cetinje,official_source,38,32,55,92,65,34,147,82
+PL0045,Pijaca,market,Andrijevica,unverified,22,154,176,214,137,90,144,64
+PL0046,Pijaca (Bar),market,Bar,unverified,11,37,60,97,1,49,165,96
+PL0047,Pijaca (Staro Sutomore),market,Bar,unverified,16,30,52,89,8,42,158,88
+PL0048,Pijaca mješovite robe,market,Bar,unverified,38,37,59,96,2,49,165,95
+PL0049,Zelena pijaca,market,Bar,unverified,60,38,60,97,1,50,166,96
+PL0050,Pijaca (Berane),market,Berane,unverified,7,163,186,223,147,100,129,52
+PL0051,Zelena pijaca,market,Berane,unverified,64,164,186,224,147,100,129,52
+PL0052,Pijac,market,Bijelo Polje,unverified,27,158,180,217,141,94,109,48
+PL0053,Pijaca (Budva),market,Budva,unverified,34,3,25,62,37,65,177,113
+PL0054,Pijaca (Budva),market,Budva,unverified,27,1,24,61,37,64,177,112
+PL0055,Trznica,market,Budva,unverified,23,1,24,61,37,65,177,112
+PL0056,Zelena Pijaca,market,Budva,unverified,53,2,24,61,38,65,178,113
+PL0057,Pijaca (Kuk),market,Cetinje,unverified,4,60,50,89,93,60,168,108
+PL0058,Gradska pijaca,market,Gusinje,unverified,13,187,210,,171,124,178,97
+PL0059,Gradska pjaca,market,Herceg Novi,unverified,22,61,47,0,97,124,160,172
+PL0060,Pijaca (Donji Sasovići),market,Herceg Novi,unverified,22,56,41,6,91,119,154,166
+PL0061,Pijaca (Igalo),market,Herceg Novi,unverified,29,64,49,7,99,127,162,174
+PL0062,Pjaca,market,Kolašin,unverified,29,113,135,172,96,49,103,1
+PL0063,Gradska pijaca - Markat,market,Kotor,unverified,12,24,0,47,59,87,161,134
+PL0064,Trg 21. Novembar,market,Kotor,unverified,9,43,19,30,79,106,142,154
+PL0065,Pijaca (Mojkovac),market,Mojkovac,unverified,3,130,152,190,113,66,83,20
+PL0066,Gradska pijaca,market,Nikšić,unverified,30,106,90,89,94,49,76,96
+PL0067,Pijaca Plav,market,Plav,unverified,33,180,203,240,164,117,171,90
+PL0068,Pijaca,market,Pljevlja,unverified,37,217,223,221,200,154,64,107
+PL0069,Pijaca Konik,market,Podgorica,unverified,23,67,89,126,50,3,122,48
+PL0070,Zelena pijaca,market,Podgorica,unverified,49,65,87,125,48,3,121,49
+PL0071,Zelena pijaca,market,Podgorica,unverified,20,64,86,123,50,3,119,50
+PL0072,Zelena pijaca,market,Rožaje,unverified,23,194,216,,177,130,156,82
+PL0073,Pijaca (Radovići),market,Tivat,unverified,12,29,15,52,65,92,176,140
+PL0074,Zelena Pijaca,market,Tivat,unverified,6,25,10,37,60,88,164,135
+PL0075,Zelena pijaca Seljanovo,market,Tivat,unverified,19,26,12,36,62,89,162,137
+PL0076,Pijaca (Tuzi),market,Tuzi,unverified,73,70,92,130,52,11,129,57
+PL0077,Zelena Pijaca,market,Žabljak,unverified,17,178,162,161,166,121,1,103
+PL0078,Dubirog Perovića,restaurant,Andrijevica,unverified,34,154,176,214,137,90,151,68
+PL0079,Restoran Most Bandovića,restaurant,Andrijevica,unverified,28,152,174,212,135,88,143,62
+PL0080,Antika,restaurant,Bar,unverified,18,39,61,99,21,28,145,75
+PL0081,Aria,restaurant,Bar,unverified,81,36,58,96,1,48,164,94
+PL0082,Casablanca,restaurant,Bar,unverified,28,34,57,94,3,46,163,93
+PL0083,Citadela,restaurant,Bar,unverified,65,45,67,104,8,57,173,103
+PL0084,Dubrava Konoba,restaurant,Bar,unverified,11,49,71,108,12,60,177,107
+PL0085,Kafana Kužina,restaurant,Bar,unverified,11,30,52,90,8,42,158,88
+PL0086,Konoba Baka Rej,restaurant,Bar,unverified,16,40,62,100,3,52,168,98
+PL0087,Konoba Bedem,restaurant,Bar,unverified,56,45,68,105,9,57,174,104
+PL0088,Konoba David,restaurant,Bar,unverified,36,49,72,109,13,61,177,108
+PL0089,Konoba Kula,restaurant,Bar,unverified,20,45,68,105,9,57,174,104
+PL0090,Konoba Makina Vucinica,restaurant,Bar,unverified,16,48,70,107,11,60,176,106
+PL0091,Konoba Montenegro 3 Since 1994,restaurant,Bar,unverified,53,30,52,90,9,42,158,88
+PL0092,Konoba Old Town,restaurant,Bar,unverified,31,45,68,105,9,57,174,104
+PL0093,Konoba Spilja,restaurant,Bar,unverified,24,45,67,104,8,57,173,103
+PL0094,Konoba Stari Konak,restaurant,Bar,unverified,11,39,61,99,21,29,145,75
+PL0095,Konoba Sunce,restaurant,Bar,unverified,10,35,57,94,2,47,163,93
+PL0096,Konoba-pizzeria Zec,restaurant,Bar,unverified,61,33,56,93,20,50,166,96
+PL0097,Mornar,restaurant,Bar,unverified,26,37,59,96,0,49,165,95
+PL0098,Nice Vice,restaurant,Bar,unverified,198,36,59,96,2,48,164,95
+PL0099,Night in the garden,restaurant,Bar,unverified,17,37,60,97,1,49,166,96
+PL0100,Ponta,restaurant,Bar,unverified,14,33,55,93,19,49,166,96
+PL0101,Restaurant Konoba Votra,restaurant,Bar,unverified,7,93,116,153,57,93,209,140
+PL0102,Restaurant Utjeha,restaurant,Bar,unverified,25,53,75,113,17,65,181,111
+PL0103,Restoran PROVA,restaurant,Bar,unverified,11,34,57,94,3,46,162,93
+PL0104,River Cafe,restaurant,Bar,unverified,31,40,62,100,22,33,149,79
+PL0105,Steak & Fish,restaurant,Bar,unverified,11,41,63,100,4,53,169,99
+PL0106,Val Maslina,restaurant,Bar,unverified,20,36,59,96,2,48,165,95
+PL0107,Voda u Krǔ,restaurant,Bar,unverified,18,41,63,101,23,34,150,81
+PL0108,Vuk,restaurant,Bar,unverified,26,30,52,90,8,42,158,88
+PL0109,Ćevabdžinica Goranac,restaurant,Bar,unverified,55,37,59,97,1,49,165,96
+PL0110,Демиџана,restaurant,Bar,unverified,15,39,61,99,21,29,145,75
+PL0111,Food house,restaurant,Berane,unverified,21,163,186,223,147,100,129,52
+PL0112,Katun Raković,restaurant,Berane,unverified,91,171,193,231,154,108,159,59
+PL0113,Мotel Buče,restaurant,Berane,unverified,27,161,184,221,145,98,130,50
+PL0114,Aleksandar,restaurant,Budva,unverified,25,6,29,66,34,64,179,111
+PL0115,Astoria,restaurant,Budva,unverified,138,4,25,63,39,66,179,114
+PL0116,Babaluu Bar & Ristorante,restaurant,Budva,unverified,14,2,23,61,37,64,177,112
+PL0117,Bankana National Restoran,restaurant,Budva,unverified,19,10,32,70,27,57,173,103
+PL0118,Barka,restaurant,Budva,unverified,189,4,26,64,34,64,177,111
+PL0119,Bocun,restaurant,Budva,unverified,11,20,42,80,22,52,168,98
+PL0120,Capri,restaurant,Budva,unverified,36,5,27,65,33,63,178,110
+PL0121,Custo,restaurant,Budva,unverified,25,7,29,66,31,60,177,107
+PL0122,Druga Kuca,restaurant,Budva,unverified,56,1,23,61,36,64,176,111
+PL0123,Fortuna,restaurant,Budva,unverified,68,20,42,80,22,52,168,98
+PL0124,Galija,restaurant,Budva,unverified,43,21,43,81,19,49,166,96
+PL0125,Georgian Courtyard,restaurant,Budva,unverified,21,19,42,79,18,48,164,94
+PL0126,Giardino,restaurant,Budva,unverified,14,12,34,72,25,55,171,101
+PL0127,Grill basta & picerija Trpeza,restaurant,Budva,unverified,202,7,18,56,42,69,179,117
+PL0128,Jadran kod Krsta,restaurant,Budva,unverified,66,3,24,61,38,65,178,113
+PL0129,Kamenovo Beach,restaurant,Budva,unverified,62,6,28,66,31,61,178,108
+PL0130,Kod Iva,restaurant,Budva,unverified,13,1,23,61,36,64,176,112
+PL0131,Komovi,restaurant,Budva,unverified,26,2,24,61,38,65,178,113
+PL0132,"Konba ""SM""",restaurant,Budva,unverified,11,20,42,79,21,51,168,98
+PL0133,Konoba Demizana,restaurant,Budva,unverified,26,3,25,62,39,66,179,114
+PL0134,Konoba Feral,restaurant,Budva,unverified,83,4,25,63,39,67,179,114
+PL0135,Konoba Galeb,restaurant,Budva,unverified,19,19,42,79,18,48,164,94
+PL0136,Konoba Galeb,restaurant,Budva,unverified,103,4,25,63,39,66,179,114
+PL0137,Konoba Langust,restaurant,Budva,unverified,76,9,31,68,32,62,178,109
+PL0138,Konoba More,restaurant,Budva,unverified,79,9,31,69,33,63,179,109
+PL0139,Konoba Portun,restaurant,Budva,unverified,62,4,25,63,39,66,179,114
+PL0140,Konoba Stari Grad,restaurant,Budva,unverified,115,4,25,63,39,66,179,114
+PL0141,Konoba Zago,restaurant,Budva,unverified,12,9,32,69,33,63,179,109
+PL0142,Kusta Konoba,restaurant,Budva,unverified,23,6,29,66,31,61,177,107
+PL0143,Kuća Pub,restaurant,Budva,unverified,49,4,25,63,39,67,179,114
+PL0144,Kužina,restaurant,Budva,unverified,10,2,25,62,36,64,176,111
+PL0145,La Bocca,restaurant,Budva,unverified,64,3,25,63,37,64,177,112
+PL0146,M-Irena,restaurant,Budva,unverified,13,2,24,61,35,63,175,110
+PL0147,Mercur,restaurant,Budva,unverified,21,1,24,61,37,65,177,112
+PL0148,Obala,restaurant,Budva,unverified,23,3,24,62,38,65,178,113
+PL0149,Parma,restaurant,Budva,unverified,14,2,25,62,37,64,177,112
+PL0150,Paštrovića Dvori,restaurant,Budva,unverified,34,12,34,71,29,59,175,105
+PL0151,Pinus Maritimum,restaurant,Budva,unverified,8,22,44,82,23,52,169,99
+PL0152,Pod Lozom,restaurant,Budva,unverified,13,20,42,80,21,51,167,97
+PL0153,Porto,restaurant,Budva,unverified,46,3,24,62,38,65,178,113
+PL0154,Punta Konoba,restaurant,Budva,unverified,99,4,25,63,39,67,179,114
+PL0155,Restaurant Aquarius,restaurant,Budva,unverified,14,2,24,61,37,64,177,112
+PL0156,Restaurant Sirius,restaurant,Budva,unverified,12,1,23,61,37,64,177,112
+PL0157,Restoran Galija,restaurant,Budva,unverified,424,11,33,71,28,58,175,105
+PL0158,Restoran Kralj,restaurant,Budva,unverified,64,3,24,62,38,65,178,113
+PL0159,Rivijera,restaurant,Budva,unverified,60,4,25,63,39,66,179,114
+PL0160,Sambra,restaurant,Budva,unverified,86,4,25,63,39,66,179,114
+PL0161,Stari Hrast,restaurant,Budva,unverified,18,3,26,63,34,63,176,110
+PL0162,Tiffany,restaurant,Budva,unverified,13,2,23,61,37,64,177,112
+PL0163,Tri Ribara,restaurant,Budva,unverified,26,7,29,66,35,65,179,111
+PL0164,Tri Ribara 2,restaurant,Budva,unverified,41,5,28,65,33,63,178,110
+PL0165,Tropico,restaurant,Budva,unverified,16,3,24,62,38,65,178,113
+PL0166,Voronka #4,restaurant,Budva,unverified,51,5,28,65,34,64,178,111
+PL0167,konoba Bocun,restaurant,Budva,unverified,21,2,24,62,38,65,178,113
+PL0168,"Коноба ""S&M""",restaurant,Budva,unverified,57,20,42,80,22,52,168,98
+PL0169,Парадизо,restaurant,Budva,unverified,99,20,42,80,22,52,168,98
+PL0170,Трамонтана,restaurant,Budva,unverified,75,20,43,80,22,52,168,99
+PL0171,Belveder,restaurant,Cetinje,unverified,24,34,57,94,67,34,147,82
+PL0172,Crna Gora,restaurant,Cetinje,unverified,12,32,54,92,65,34,147,82
+PL0173,Forza Kuk,restaurant,Cetinje,unverified,47,61,46,86,96,120,207,168
+PL0174,Kole,restaurant,Cetinje,unverified,21,33,55,92,65,34,147,82
+PL0175,Konoba Krstac,restaurant,Cetinje,unverified,18,55,44,84,87,54,162,102
+PL0176,Konoba Lesendro,restaurant,Cetinje,unverified,22,61,83,120,73,35,148,83
+PL0177,Konoba Njeguška sijela,restaurant,Cetinje,unverified,17,52,47,86,84,52,159,99
+PL0178,Konoba Picerija Cetinje,restaurant,Cetinje,unverified,46,32,54,92,65,34,147,82
+PL0179,Konoba kod Radonjica,restaurant,Cetinje,unverified,14,52,47,86,84,52,159,99
+PL0180,Nevjesta Jadrana,restaurant,Cetinje,unverified,28,57,59,98,89,58,171,106
+PL0181,Nevjesta Jadrana,restaurant,Cetinje,unverified,10,56,41,81,90,57,164,105
+PL0182,Restoran Korzo,restaurant,Cetinje,unverified,40,32,55,92,65,34,147,82
+PL0183,Restoran TavèRna,restaurant,Cetinje,unverified,13,32,55,92,65,34,147,82
+PL0184,Stari Most,restaurant,Cetinje,unverified,8,60,83,120,73,35,148,83
+PL0185,Sveti Georgije,restaurant,Cetinje,unverified,36,54,44,84,87,54,162,102
+PL0186,Vinoteka,restaurant,Cetinje,unverified,25,33,55,92,65,34,147,82
+PL0187,Vladika,restaurant,Cetinje,unverified,12,65,60,100,98,67,178,115
+PL0188,Konoba Bandići,restaurant,Danilovgrad,unverified,30,72,94,126,60,15,113,63
+PL0189,MG Caffe Bar,restaurant,Danilovgrad,unverified,16,109,117,116,97,52,102,100
+PL0190,Restoran Mastika,restaurant,Danilovgrad,unverified,46,80,102,115,68,23,101,71
+PL0191,Krojet,restaurant,Gusinje,unverified,9,192,214,,175,128,182,102
+PL0192,Kula Nekovića,restaurant,Gusinje,unverified,10,187,209,,170,123,177,97
+PL0193,Aurora,restaurant,Herceg Novi,unverified,18,53,38,8,88,116,151,163
+PL0194,Belveder,restaurant,Herceg Novi,unverified,14,59,44,2,94,122,157,170
+PL0195,CAFE Apartment SM,restaurant,Herceg Novi,unverified,29,55,40,9,90,118,153,166
+PL0196,Feral,restaurant,Herceg Novi,unverified,44,65,50,8,100,127,163,175
+PL0197,Forte Rose,restaurant,Herceg Novi,unverified,213,52,38,75,88,115,199,163
+PL0198,Freska,restaurant,Herceg Novi,unverified,80,61,46,4,97,124,160,172
+PL0199,Hedonija,restaurant,Herceg Novi,unverified,71,61,46,4,96,124,159,171
+PL0200,"Konoba ""Stara kuca""",restaurant,Herceg Novi,unverified,6,61,47,0,97,124,160,172
+PL0201,Konoba Adriatic,restaurant,Herceg Novi,unverified,140,52,37,75,87,115,198,162
+PL0202,Konoba Aragosta,restaurant,Herceg Novi,unverified,105,53,39,76,89,116,200,164
+PL0203,Konoba GUŠTI - Vrbanj,restaurant,Herceg Novi,unverified,234,102,87,49,137,165,200,213
+PL0204,Konoba Karača,restaurant,Herceg Novi,unverified,38,61,46,4,96,124,159,171
+PL0205,Konoba Mala Kužina,restaurant,Herceg Novi,unverified,76,61,46,5,96,124,159,172
+PL0206,Konoba Risan,restaurant,Herceg Novi,unverified,9,62,47,5,97,124,160,172
+PL0207,Konoba Taraca,restaurant,Herceg Novi,unverified,16,78,63,20,113,140,176,188
+PL0208,Mondo,restaurant,Herceg Novi,unverified,13,55,40,9,90,118,153,165
+PL0209,Pizzeria Pic-Nic,restaurant,Herceg Novi,unverified,6,60,46,4,96,123,159,171
+PL0210,Porto Adriatic,restaurant,Herceg Novi,unverified,77,57,42,80,92,119,203,167
+PL0211,Restoran Mirišta,restaurant,Herceg Novi,unverified,38,56,41,78,91,118,202,166
+PL0212,Tri Lipe,restaurant,Herceg Novi,unverified,19,64,49,8,100,127,163,175
+PL0213,Uzgajalište Školjki,restaurant,Herceg Novi,unverified,8,46,32,15,82,109,145,157
+PL0214,Vidikovac,restaurant,Herceg Novi,unverified,26,59,45,3,95,122,158,170
+PL0215,Konoba Amanet,restaurant,Kolašin,unverified,13,101,124,161,85,38,112,11
+PL0216,Konoba Međuriječje,restaurant,Kolašin,unverified,13,102,125,162,86,39,119,29
+PL0217,Konoba Nišavić,restaurant,Kolašin,unverified,29,112,135,172,96,49,103,1
+PL0218,Konoba Vidikovac,restaurant,Kolašin,unverified,8,116,139,176,100,53,110,10
+PL0219,Planinska trpeza,restaurant,Kolašin,unverified,17,112,134,172,95,48,102,1
+PL0220,Restoran Planinar,restaurant,Kolašin,unverified,14,112,134,172,95,48,103,1
+PL0221,Restoran Raj,restaurant,Kolašin,unverified,18,116,139,176,100,53,96,7
+PL0222,Slavija,restaurant,Kolašin,unverified,19,112,134,172,95,48,102,1
+PL0223,Viline Vode,restaurant,Kolašin,unverified,19,116,138,175,99,52,106,4
+PL0224,Vodenica,restaurant,Kolašin,unverified,14,112,135,172,96,49,103,1
+PL0225,Коноба Вратло,restaurant,Kolašin,unverified,81,174,197,206,158,111,87,64
+PL0226,Bajova Kula,restaurant,Kotor,unverified,26,36,12,37,71,99,149,146
+PL0227,INCONTRO bar & food konoba,restaurant,Kotor,unverified,11,23,2,46,59,86,163,134
+PL0228,"Konoba ""Bokeški Gušti""",restaurant,Kotor,unverified,30,33,11,43,69,96,169,144
+PL0229,Konoba Akustik,restaurant,Kotor,unverified,15,24,0,47,59,87,161,135
+PL0230,Konoba Barba,restaurant,Kotor,unverified,14,31,7,44,66,94,156,141
+PL0231,Konoba Boka Bay,restaurant,Kotor,unverified,10,30,7,46,66,93,168,141
+PL0232,Konoba Bonazza,restaurant,Kotor,unverified,9,28,4,47,63,91,159,138
+PL0233,Konoba Furešti,restaurant,Kotor,unverified,12,36,16,38,71,99,164,147
+PL0234,Konoba Lanterna,restaurant,Kotor,unverified,10,30,7,46,66,93,168,141
+PL0235,Konoba Marius,restaurant,Kotor,unverified,16,34,11,42,69,97,169,144
+PL0236,Konoba Perast,restaurant,Kotor,unverified,11,40,17,35,76,103,148,151
+PL0237,Konoba Portun,restaurant,Kotor,unverified,44,28,4,47,63,91,159,138
+PL0238,Konoba Ribar,restaurant,Kotor,unverified,15,48,29,20,84,111,140,159
+PL0239,Konoba Roma,restaurant,Kotor,unverified,54,24,0,47,59,87,161,134
+PL0240,Konoba Trpeza,restaurant,Kotor,unverified,188,25,1,48,60,88,161,135
+PL0241,Konoba Velji Mlin,restaurant,Kotor,unverified,9,15,8,46,51,78,169,126
+PL0242,La piazzetta,restaurant,Kotor,unverified,161,24,1,47,60,87,161,135
+PL0243,Little Bay,restaurant,Kotor,unverified,28,25,1,48,60,87,161,135
+PL0244,Locanda,restaurant,Kotor,unverified,5,40,16,36,75,103,148,151
+PL0245,MOJA Kafanica,restaurant,Kotor,unverified,42,24,0,47,59,87,161,134
+PL0246,Pržun,restaurant,Kotor,unverified,184,24,1,47,60,87,162,135
+PL0247,Restaurant Galia,restaurant,Kotor,unverified,36,31,8,49,66,93,169,141
+PL0248,Resto Bar Taraca,restaurant,Kotor,unverified,13,25,1,48,60,88,161,135
+PL0249,Scorpion,restaurant,Kotor,unverified,166,24,1,47,60,87,161,135
+PL0250,Tavern BARON GAUTSCH,restaurant,Kotor,unverified,17,35,12,41,70,98,168,145
+PL0251,Verige65,restaurant,Kotor,unverified,20,47,30,19,83,110,141,158
+PL0252,Šebelj,restaurant,Kotor,unverified,21,9,15,52,45,72,176,120
+PL0253,Krstac,restaurant,Mojkovac,unverified,27,135,157,195,118,71,88,25
+PL0254,Ravnjak,restaurant,Mojkovac,unverified,21,152,174,211,135,88,62,42
+PL0255,Restoran Kozak,restaurant,Mojkovac,official_source,17,137,159,197,120,73,90,27
+PL0256,Bogetici,restaurant,Nikšić,unverified,13,93,101,99,81,36,86,84
+PL0257,Caffe restaurant Panorama,restaurant,Nikšić,unverified,24,109,93,91,97,52,68,100
+PL0258,Grahovac 1858,restaurant,Nikšić,unverified,32,73,49,48,108,86,112,134
+PL0259,"Konoba ""Svera"", Tunjevo",restaurant,Nikšić,unverified,18,96,118,118,84,39,104,87
+PL0260,Konoba Bulevar,restaurant,Nikšić,unverified,31,103,91,90,91,46,76,94
+PL0261,Konoba Krivokapic,restaurant,Nikšić,unverified,17,99,75,74,105,60,86,108
+PL0262,Konoba Portun,restaurant,Nikšić,unverified,13,105,90,89,94,49,76,96
+PL0263,Konoba Timor,restaurant,Nikšić,unverified,15,85,61,60,120,75,101,123
+PL0264,Konoba Vidikovac,restaurant,Nikšić,unverified,28,109,93,92,97,52,68,100
+PL0265,Nutricia,restaurant,Nikšić,unverified,32,105,91,90,93,48,76,96
+PL0266,Pekara Bistro & Cafe,restaurant,Nikšić,unverified,18,105,91,90,93,48,76,95
+PL0267,Soko,restaurant,Nikšić,unverified,43,105,91,89,93,48,76,96
+PL0268,Trebjesa,restaurant,Nikšić,unverified,304,107,93,91,95,50,78,98
+PL0269,Katun Kamp Gradine,restaurant,Plav,unverified,52,,,,,216,,190
+PL0270,MASLO,restaurant,Plav,unverified,14,214,237,,198,151,205,124
+PL0271,Konoba Suza Evrope,restaurant,Pljevlja,unverified,17,190,186,185,174,127,28,81
+PL0272,Konoba Vjetrenjača,restaurant,Pljevlja,unverified,35,224,230,229,208,161,71,114
+PL0273,Ognjište,restaurant,Pljevlja,unverified,22,215,221,220,199,152,62,106
+PL0274,TAŠA,restaurant,Pljevlja,unverified,17,216,222,220,199,153,63,106
+PL0275,Tri Šešira,restaurant,Pljevlja,unverified,12,218,224,223,202,155,65,108
+PL0276,Ćevabdžinica Trebovina,restaurant,Pljevlja,unverified,13,217,222,221,200,153,64,107
+PL0277,Eko Selo Yugoslavia,restaurant,Plužine,unverified,165,216,200,198,204,159,137,207
+PL0278,Konoba Lasta,restaurant,Plužine,unverified,15,188,172,171,176,131,117,179
+PL0279,Sočica,restaurant,Plužine,unverified,10,159,143,142,147,102,91,150
+PL0280,Zvono,restaurant,Plužine,unverified,10,159,143,141,147,102,91,150
+PL0281,Baltazar Cafe,restaurant,Podgorica,unverified,29,65,87,124,51,4,119,51
+PL0282,Beer Academy,restaurant,Podgorica,unverified,36,63,85,123,49,2,119,50
+PL0283,Domaći ukus,restaurant,Podgorica,unverified,15,65,87,124,48,1,121,48
+PL0284,Konoba Dank,restaurant,Podgorica,unverified,11,64,87,124,49,1,120,48
+PL0285,Konoba Ksenija,restaurant,Podgorica,unverified,68,59,82,119,49,9,122,57
+PL0286,Konoba Lanterna,restaurant,Podgorica,unverified,52,65,87,125,49,2,121,49
+PL0287,Konoba Šteke,restaurant,Podgorica,unverified,34,55,77,115,49,9,122,57
+PL0288,La Parisienne,restaurant,Podgorica,unverified,23,62,84,121,50,3,117,51
+PL0289,Marienplatz,restaurant,Podgorica,unverified,130,65,87,125,49,1,121,48
+PL0290,Nostalgija,restaurant,Podgorica,unverified,20,61,83,121,49,3,117,51
+PL0291,Pause 2 - Caffe and Bistro,restaurant,Podgorica,unverified,29,65,88,125,48,2,121,47
+PL0292,Pizzeria Calabria,restaurant,Podgorica,unverified,16,65,87,124,48,1,120,48
+PL0293,Plan B,restaurant,Podgorica,unverified,24,62,84,121,50,3,117,51
+PL0294,Pod Volat,restaurant,Podgorica,unverified,30,64,87,124,48,1,120,49
+PL0295,Protokol,restaurant,Podgorica,unverified,19,66,88,125,51,2,121,48
+PL0296,Radovče,restaurant,Podgorica,unverified,47,65,87,125,48,1,121,48
+PL0297,Restoran Ribnica,restaurant,Podgorica,unverified,52,67,89,126,50,3,123,49
+PL0298,Restoran Ribnjak,restaurant,Podgorica,unverified,13,114,136,173,97,50,134,33
+PL0299,Roštilj Nino Janković,restaurant,Podgorica,unverified,13,65,88,125,48,2,121,49
+PL0300,Savojo,restaurant,Podgorica,unverified,54,65,87,124,49,1,120,48
+PL0301,Stara Kuća,restaurant,Podgorica,unverified,55,68,91,128,52,5,124,47
+PL0302,Texas Ranch,restaurant,Podgorica,unverified,39,65,87,124,48,1,121,49
+PL0303,Treasures,restaurant,Podgorica,unverified,23,61,84,121,49,3,117,51
+PL0304,Ulix Gastro Bar,restaurant,Podgorica,unverified,22,62,84,121,50,3,117,51
+PL0305,Духовни Центар,restaurant,Podgorica,unverified,129,64,87,124,49,1,120,48
+PL0306,Маша,restaurant,Podgorica,unverified,28,63,86,123,49,1,119,49
+PL0307,Ognište,restaurant,Rožaje,unverified,35,198,220,,181,134,160,86
+PL0308,Carrubba,restaurant,Tivat,unverified,14,28,13,35,63,91,162,138
+PL0309,Gallardo steak house,restaurant,Tivat,unverified,35,26,12,37,62,89,164,137
+PL0310,Izlet,restaurant,Tivat,unverified,17,30,15,52,65,92,176,140
+PL0311,Mala Barka,restaurant,Tivat,unverified,18,25,10,37,60,87,164,135
+PL0312,Plaza,restaurant,Tivat,unverified,195,32,17,54,67,94,178,142
+PL0313,Ponta Veranda,restaurant,Tivat,unverified,11,28,13,36,63,90,163,138
+PL0314,Porto Bjelila,restaurant,Tivat,unverified,12,29,15,52,65,92,176,140
+PL0315,Recoletta,restaurant,Tivat,unverified,37,25,10,37,60,88,164,135
+PL0316,Restoran Lovćen,restaurant,Tivat,unverified,30,29,14,32,64,92,159,140
+PL0317,Sloga,restaurant,Tivat,unverified,10,30,15,53,65,93,176,140
+PL0318,Volat,restaurant,Tivat,unverified,26,25,10,37,60,88,164,135
+PL0319,Waikiki Beach Resort,restaurant,Tivat,unverified,18,28,13,36,63,91,163,138
+PL0320,Капернаум,restaurant,Tivat,unverified,10,29,15,52,65,92,176,140
+PL0321,Konoba Plus,restaurant,Tuzi,unverified,27,135,157,195,118,71,191,113
+PL0322,Konoba Stara Pjesma,restaurant,Tuzi,unverified,24,107,129,166,90,43,162,85
+PL0323,Niagara,restaurant,Tuzi,unverified,25,70,92,130,52,13,130,58
+PL0324,Zidine,restaurant,Tuzi,unverified,19,73,96,133,56,10,129,55
+PL0325,Cabo Havana Beach,restaurant,Ulcinj,unverified,505,74,96,133,37,86,202,132
+PL0326,Cruiser,restaurant,Ulcinj,unverified,9,67,89,126,30,79,195,125
+PL0327,Firenze,restaurant,Ulcinj,unverified,9,69,92,129,33,81,197,128
+PL0328,Fisherman Hari,restaurant,Ulcinj,unverified,131,68,90,128,32,80,196,126
+PL0329,Kafana Dubrovnik,restaurant,Ulcinj,unverified,15,64,86,124,28,76,192,122
+PL0330,Konoba Beki,restaurant,Ulcinj,unverified,17,66,89,126,30,78,194,125
+PL0331,Konoba Family,restaurant,Ulcinj,unverified,13,66,88,126,30,78,194,124
+PL0332,Konoba Hasanaga,restaurant,Ulcinj,unverified,18,64,86,124,28,76,192,122
+PL0333,Konoba kod Ranka,restaurant,Ulcinj,unverified,276,83,105,143,47,95,211,141
+PL0334,La Guitarra,restaurant,Ulcinj,unverified,35,68,90,127,31,79,196,126
+PL0335,Lovac,restaurant,Ulcinj,unverified,49,65,88,125,29,77,194,124
+PL0336,Restaurant Barbana,restaurant,Ulcinj,unverified,302,83,105,143,47,95,211,141
+PL0337,Restaurant Maestral,restaurant,Ulcinj,unverified,568,82,104,141,45,94,210,140
+PL0338,Restaurant Miguel De Cervantes,restaurant,Ulcinj,unverified,49,68,90,127,31,80,196,126
+PL0339,Restaurant Rekord,restaurant,Ulcinj,unverified,10,64,87,124,28,76,192,123
+PL0340,Royal,restaurant,Ulcinj,unverified,22,65,87,125,29,77,193,124
+PL0341,Steak Café,restaurant,Ulcinj,unverified,4,65,87,124,28,77,193,123
+PL0342,Terra Promessa,restaurant,Ulcinj,unverified,68,68,90,128,32,80,196,126
+PL0343,Jatak,restaurant,Šavnik,unverified,15,156,140,139,144,99,22,113
+PL0344,Moje Selo,restaurant,Šavnik,unverified,32,136,120,119,124,79,41,127
+PL0345,Koliba,restaurant,Žabljak,unverified,56,178,162,161,166,121,8,109
+PL0346,Konoba Luna,restaurant,Žabljak,unverified,18,177,161,160,165,120,0,103
+PL0347,Krčma Nostalgija,restaurant,Žabljak,unverified,14,176,160,159,165,120,1,102
+PL0348,Momčilov grad,restaurant,Žabljak,unverified,58,195,179,178,183,138,18,120
+PL0349,Nacionalni restoran Crno jezero,restaurant,Žabljak,unverified,488,184,168,167,172,127,7,110
+PL0350,Or'O,restaurant,Žabljak,unverified,15,177,161,160,165,120,0,103
+PL0351,Podgora,restaurant,Žabljak,unverified,16,177,161,159,165,120,1,103
+PL0352,Srce Porodično,restaurant,Žabljak,unverified,43,172,156,155,160,115,9,110
+PL0353,Tara,restaurant,Žabljak,unverified,12,177,161,159,165,120,1,103
+PL0354,Zlatni Papagaj,restaurant,Žabljak,unverified,31,178,162,161,166,121,1,104
+PL0355,Cheese Market,shop,Bar,unverified,27,37,60,97,1,49,165,96
+PL0356,Salute,shop,Budva,unverified,28,2,25,62,37,64,177,112
+PL0357,Vine Shop,shop,Budva,unverified,28,11,34,71,31,61,178,108
+PL0358,Fromagerie Ovchar,shop,Herceg Novi,unverified,33,47,32,69,82,109,193,157
+PL0359,Delicatesa,shop,Kotor,unverified,157,25,2,48,61,88,162,136
+PL0360,Goran's Farm,shop,Kotor,unverified,13,34,19,59,69,97,180,144
+PL0361,Gaga,shop,Podgorica,unverified,10,67,89,126,50,3,122,47
+PL0362,Mapo City,shop,Podgorica,unverified,34,62,85,122,49,3,118,50
+PL0363,Niksen Čavor,shop,Podgorica,unverified,42,65,87,124,48,1,120,49
+PL0364,Mijanović Vladimir - Gaga,shop,Ulcinj,unverified,7,66,89,126,30,78,194,125
+PL0365,Natural Products Linda,shop,Ulcinj,unverified,6,66,88,126,30,78,194,125
+PL0366,Buk,winery,Bar,multi_source,6,42,65,102,31,42,158,88
+PL0367,Cermeniza,winery,Bar,unverified,24,39,61,99,21,29,145,75
+PL0368,Garnet,winery,Bar,multi_source,17,51,73,110,33,40,156,87
+PL0369,Kalimut,winery,Bar,unverified,28,45,67,105,27,35,151,81
+PL0370,Vinarija Kopitović,winery,Bar,multi_source,10,42,65,102,30,41,157,87
+PL0371,Winery Dusan,winery,Bar,unverified,25,40,62,100,22,33,149,79
+PL0372,Marković Winery & Estate,winery,Cetinje,multi_source,15,47,70,107,80,42,155,90
+PL0373,Vinarija Lipovac,winery,Cetinje,multi_source,7,60,83,120,73,35,148,83
+PL0374,Vinarija Rakčević,winery,Cetinje,official_source,7,60,83,120,73,35,148,83
+PL0375,Vinarija Jokaš – Purple Eye Estate,winery,Danilovgrad,unverified,31,72,94,126,60,15,113,63
+PL0376,Castel Savina,winery,Herceg Novi,multi_source,22,60,45,5,95,122,158,170
+PL0377,Storia di Pietra,winery,Kotor,multi_source,73,45,30,70,80,104,191,152
+PL0378,Nardino,winery,Podgorica,unverified,24,62,84,122,49,3,118,51
+PL0379,Vinarija Bojanović,winery,Podgorica,official_source,50,69,91,129,58,17,125,64
+PL0380,Vinarija Krgović – Arhonto,winery,Podgorica,multi_source,19,70,93,130,56,8,122,54
+PL0381,Vinarija Mola,winery,Podgorica,multi_source,19,70,93,130,56,8,122,54
+PL0382,Vinarija Vukićević,winery,Podgorica,multi_source,50,69,91,129,58,17,125,64
+PL0383,World Wines,winery,Podgorica,unverified,47,63,85,122,50,4,118,51
+PL0384,13. Jul Plantaže – podrum Šipčanik,winery,Tuzi,multi_source,20,72,94,132,54,12,130,58

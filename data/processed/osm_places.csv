@@ -1,0 +1,392 @@
+osm_ref,name,type,lon,lat,name:en,addr:street,addr:housenumber,addr:city,addr:place,addr:postcode,opening_hours,phone,contact:phone,mobile,contact:mobile,website,contact:website,email,contact:email,cuisine,craft,shop,amenity,tourism,check_date
+node/420817791,Nevjesta Jadrana,konoba_restaurant,18.832118,42.379217,,,,,,,,,,,,https://nevjestajadrana.weebly.com/,,,,Montenegrin,,,restaurant,,
+node/421707472,Konoba Krstac,konoba_restaurant,18.800395,42.425573,,,,,,,,,,,,,,,,fish;grill,,,restaurant,,
+node/424982901,Vladika,konoba_restaurant,18.839947,42.398081,,,,,,,,,00382 67 220 141,,,http://vladika-restaurant.com,,,,regional,,,restaurant,,2024-08-26
+node/672176688,Restoran Most Bandovića,konoba_restaurant,19.782687,42.740626,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/695872523,Konoba Boka Bay,konoba_restaurant,18.752995,42.449299,,,,,,,Mo-Su 11:00-23:00,,,,,https://www.konobabokabay.me/,,,,seafood,,,restaurant,,
+node/695872530,Konoba Lanterna,konoba_restaurant,18.753966,42.448832,,,,,,,,,,,,,,,,Crno Gorski / Italian,,,restaurant,,
+node/776834787,Trg 21. Novembar,market,18.695174,42.514332,,,,,,,,,,,,,,,,,,,marketplace,,
+node/777306883,Konoba Adriatic,konoba_restaurant,18.556425,42.42721,,Njegoseva,18,Rose,,,,,,,,,,,,seafood,,,restaurant,,2026-05-02
+node/777306889,Konoba Aragosta,konoba_restaurant,18.556089,42.426619,,,,,,,,,,,,,,,,,,,restaurant,,
+node/973793828,Vodenica,konoba_restaurant,19.522869,42.825873,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/1287765597,Zelena Pijaca,market,18.836967,42.28447,,,,,,,Mo-Sa 07:00-15:00,,,,,,,,,,,,marketplace,,2026-03-31
+node/1298477769,Konoba Nišavić,konoba_restaurant,19.522716,42.823855,,Trg Vukmana Kruščića,14,Kolašin,,,Mo-Su 08:00-00:00,+382 69875239,,,,,,,,regional,,,restaurant,,2025-09-20
+node/1593372060,Gradska pjaca,market,18.5363,42.452011,,,,,,,Mo-Fr 07:00-15:00; Sa 06:00-15:00; May-Nov Su 08:00-13:00,,,,,,,,,,,,marketplace,,
+node/1720905605,Hedonija,konoba_restaurant,18.542311,42.450495,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/1720905614,Pizzeria Pic-Nic,konoba_restaurant,18.540832,42.451406,,,,,,,09:00-23:00,,,,,,,,,regional,,,restaurant,,
+node/1720905696,Tri Lipe,konoba_restaurant,18.535656,42.450391,,,,,,,,,,,,,,,,regional,,,restaurant,,2025-10-11
+node/1721115505,Feral,konoba_restaurant,18.535057,42.450436,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/1738476932,Kužina,konoba_restaurant,18.848133,42.292976,Kuzina,Žrtava fašizma,,,,,Mo-Su 06:00-01:00,,,,,,,,,regional,,,restaurant,,2025-05-20
+node/1738476935,Restoran Kralj,konoba_restaurant,18.839478,42.282844,,,,,,,"Mo-Su,PH 08:00-24:00",,,,,,,,,regional;mediterranean,,,restaurant,,2026-04-01
+node/1830267361,Krčma Nostalgija,konoba_restaurant,19.125554,43.154229,,,,,,,Mo-Su 08:00-23:00,,,,,,,,,regional,,,restaurant,,2026-06-27
+node/1888753390,Belveder,konoba_restaurant,18.943405,42.381471,,,,,,,,,,,,,,,,regional,,,restaurant,,2024-04-30
+node/1964672735,Tropico,konoba_restaurant,18.842139,42.284485,,,,,,,,,,,,,,,,pizza;italian;regional,,,restaurant,,2026-04-05
+node/1966715690,La Bocca,konoba_restaurant,18.847507,42.284941,,,,,,,,,,,,http://www.labocca.astoriamontenegro.com/,,,,regional;pizza;dessert,,,restaurant,,
+node/2056845040,Stara Kuća,konoba_restaurant,19.280486,42.45699,,Iva Andrića,,,,,,,,,,,,,,regional,,,restaurant,,
+node/2177749868,Recoletta,konoba_restaurant,18.699736,42.429644,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/2178677163,Zelena Pijaca,market,18.699565,42.429324,,,,,,,,,,,,,,,,,,,marketplace,,
+node/2201798005,Restoran Korzo,konoba_restaurant,18.925755,42.387827,,Ulica Njegoševa,24,,,,,+382675723,,,,,,,,local;pizza;breakfast;sandwich;chicken;pasta,,,restaurant,,2026-05-02
+node/2207530923,Демиџана,konoba_restaurant,19.091013,42.246132,,,,,,,,,,,,,,,,regional,,,restaurant,,2026-04-03
+node/2241785672,Konoba GUŠTI - Vrbanj,konoba_restaurant,18.512268,42.559083,,,,,,,,,,,,,,,,,,,restaurant,,
+node/2261626127,BAJERM - proizvodnja aluminijumske stolarije,market,18.543506,42.451375,,,,,,,,,,,,,,,,,,,marketplace,,
+node/2278796979,Konoba Portun,konoba_restaurant,18.949783,42.774902,,,,,,,Mo-Su 08:00-23:00,+382 40 212 336,,,,,,,,regional,,,restaurant,,
+node/2298263336,Zelena pijaca,market,20.16526,42.843712,,,,,,,,,,,,,,,,,,,marketplace,,
+node/2307733239,Krstac,konoba_restaurant,19.553341,42.984143,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/2317350068,Fisherman Hari,konoba_restaurant,19.200607,41.923808,,,,,,,,+382 85 72 14 48,,,,,,,,regional,,,restaurant,,
+node/2317356835,Galija,konoba_restaurant,18.962753,42.195065,,,,,,,,,,,,,,,,fish;regional;seafood,,,restaurant,,
+node/2320443035,Konoba Karača,konoba_restaurant,18.538377,42.451741,,,,,,,,,,,,,,,,,,,restaurant,,
+node/2360741300,Krojet,konoba_restaurant,19.82526,42.550478,Restaurant Krojet,Alipašina,,,,84325,Mo-Su 11:00-23:00,+382 69 467 656,,,,https://m.facebook.com/Krojet/,,krojet@hotmail.de,,regional,,,restaurant,,
+node/2392634820,Moje Selo,konoba_restaurant,19.089898,42.909414,,,,,,,Mo-Su 07:00-22:00,,,,,,,,,regional,,,restaurant,,
+node/2430539392,Pod Volat,konoba_restaurant,19.259752,42.435189,,,,,,,Mo-Su 07:00-00:00,,,,,,,,,regional,,,restaurant,,
+node/2430539393,Texas Ranch,konoba_restaurant,19.261898,42.436336,,Trg Božane Vučinić,2,Podgorica,,81000,,,,,,,,,,regional,,,restaurant,,
+node/2430553519,Nostalgija,konoba_restaurant,19.232295,42.436598,,Cetinjski put,,,,,,,,,,https://www.nostalgija.me/,,,,regional,,,restaurant,,
+node/2439782492,Srce Porodično,konoba_restaurant,19.104441,43.09538,Etno Selo Katun,,,,,,Mo-Su 07:30-23:00,,,,,,,,,local,,,restaurant,,
+node/2456049961,Koliba,konoba_restaurant,19.10222,43.123125,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/2474241681,M-Irena,konoba_restaurant,18.852045,42.287289,,,,,,,Mo-Su 08:00-00:00,067584321,,,,https://www.mirenagrill.me/,,,,regional,,,restaurant,,
+node/2488662018,Sočica,konoba_restaurant,18.841138,43.156769,,,,,,,Mo-Su 07:00-23:00,,,,,https://www.facebook.com/socicarestoran/,,,,fish;grill;local,,,restaurant,,
+node/2489212748,Ćevabdžinica Trebovina,konoba_restaurant,19.35823,43.356908,,,,,,,,,,,,,,,,balkan;regional,,,restaurant,,
+node/2489383004,Konoba Suza Evrope,konoba_restaurant,19.290496,43.162438,,,,,,,,,,,,,,,,balkan,,,restaurant,,
+node/2494762568,Savojo,konoba_restaurant,19.264189,42.443951,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/2539521682,Carrubba,konoba_restaurant,18.686932,42.446355,,Donja Lastva,BB,Tivat,,,,,,,,https://www.septemberhotels.com/,,,,regional,,,restaurant,,
+node/2641505651,Konoba David,konoba_restaurant,19.14188,42.035668,,,,,,,09:00-24:00,+38267357377,,,,https://www.daviddv.me/,,,,regional,,,restaurant,,
+node/2859632456,Gradska pijaca,market,19.830438,42.564766,,,,,,,,,,,,,,,,,,,marketplace,,
+node/2865884738,Zidine,konoba_restaurant,19.339741,42.411231,,,,Dinoša,,,,,,,,,,,,regional,,,restaurant,,
+node/2874735833,Zelena pijaca,market,19.263335,42.432605,,,,,,,Mo-Sa 08:00-21:00; Su 08:00-15:00,+38220625424,,,,,,,,,,,marketplace,,
+node/2890026806,Мotel Buče,konoba_restaurant,19.86264,42.823244,,Buče,,Berane,,84300,,,,,,,,,,regional,,,restaurant,,
+node/2964057031,Restaurant Aquarius,konoba_restaurant,18.839149,42.285848,,,,,,,,,,,,,,,,local;pizza,,,restaurant,,
+node/2992305482,Restoran Raj,konoba_restaurant,19.527247,42.87229,,,,,,,Mo-Su 07:00-00:00,067441206,,,,,,,,regional,,,restaurant,,
+node/3080013242,Konoba Luna,konoba_restaurant,19.119176,43.155002,,Njegoševa,9,,,,,,,,,https://www.tripadvisor.ru/Restaurant_Review-d4763428?m=19905,,,,regional,,,restaurant,,2026-07-28
+node/3102976407,MOJA Kafanica,konoba_restaurant,18.770211,42.424464,,Stari grad,369,,,85330,,+38269049653,,,,,,,,mediterranean;local,,,restaurant,,2024-08-26
+node/3103064433,Scorpion,konoba_restaurant,18.771145,42.425361,,Pjaca od Cirkula,,,,,,,,,,,,,,fish;pasta;mediterranean;italian;coffee_shop;seafood;regional;ice_cream;juice;pizza,,,restaurant,,2026-04-04
+node/3428636708,Konoba Vidikovac,konoba_restaurant,19.435178,42.795202,,,,,,,,,,,,,,,,local,,,restaurant,,
+node/3452449036,Kole,konoba_restaurant,18.92144,42.39216,,Bulevar Crnogorskih Junaka,12,Cetinje,,,Mo-Su 07:00-23:00,,+382 41 231 640,,,,,,,regional,,,restaurant,,2026-04-30
+node/3688365045,Mala Barka,konoba_restaurant,18.701759,42.42821,,Kalimanjska,,Tivat,,,,,,,,,,,,regional,,,restaurant,,
+node/3710496124,Freska,konoba_restaurant,18.537889,42.451615,,,,,,,,,,,,,,,,regional;fish,,,restaurant,,
+node/3724308723,Restoran Ribnica,konoba_restaurant,19.268426,42.438843,,Obala Ribnice,,,,,,,,,,,,,,regional,,,restaurant,,
+node/3729169552,Terra Promessa,konoba_restaurant,19.201098,41.923104,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/3769354300,Vuk,konoba_restaurant,19.048214,42.139362,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/3773468669,,winery,19.093196,42.20026,,,,,,,,,,,,,,,,,winery,,,,
+node/3810099087,Konoba Velji Mlin,konoba_restaurant,18.760503,42.360232,,,,,,,"Mo-Su,PH 07:30-22:00",,,,,,,,,local,,,restaurant,,
+node/3849854618,Pijaca,market,19.792178,42.732861,,,,,,,,,,,,,,,,,,,marketplace,,
+node/4002176543,Night in the garden,konoba_restaurant,19.092446,42.096762,,Vladimira Rolovića,,Bar,,85000,Mo-Su 08:00-23:00,+382 68 806 066,,,,https://raccoon.rest,,,,pizza;regional;italian;ice_cream;sandwich;seafood;fish;salad;pasta;dessert,,,restaurant,,
+node/4038397436,Kuca Plastike,market,18.713365,42.421266,,,,,,,Mo-Sa 08:00-21:00,,,,,,,,,,,,marketplace,,
+node/4111906489,Giardino,konoba_restaurant,18.910623,42.22395,,,,,,,,+382 33 682 333,,,,https://www.restorangiardino.com/,,kgolis@t-com.me,,local,,,restaurant,,
+node/4120982889,Aleksandar,konoba_restaurant,18.880811,42.280274,,,,,,,Mo-Su 07:00-00:00,,,,,,,,,local;seafood;pasta;mediterranean,,,restaurant,,
+node/4124270590,Трамонтана,konoba_restaurant,18.937028,42.20585,Tramontana,,,,,,Mo-Su 09:00-01:00,,,,,,,,,local;seafood;coffee_shop,,,restaurant,,
+node/4132487690,Fortuna,konoba_restaurant,18.93916,42.206441,,,,,,,,,,,,,,,,local;seafood;mediterranean,,,restaurant,,
+node/4133344195,Casablanca,konoba_restaurant,19.082134,42.114088,,,,,,,,,,,,,,,,local;seafood;mediterranean;italian,,,restaurant,,2025-06-02
+node/4135411989,Konoba Spilja,konoba_restaurant,19.133054,42.093713,,,,Stari Bar,,85000,Mo-Su 08:00-23:00,+38269063530,,,,www.konobaspilja.me,,,,local;seafood;coffee_shop,,,restaurant,,
+node/4143033600,Cruiser,konoba_restaurant,19.206019,41.923332,,,,,,,,,,,,,,,,italian;italian_pizza;mediterranean;local;coffee_shop,,,restaurant,,
+node/4193283776,Zelena pijaca,market,19.873701,42.846187,,,,,,,,,,,,,,,,,,,marketplace,,
+node/4200326594,La Guitarra,konoba_restaurant,19.261614,41.913208,,,,,,,Mo-Su 08:00-00:00,,,,,,,LaGuitarraUL@gmail.com,,chicken;balkan;seafood;regional;italian_pizza;fish;breakfast;pizza;mediterranean;pasta;coffee_shop;ice_cream,,,restaurant,,
+node/4207476298,Porto Adriatic,konoba_restaurant,18.580623,42.398355,,Žanjic,,Luštica,,85340,24/7,,,,,https://portoadriatic.me/,,office@portoadriatic.me,,mediterranean;Boka_Bay;Montenegrin,,,restaurant,,
+node/4229591792,Babaluu Bar & Ristorante,konoba_restaurant,18.837906,42.284238,,Mediteranska,53,Budva,,,Mo-Su 07:00-01:00,+382 69 122 000,,,,https://www.babaluu.me/,,info@babaluu.me,,cake;fish_and_chips;breakfast;international;pasta;tea;coffee_shop;pancake;diner;chicken;sandwich;balkan;pizza,,,restaurant,,
+node/4254488191,Konoba Kula,konoba_restaurant,19.134262,42.094025,,,,,,,Su-Th 11:00-22:00; Fr-Sa 11:00-01:00,+38267341305,,,,www.kulastaribar.me,,info@kulastaribar.me,,regional,,,restaurant,,
+node/4256747989,Konoba Krivokapic,konoba_restaurant,18.77978,42.744552,,,,,,,07:00-23:00,+382 68 053 181,,,,,,,,regional,,,restaurant,,2024-06-16
+node/4257763990,Rivijera,konoba_restaurant,18.837716,42.278574,,,,,,,11:00-24:00,+382 68 665 875,,,,,,,,regional,,,restaurant,,2024-10-17
+node/4269654997,Zlatni Papagaj,konoba_restaurant,19.118651,43.154868,,,,,,,,,,,,,,,,balkan;mediterranean,,,restaurant,,2026-07-28
+node/4273405102,Forte Rose,konoba_restaurant,18.556268,42.428401,,,,,,,,+38267377311,,,,https://www.forterose.me/,,,,local;steak_house;fish;pasta,,,restaurant,,
+node/4285653711,Tri Ribara,konoba_restaurant,18.881293,42.27986,,,,,,,Mo-Su 12:00-00:00,,,,,https://triribara.com,,,,local;seafood;pasta;mediterranean,,,restaurant,,
+node/4308356524,"Konoba ""Bokeški Gušti""",konoba_restaurant,18.739172,42.460461,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/4313181486,Dubirog Perovića,konoba_restaurant,19.752607,42.732746,,,,,,,"Mo-Su 10:00-22:00, Oct-Apr off",+382 69 256467,,,,,,dubirogp@gmail.com,,regional,,,restaurant,,
+node/4325031391,Steak Café,konoba_restaurant,19.208556,41.930565,,,,,,,,,,,,,,,,steak_house;balkan,,,restaurant,,
+node/4325639021,Lovac,konoba_restaurant,19.238503,41.915672,,,,,,,,,,,,,,,,balkan;fish,,,restaurant,,
+node/4335109493,Konoba Portun,konoba_restaurant,18.764665,42.444958,,Donji put,168,Dobrota,,85330,Mo-Sa 08:00-24:00,+382 68 086 101,,,,https://www.konobaportun.com/,,,,fish;seafood;regional,,,restaurant,,
+node/4335317197,Restoran Galija,konoba_restaurant,18.897273,42.245391,,Jadranska magistrala,,,,,24/7,,+382 69100008,,,,,,,burger;regional;ice_cream;grill;cake;pasta;pancake;pizza;fish_and_chips;italian_pizza;fish;seafood;mediterranean;local,,,restaurant,,
+node/4335945792,Or'O,konoba_restaurant,19.120179,43.155005,,,,,,,,,,,,,,,,regional,,,restaurant,,2026-06-26
+node/4338003502,Royal,konoba_restaurant,19.238916,41.916859,,,,,,,08:00-24:00,,,,,,,,,regional;kebab;pizza,,,restaurant,,2023-05-31
+node/4341903633,Plaza,konoba_restaurant,18.682909,42.38645,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/4352238289,Grill basta & picerija Trpeza,konoba_restaurant,18.80464,42.283892,,,,,,,,+38269951222,,,,,,,,local;seafood;fish;pasta;pizza;sandwich;steak_house,,,restaurant,,
+node/4355826945,Bankana National Restoran,konoba_restaurant,18.902525,42.24391,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/4376875916,Waikiki Beach Resort,konoba_restaurant,18.686564,42.440913,,Obala Seljanovo,,,,85320,,+38269141700,,,,https://www.waikikibeach-tivat.com/,,info@waikikibeach-tivat.com,,burger;fish;barbecue;regional;pizza;sandwich,,,restaurant,,
+node/4376879119,Bajova Kula,konoba_restaurant,18.734649,42.483742,,,,,,,,,,,,,,,,fish;fine_dining;local,,,restaurant,,
+node/4381185390,,konoba_restaurant,18.906602,42.224889,,,,,,,,,,,,,,,,regional;pizza;pancake,,,restaurant,,
+node/4398162799,Marienplatz,konoba_restaurant,19.262479,42.442539,,Njegoševa,34,Podgorica,,81000,,,,,,https://marienplatz.me,,,,regional;bavarian,,,restaurant,,2023-06-11
+node/4398228789,Jadran kod Krsta,konoba_restaurant,18.838577,42.281989,,,,,,,,+382 68 033 180;+382 69 030 180;+382 68 068 664,,,,https://restaurantjadran.me/,,restaurant-jadran@t-com.me,,mediterranean;balkan;regional;seafood,,,restaurant,,2026-04-01
+node/4400722989,Crna Gora,konoba_restaurant,18.925377,42.389129,,,,,,,Mo-Fr 08:00-23:00,,,,,,,,,balkan,,,restaurant,,2026-08-06
+node/4400732590,Roštilj Nino Janković,konoba_restaurant,19.267891,42.433779,Rostilj Nino Jankovic,,,,,,Mo-Fr 07:00-22:00,,,,,,,,,regional,,,restaurant,,2025-06-11
+node/4400738189,Domaći ukus,konoba_restaurant,19.264134,42.434673,,Oktobarske revolucije,91,,,,,,,,,,,,,local;pizza;regional,,,restaurant,,2023-05-20
+node/4400790590,Konoba Picerija Cetinje,konoba_restaurant,18.925722,42.388742,,,,,,,,+382 67 807 485,,,,,,,,pizza;balkan,,,restaurant,,2026-07-01
+node/4401310789,Konoba Dank,konoba_restaurant,19.263822,42.44333,,,,,,,,,,,,,,,,,,,restaurant,,
+node/4407485292,Citadela,konoba_restaurant,19.133547,42.093666,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/4407524789,Konoba Bedem,konoba_restaurant,19.133755,42.093739,,,,,,,Mo-Su 09:00-00:00,+382 69 666 336,,+382 69 777 220,,,,,,regional,,,restaurant,,
+node/4407545089,Парадизо,konoba_restaurant,18.940434,42.206024,Paradisio,,,,,,,,,,,,,,,regional;local;balkan,,,restaurant,,
+node/4407814915,Vinoteka,konoba_restaurant,18.923466,42.389886,,Ulica Njegoševa,103,Cetinje,,81250,Mo-Su 07:30-00:30,+38269267454,,,,https://www.instagram.com/vinoteka_cetinje/,,,,regional;pizza,,,restaurant,,2025-10-15
+node/4413211190,Nutricia,konoba_restaurant,18.956771,42.773328,Nutricia,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/4413297489,,konoba_restaurant,18.953466,42.77809,Roštilj Merak,,,,,,,,,,,,,,,balkan,,,restaurant,,
+node/4414393493,Konoba Roma,konoba_restaurant,18.771367,42.423745,,,298,Kotor,Stari Grad,,Mo-Su 08:00-01:00,,,,,,,,,local,,,restaurant,,2026-04-05
+node/4425094689,Soko,konoba_restaurant,18.950922,42.77336,,Novice Cerovića,,,,,Mo-Su 07:00-22:00,,,,,,,,,regional;mediterranean;international;local,,,restaurant,,
+node/4494835126,Konoba Langust,konoba_restaurant,18.892579,42.268039,,,,,,,,,,,,,,,,seafood,,,restaurant,,
+node/4529394893,,konoba_restaurant,19.285241,42.441258,,Medunska,18,,,81000,,+38268273373,,,,,,,,balkan;barbecue,,,restaurant,,
+node/4595260289,,konoba_restaurant,18.525632,42.456648,Pizzeria Forte,,,,,,,,,,,,,,,sandwich;pasta;pizza;local,,,restaurant,,
+node/4626017290,,konoba_restaurant,18.939219,42.206909,Balkan,,,,,,,,,,,,,,,balkan,,,restaurant,,
+node/4779749729,Delicatesa,shop,18.77194,42.425792,,,,,,,,,,,,,,,,,,deli,,,
+node/4824566221,,konoba_restaurant,19.213505,41.929822,Restaurant   Rozafa,Buleverdi Gjergj Kastrioti Skënderbeu,,,,85360,24/7,0038269733050,,,,,,rozafaul@gmail.com,,balkan,,,restaurant,,
+node/4836607097,Ulix Gastro Bar,konoba_restaurant,19.234603,42.438728,,Radoja Dakića,,Podgorica,,81000,Mo-Su 08:00-24:00,,,,,,,,,regional,,,restaurant,,
+node/4836607099,Plan B,konoba_restaurant,19.234917,42.438988,,Radoja Dakića,14,Podgorica,,81000,Mo-Su 08:00-00:00,,,,,,,,,regional,,,restaurant,,
+node/4852836851,Zelena Pijaca,market,19.120481,43.156193,,,,,,,,,,,,,,,,,,,marketplace,,2026-07-28
+node/4881654176,Dubrava Konoba,konoba_restaurant,19.152717,42.030213,,,,,,,Mo-Su 06:30-12:00,,,,,,,,,,,,restaurant,,
+node/4943625716,Resto Bar Taraca,konoba_restaurant,18.77179,42.427154,,Tabaćina,556,Kotor,,85330,Mo-Su 08:00-00:00,+38267000855,,,,https://www.facebook.com/Resto-Bar-Taraca-101819608703506,,,restaurantkotor@gmail.com,regional,,,restaurant,,
+node/4951381288,Konoba Zago,konoba_restaurant,18.891402,42.266593,,,,,,,Mo-Su 08:00-00:00,,,,,,,,,,,,restaurant,,
+node/4958533422,Verige65,konoba_restaurant,18.686637,42.478759,,,,,,,Mo-Su 12:00-01:00,+382 67656575,,,,https://verige65.com/,,verige65@gmail.com,,regional,,,restaurant,,
+node/4983711622,Konoba Ribar,konoba_restaurant,18.674617,42.48421,,Jadranska magistrala,,,,,Mo-Su 11:00-00:00,,,,,,,,,fish,,,restaurant,,
+node/5005516725,Custo,konoba_restaurant,18.890401,42.270938,,,,,,,Mo-Su 08:00-22:00,,,,,,,,,balkan,,,restaurant,,
+node/5043126421,Jatak,konoba_restaurant,19.075192,42.977953,Jatak,,,,,,,,,,,,,,,balkan;regional,,,restaurant,,
+node/5046601921,,konoba_restaurant,18.658345,42.456176,Piccadilly Kafana,,,,,,Mo-Su 07:00-00:00,,,,,,,,,balkan;grill;breakfast;coffee_shop;local;international;croatian,,,restaurant,,
+node/5046739521,,konoba_restaurant,18.654475,42.454257,Zotto Capellino,,,,,83343,Mo-Su 07:00-00:00,+38267551995,,,,,,,,italian;breakfast;coffee_shop;local;pasta;pizza;mediterranean;balkan,,,restaurant,,
+node/5092149522,Kusta Konoba,konoba_restaurant,18.890221,42.271754,,,,,,,Mo-Su 08:00-22:00,,,,,,,,,regional;breakfast;grill;seafood;friture;balkan;chicken;barbecue,,,cafe,,
+node/5103673323,Mercur,konoba_restaurant,18.838648,42.290105,,Popa Jola Zeca,,,,,,,,,,http://www.mercursystem.com,,,,grill;local;regional,,,restaurant,,2026-04-04
+node/5105269725,Konoba Portun,konoba_restaurant,18.838007,42.278433,,,,,,,,,,,,http://konobaportun.com,,,,,,,restaurant,,
+node/5105269727,Konoba Stari Grad,konoba_restaurant,18.837002,42.278214,,,,,,,,+382 63 225 410,,,,http://www.konobastarigrad.me/?lang=en,,,,,,,restaurant,,2026-04-08
+node/5121436121,Kod Iva,konoba_restaurant,18.840299,42.28729,,Blaža Jovanovića,19,Budva,,,,,,,,,,,,balkan,,,restaurant,,
+node/5155114322,Fromagerie Ovchar,shop,18.611505,42.387684,Fromagerie Ovchar,,,Radovići,Begovići,85323,"May-Oct Mo-Sa 10:00-18:00; Nov-Apr off \""by appointment\""",+382 68 769 277,,,,https://ovchar.me,,,,,,cheese,,,
+node/5210688852,Slavija,konoba_restaurant,19.520547,42.824563,Slavija,,,,,,Mo-Su 07:00-23:00,,,,,,,,,pasta;balkan;barbecue;local;coffee_shop,,,restaurant,,
+node/5465233870,Zelena pijaca,market,19.244623,42.44812,,Blaža Jovanovića,,,,,,,,,,,,,,,,,marketplace,,
+node/5478386221,Konoba Vidikovac,konoba_restaurant,18.89858,42.827239,,,,,,,,,,,,,,,,,,,cafe,,
+node/5524897367,Маша,konoba_restaurant,19.252116,42.441564,,Bulevar Svetog Petra Cetinjskog,34,Podgorica,,81000,,,,,,,,,,regional,,,restaurant,,
+node/5761993217,Konoba Galeb,konoba_restaurant,18.965625,42.199477,,,,,,,,,,,,,,,,local,,,restaurant,,
+node/5765698854,"Коноба ""S&M""",konoba_restaurant,18.938695,42.206535,"Conoba \""S&M\""",,,,,,,,,,,,,,,regional;local;balkan,,,restaurant,,
+node/5765816553,,konoba_restaurant,19.024588,42.355991,Mostina,Cetinje - Rijeka Crnojevića,,,,,,,,,,,,,,local;fish,,,restaurant,,
+node/5772891453,Катић,konoba_restaurant,18.938962,42.206528,Katič,,,,,,,,,,,,,,,seafood;mediterranean;regional;grill;local;balkan,,,restaurant,,
+node/5775567753,,shop,18.576126,42.410465,,,,,,,,,,,,,,,,,,wine,,,
+node/5808540353,Konoba Njeguška sijela,konoba_restaurant,18.821475,42.42763,,,,,,,,+382 67 527 346,,,,,,,,regional,,,restaurant,,
+node/5810979727,Konoba More,konoba_restaurant,18.892136,42.267587,,,,,,,,,,,,,,,,,,,restaurant,,
+node/5843107757,Konoba Trpeza,konoba_restaurant,18.771521,42.425512,,Pjaca od mlijeka,,Kotor,,85330,,+382 69 345 290,,,,,,,,fish,,,restaurant,,
+node/5899212685,,konoba_restaurant,18.520638,42.457871,Taverna Pronto Presto,Šetalište 5 Danica,3,,,,Mo-Su 09:00-00:00,+38231345591,,,,https://tavernaprontopresto.com/,,,,balkan,,,restaurant,,
+node/5911022086,"Konba ""SM""",konoba_restaurant,18.939568,42.207882,,XII,10,,,,,,,,,,,,,balkan;seafood,,,restaurant,,
+node/5913659286,,konoba_restaurant,18.901109,42.797606,Restaurant Plaza,,,,,,,,,,,,,,,fine_dining;balkan;pizza,,,restaurant,,
+node/5915398517,,konoba_restaurant,19.930536,42.605551,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/5928875868,,market,19.873834,42.843097,,,,,,,,,,,,,,,,,,,marketplace,,
+node/5941015115,Viline Vode,konoba_restaurant,19.553399,42.831032,,,,,,,,,,,,,,,,balkan;traditional,,,restaurant,,
+node/6029968894,Konoba Beki,konoba_restaurant,19.243541,41.913465,,,,,,,,,,,,,,,,,,yes,,,
+node/6065622087,Ognište,konoba_restaurant,20.17264,42.813834,,,,,,,Mo-Fr 07:00-23:00,,,,,,,,,regional;balkan;coffee_shop;local,,,restaurant,,
+node/6146237686,,konoba_restaurant,18.986325,43.201706,Nedajno Restaurant,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/6321157785,Treasures,konoba_restaurant,19.233009,42.437806,,Cetinjski put,,,,81000,Mo-Su 06:00-00:00,020336969,,,,http://www.chefs-treasures.me,,,,turkish;balkan,,,restaurant,,
+node/6327491588,,konoba_restaurant,18.754241,42.442131,Bokeljski Dvori,,,,,,,+38232336113,,,,https://hotelbokeljskidvori.com/,,bokeljskidvor@t-com.me,,local,,,restaurant,,
+node/6364465087,Salute,shop,18.843577,42.294577,,,,,,,,,,,,,,,,,,wine,,,2024-08-07
+node/6402521719,Katun Raković,konoba_restaurant,19.685405,42.88976,,,,,,,,+382 68 020 852,,,,,,rakovic.stevo@gmail.com,,traditional;local,,,restaurant,,
+node/6412143652,Restaurant Sirius,konoba_restaurant,18.839124,42.288743,,,,Budva,,,,,,,,,,,,pizza;regional,,,restaurant,,2026-04-02
+node/6412163916,Restaurant Rekord,konoba_restaurant,19.209964,41.930862,,Gjergj Kastrioti - Skënderbeu / Maršal Tito,,Ulcinj,,,,,,,,,,,,regional,,,restaurant,,
+node/6421749185,,konoba_restaurant,19.185286,42.456308,Konoba Ogniste,,,,,,,,,,,,,,,regional;breakfast;international;coffee_shop,,,restaurant,,
+node/6423135829,Konoba kod Ranka,konoba_restaurant,19.341001,41.867361,,,,,,,Mo-Su 11:00-23:00,,,,,,,,,,,,cafe,,
+node/6450852563,Nacionalni restoran Crno jezero,konoba_restaurant,19.097398,43.147519,,,,,,,Mo-Su 08:00-23:00,,,,,,,,,american;asian;coffee_shop;ice_cream;fish;french;international;italian;kebab;mediterranean;seafood;noodle;pizza;regional,,,restaurant,,2025-07-24
+node/6466538285,Aurora,konoba_restaurant,18.599486,42.437957,,Kumbor,,,,,,,,,,,,,,pizza;regional,,,restaurant,,2023-08-04
+node/6479077886,,konoba_restaurant,18.921945,42.397871,Pecenjara Verige,Ulica Mojkovačka,23,,,81250,,,,,,,,,,regional,,,restaurant,,2025-05-30
+node/6487897886,Kula Nekovića,konoba_restaurant,19.833272,42.564908,,Čaršijska,2,,,,,,,,,,,,,regional,,,restaurant,,
+node/6521179785,Konoba Timor,konoba_restaurant,18.597919,42.730722,Restaurant Timor,,,,,,07:00-23:00,+382 67 540 101,,,,,,,,local;pancake;sandwich;ice_cream;fish;regional,,,restaurant,,2024-06-16
+node/6557507270,Konoba Barba,konoba_restaurant,18.763474,42.468663,,,,,,,Mo-Su 08:00-24:00,+38268479660,,,,,,,,regional;italian;fish;kebab;noodle,,,restaurant,,
+node/6602228785,Restoran Lovćen,konoba_restaurant,18.6834,42.460252,Restaurant Lovcen,Lepetane,,,,85330,Mo-Su 09:00-00:00,+38269509094,,,,,,,,burger;pasta;italian;international;grill;local,,,restaurant,,
+node/6620972818,Steak & Fish,konoba_restaurant,19.125422,42.078924,Steak & Fish,Tomba b.b,,,,,Mo-Su 07:00-00:00,+38230685372,,,,,,,,mediterranean;fish;local;seafood;fine_dining,,,restaurant,,
+node/6643616485,,konoba_restaurant,18.771914,42.425259,Przun,Pjaca od zatvora,397,,,85330,,+382 69 343 061,,,,https://www.przun.me/,,przunkotor@gmail.com,,breakfast;diner;fish;grill;local;mediterranean;pasta;seafood;steak_house,,,restaurant,,
+node/6656178199,,shop,18.771395,42.425918,,,,,,,,,,,,,,,,,,wine,,,
+node/6656178552,,shop,18.771614,42.423619,Acruvium,,,,,,,,,,,,,,,,,wine,,,
+node/6656188411,Pržun,konoba_restaurant,18.772062,42.424884,,Pjaca od Sv. Josipa,397,Kotor,,85330,09:00-23:30,+382 69 343061,,,,https://www.przun.me/,,przunkotor@gmail.com,,mediterranean;fish;diner;coffee_shop;breakfast;grill;local;pasta;seafood,,,restaurant,,
+node/6665823124,Tara,konoba_restaurant,19.126163,43.153037,Tara,Božidara Žugića,,,,84220,Mo-Su 07:00-23:00,,,,,,,zoranrondovic87@gmail.com,,balkan,,,restaurant,,2025-07-28
+node/6711644086,,winery,19.320055,42.37552,Sipčanik cellar,,,,,,,,,,,,,,,,winery,,,,
+node/6769322133,Restoran TavèRna,konoba_restaurant,18.922368,42.392007,,,,,,,"Mo-Su,PH 08:00-23:00",,,,,,,,,balkan;pizza,,,restaurant,,2026-11-09
+node/6784647085,,konoba_restaurant,19.204166,41.92566,Restaurant Shkëndija,,,,,,,,,,,,,,,italian_pizza;burger;breakfast;balkan,,,restaurant,,
+node/6796438986,Druga Kuca,konoba_restaurant,18.840269,42.288247,,,,,,,,,,,,,,,,balkan,,,restaurant,,
+node/6802435589,Grahovac 1858,konoba_restaurant,18.679206,42.649164,,,,,,,Mo-Su 07:00-23:00,+38269316939,,,,https://www.facebook.com/profile.php?id=100064173545818,,,,regional,,,restaurant,,
+node/6815501187,Beer Academy,konoba_restaurant,19.247997,42.441747,,Moskovska,2-9,,,,Mo-Su 06:30-00:00,,,,,,,,,balkan;grill;pasta;regional,,,restaurant,,
+node/6830309748,Bocun,konoba_restaurant,18.937794,42.206751,,,,,,,,,,,,,,,,local,,,restaurant,,
+node/6833825185,,konoba_restaurant,18.649122,42.486611,Konoba Catovica Mlini,,,,,85338,,+ 382 32 373 030,,,,https://www.catovica-mlini.com/,,catovicamlini@t-com.me,,seafood;balkan,,,restaurant,,
+node/6877564885,Konoba Bonazza,konoba_restaurant,18.764918,42.445342,,Donji put,170,Dobrota,,85330,08:00-24:00,+382 63 270 250,,,,,,bonazzakotor@gmail.com,,,,,restaurant,,
+node/6879330988,,shop,19.573405,42.949113,,,,,,,,,,,,,,,,,,wine,,,
+node/7040665385,,konoba_restaurant,18.950643,42.768232,Caffe Restaurant Park,,,,,,,,,,,,,,,balkan;cake;coffee_shop;diner;fish;pizza,,,restaurant,,
+node/7042270828,Konoba Makina Vucinica,konoba_restaurant,19.144899,42.04859,,,,,,,Mo-Su 08:00-01:00,+38269282277,,,,,,,,,,,restaurant,,
+node/7107889087,Konoba Old Town,konoba_restaurant,19.134108,42.093935,Konoba Old Town,,,,,,,,,,,,,,,,,,restaurant,,
+node/7131226433,Gallardo steak house,konoba_restaurant,18.694362,42.432757,,Arsenalska,,Tivat,,,Mo-Su 12:00-23:00,+38267077721,,,,@gallardo.montenegro,,,,regional;burger;american;seafood,,,restaurant,,
+node/7234672186,Mornar,konoba_restaurant,19.094056,42.098802,Mornar,Jovana Tomaševića,,,,85000,Mo-Su 07:00-23:00,,,,,http://restoranmornar.me,,,,chinese;local;grill,,,restaurant,,
+node/7351393958,Arsenal Elektro,market,18.704997,42.425108,,,,,,,,,,,,,,,,,,,marketplace,,
+node/7351394533,DADI,market,18.713533,42.421627,,,,,,,,,,,,,,,,,,,marketplace,,
+node/7359446046,Zelena pijaca Seljanovo,market,18.695395,42.440238,,,,,,,,,,,,,,,,,,,marketplace,,
+node/7619603994,Konoba Amanet,konoba_restaurant,19.544255,42.774836,Konoba Amanet,,,,,,,068140140,,,,,,cepic.v@t-com.me,,,,,restaurant,,
+node/7792281185,Zvono,konoba_restaurant,18.84143,43.153415,,,,,,,Mo-Su 08:00-21:45,,,,,https://zvono.me/,,,,balkan;breakfast;chicken;diner;grill;local,,,restaurant,,
+node/7834198085,,konoba_restaurant,18.734877,42.331626,Tres Olives,Glavaticici,,,,,Mo-Su 10:00-22:00,+382 69 634 058,,,,,,,,fish;local,,,restaurant,,
+node/7837805285,,konoba_restaurant,18.584184,42.440558,Flamingo,Kumbor,,,,,,,,,,,,,,fish;italian_pizza;local;pizza,,,restaurant,,
+node/7944597512,Restaurant Miguel De Cervantes,konoba_restaurant,19.20168,41.923637,,Stari grad,,Ulcinj,,85360,Mo-Su 07:00-22:00,+382 67600405,,,,http://hotelpalatavenezia.com/en/restaurant/,,realestate@t-com.me,,regional;international;local;mediterranean;fish,,,restaurant,,
+node/7997452886,,shop,19.172477,42.434228,Winery Vukicevic,"Ulica 2, broj 24, Beri",,,,81000,Mo-Su 09:00-18:00,0038267254115,,,,https://www.vukicevic.co.me/,,vukiceviccompany@t-com.me,,,,wine,,,
+node/8241698174,Konoba Bulevar,konoba_restaurant,18.951416,42.766732,,Bulevar 13. jul,,Nikšić,,,,,,,,,,,,,,,restaurant,,
+node/8669122517,Šebelj,konoba_restaurant,18.801639,42.308229,Shebel,,,,,,,,,,,,,,,balkan;fish;grill,,,restaurant,,
+node/8868109945,Konoba Ksenija,konoba_restaurant,19.193324,42.413972,,,,,,,,,,,,,,,,,,,restaurant,,
+node/8884085817,Garnet,winery,19.111912,42.217244,,Godinje,,Virpazar,,81305,Mo-Su 12:00-19:00,,,,,,,,,,winery,,,attraction,
+node/8929087466,Konoba Lanterna,konoba_restaurant,19.260152,42.43689,,Kralja Nikole,36,Podgorica,,81000,Mo-Fr 08:00-23:00; Sa-Su 12:00-23:00,+382 67 361 981,,,,https://lanterna.me,,lanternapg@gmail.com,,pizza;italian;regional,,,restaurant,,
+node/8972723918,Vine Shop,shop,18.897363,42.255109,,,,,,,,,,,,,,,,,,wine,,,
+node/8993892548,Tri Šešira,konoba_restaurant,19.356927,43.361901,,,,,,,,,,,,,,,,balkan;regional,,,restaurant,,
+node/9260609114,Porto Bjelila,konoba_restaurant,18.665429,42.405167,,,,,,,08:00-23:00,,,,,,,,,pizza;regional;seafood,,,restaurant,,
+node/9775848295,Mapo City,shop,19.24318,42.440322,,Šeika Zaida,19/4,Podgorica,,81000,,,,,,,,,,,,wine,,,2023-10-31
+node/9857858617,La piazzetta,konoba_restaurant,18.771059,42.425359,La Piazzetta,Pjaca od Cirkula,,,,,,,,,,,,,,fish;pasta;mediterranean;italian;coffee_shop;seafood;regional;pizza,,,restaurant,,2026-04-04
+node/9879452117,Restoran Ribnjak,konoba_restaurant,19.514501,42.665417,,,,,,,,,,,,,,,,balkan;fish;local;regional,,,restaurant,,
+node/9888683580,Konoba Plus,konoba_restaurant,19.532875,42.48826,,,,,,,,,,,,,,,,,,,cafe,,
+node/9914876307,Mijanović Vladimir - Gaga,shop,19.180403,41.942152,,,,,,,,+382 69 082 189,,,,,,,,,,farm,,,
+node/9924502496,Natural Products Linda,shop,19.198954,41.935092,,,,,,,,+38267204613,,,,,,,,,,farm,,,
+node/9972199317,,shop,18.703203,42.485419,,,,,,,,,,,,,,,,,,wine,,,
+node/9975884210,Konoba Family,konoba_restaurant,19.24795,41.912936,,,,,,,,,,,,,,,,pizza,,,restaurant,,
+node/9983241396,Uzgajalište Školjki,konoba_restaurant,18.672418,42.459419,,Kamenari,,,,,Mo-Su 09:00-19:00,+382 68 751 674,,,,,,,oystermontenegro@gmail.com,seafood;regional,,,restaurant,,
+node/9983571593,Locanda,konoba_restaurant,18.700664,42.484972,,,,,,,,,,,,,,,,regional;seafood;coffee_shop;italian;mediterranean;pasta;fish,,,restaurant,,2026-08-05
+node/9986478940,Katun Kamp Gradine,konoba_restaurant,19.98676,42.602135,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/10069167524,,shop,18.536183,42.452057,,,,,,,,,,,,,,,,,,cheese,,,
+node/10078075533,Konoba Galeb,konoba_restaurant,18.837119,42.278299,Konoba Galeb,Vrzdak,11,Budva,,85310,,,,,,,,,,balkan,,,restaurant,,2026-07-12
+node/10078112109,Sambra,konoba_restaurant,18.837373,42.278424,,,,,,,,,,,,,,,,pizza;italian;regional,,,restaurant,,2024-10-17
+node/10088620917,Mondo,konoba_restaurant,18.587269,42.438669,,Kumbor,,,,,,+38268701301,,,,,,mondokumbor@gmail.com,,barbecue;fish;italian_pizza;local,,,restaurant,,
+node/10099097021,Capri,konoba_restaurant,18.879425,42.280762,,,,Rafailovići,,,Mo-Su 07:00-24:00,,,,,,,,,italian;pizza;regional,,,restaurant,,2026-04-07
+node/10101638118,Konoba Demizana,konoba_restaurant,18.836568,42.279484,,Slovenska obala,3,,,85310,Mo-Su 10:00-00:00,+38233455028,,,,,,,,mediterranean;seafood,,,,,2025-10-23
+node/10125023641,Pizzeria Calabria,konoba_restaurant,19.266441,42.440751,,Miljana Vukova,57,Podgorica,,81000,Mo-Fr 08:00-24:00; Sa-Su 12:00-24:00,+382 69 183 000,,,,https://calabriapodgorica.business.site,,,,pizza;balkan,,,restaurant,,
+node/10140041117,Protokol,konoba_restaurant,19.263732,42.455651,,,,,,,Mo-Su 08:00-00:00,,,,,,,,,balkan;pizza;sandwich,,,restaurant,,
+node/10143256917,,shop,19.261448,42.441162,,,,,,,,,,,,,,,,,,wine,,,
+node/10160023126,Ponta Veranda,konoba_restaurant,18.687107,42.440121,,,,,,,Mo-Su 13:00-23:00,+38267563985,,,,,,,,regional,,,restaurant,,
+node/10308870409,"Konoba ""Stara kuca""",konoba_restaurant,18.536638,42.452065,"Konoba \""Stara kuca\""",Ulica Nikole Đurkovića,18,,,,,,,,,,,,,balkan;coffee_shop;italian;mediterranean;pasta;regional;seafood,,,restaurant,,
+node/10308904948,Pekara Bistro & Cafe,konoba_restaurant,18.950675,42.771828,,,,,,,,,,,,,,,,pizza;regional;coffee_shop;sandwich,,,restaurant,,
+node/10601035206,Komovi,konoba_restaurant,18.836182,42.288696,,,,,,,,,,,,,,,,balkan,,,restaurant,,
+node/10946063117,Ravnjak,konoba_restaurant,19.411587,42.989606,,,,,,,,,,,,,,,,local,,,restaurant,,
+node/10963661615,Духовни Центар,konoba_restaurant,19.262142,42.442528,Spiritual centre,Njegoševa,27,Podgorica,,81000,Mo-Sa 08:00-22:00,+382 67243528,,,,,,,,regional,,,restaurant,,
+node/10968913005,Konoba Lasta,konoba_restaurant,18.845779,43.347839,,,,,,,,,,,,,,,,,,,restaurant,,
+node/10985082989,Voda u Krǔ,konoba_restaurant,19.044073,42.236561,,Ulica Zeleni Pojas,2,,,,,,,,,,,,,balkan,,,restaurant,,
+node/11016474949,La Parisienne,konoba_restaurant,19.234744,42.439265,,Radoja Dakića,18,,,,,,,,,,,,,coffee_shop;pizza;regional;sandwich;burger;italian;chicken;french;cake;juice;pasta;crepe;bakery;breakfast;italian_pizza;local;salad,,,restaurant,,2024-04-12
+node/11035846692,Konoba Lesendro,konoba_restaurant,19.022375,42.356187,,,,,,,,+382 68 888 988,,,,,,,,regional,,,restaurant,,
+node/11046089585,World Wines,winery,19.239513,42.437956,,Marka Radovića,111,,,,Mo-Fr 10:00-20:00; Sa 10:00-16:00,,,,,https://worldwines.me,,,,,winery,,,,
+node/11048673034,,konoba_restaurant,19.048639,42.139378,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/11057492886,Kuća Pub,konoba_restaurant,18.838536,42.278426,,Cara Dušana,21,,,,,+382 69 218216,,,,https://www.instagram.com/kucapub/,,,,mediterranean;balkan;burger,,,restaurant,,2026-04-05
+node/11096968492,INCONTRO bar & food konoba,konoba_restaurant,18.767601,42.415032,,,,,,,,,,,,,,,,,,,restaurant,,
+node/11152699659,Restoran Mastika,konoba_restaurant,19.076125,42.566942,,,,,,,,,+382 67 170 270,,,,,,,regional,,,restaurant,,
+node/11198708065,,market,19.577852,42.958049,,,,,,,,,,,,,,,,,,,marketplace,,
+node/11214802037,,konoba_restaurant,18.673586,42.46334,Bocasa,,,,,,,+38267600973,,,,,,,,local;seafood,,,restaurant,,
+node/11214802137,,konoba_restaurant,18.675846,42.4602,Adriatica,,,,,,,,,,,,,,,local;seafood,,,restaurant,,
+node/11265411210,Konoba Taraca,konoba_restaurant,18.494862,42.44566,,,,žvinje,,,"Drinks everyday, food by pre-booking by phone",+382 67 317 954,,,,,,,,,,,cafe,,
+node/11295220386,Торговля дровами с машин,market,19.104819,42.092728,,,,,,,,,,,,,,,,,,,marketplace,,2023-10-24
+node/11307957572,,shop,18.652361,42.452966,,,,,,,,,,,,,,,,,,wine,,,
+node/11413024133,Konoba Montenegro 3 Since 1994,konoba_restaurant,19.042762,42.141649,,,,,,,08:00-23:00,,,,,,,,,,,,restaurant,,2025-06-22
+node/11451523769,Food house,konoba_restaurant,19.872908,42.845186,,,,,,,Mo-Su 08:00-19:00,068580233,,,,http://www.foodhouseberane.me,,,,balkan,,,restaurant,,
+node/11513508665,Baltazar Cafe,konoba_restaurant,19.237314,42.451018,,Đoka Miraševića,,Podgorica,,81000,Mo-Sa 07:00-24:00,,,,,,,,,coffee_shop;pizza;regional,,,restaurant,,
+node/11665812546,Konoba Baka Rej,konoba_restaurant,19.104513,42.087101,,,,,,,,,,,,,,,,burger;balkan,,,cafe,,2024-06-14
+node/11879293292,Cheese Market,shop,19.099354,42.097288,,,,,,,,,,,,,,,,,,cheese,,,2024-05-04
+node/11985391869,Punta Konoba,konoba_restaurant,18.837648,42.278185,,,,,,,12:00-23:00,,,,,,,,,,,,restaurant,,2025-10-09
+node/12000994016,Konoba Mala Kužina,konoba_restaurant,18.538746,42.449806,,,,,,,,,,,,,,,,,,,cafe,,
+node/12064457069,Konoba Furešti,konoba_restaurant,18.708659,42.472361,,,,,,,,,,,,,,,,,,,restaurant,,
+node/12112252565,Ćevabdžinica Goranac,konoba_restaurant,19.099173,42.097862,,,,,,,,,,,,,,,,local,,,restaurant,,2026-08-30
+node/12119721106,Eko Selo Yugoslavia,konoba_restaurant,18.891912,43.322824,,,,,,,,,,,,,,,,regional,,,restaurant,,
+node/12248969218,Aria,konoba_restaurant,19.090822,42.105114,,,,,,,,+382 30 313 546,,,,,,,,local,,,restaurant,,
+node/12253427401,Konoba Feral,konoba_restaurant,18.837549,42.278406,,Trg. Palmi,,,,,,,,,,,,,,,,,restaurant,,2024-10-17
+node/12261002773,Astoria,konoba_restaurant,18.83673,42.278072,,Njegoševa,4,Budva,,,08:00-23:00,+382 63 234 005,,,,http://astoriamontenegro.com/astoria-budva/,,,,regional,,,restaurant,,2026-04-05
+node/12628431487,Georgian Courtyard,konoba_restaurant,18.966621,42.19967,,,,,,,Mo-Su 11:00-23:00,,,,,,,,,balkan;georgian,,,restaurant,,
+node/12640956980,Konoba Stari Konak,konoba_restaurant,19.091986,42.245563,,,,,,,,,,,,,,,,,,,restaurant,,2025-03-01
+node/12647281549,Konoba Sunce,konoba_restaurant,19.084451,42.112861,,,,,,,,,,,,,,,,,,,restaurant,,2025-03-09
+node/12809279638,Konoba Hasanaga,konoba_restaurant,19.214094,41.929874,,,,,,,,,,,,,,,,,,,restaurant,,2025-05-04
+node/12810400402,Voronka #4,konoba_restaurant,18.876342,42.284675,,Nova Ulica,S42 Anatolia,,,85316,Mo-Su 08:00-22:00,+382 68 143 301,,,,,,,2517er@gmail.com,balkan;mediterranean;russian,,,restaurant,,
+node/12842579211,Коноба Вратло,konoba_restaurant,19.373745,42.907478,,,,,,,,+382 69 544094,,,,,,,,regional,,,restaurant,,
+node/12887054245,Niksen Čavor,shop,19.259814,42.435392,,,,Podgorica,,,,,,,,,,,,,,deli,,,
+node/13081395644,MASLO,konoba_restaurant,20.051728,42.607739,,,,,,,Mo-Su 07:30-22:30,+32486303512,,,,,,,,coffee_shop;regional;breakfast;cake;juice;balkan;salad,,,restaurant,,
+node/13082394201,Goran's Farm,shop,18.74834,42.42275,,,,,,,Mo-Su 07:00-21:00,+382 67 877 510,,,,,,,,,,farm,,,
+node/13123753701,River Cafe,konoba_restaurant,19.068959,42.246776,,,,,,,,,,,,,,,,balkan,,,restaurant,,
+node/13154032491,Tiffany,konoba_restaurant,18.833405,42.287164,,Topliški put,19,,,,,+382 68 444 998,,,,,,,,regional,,,restaurant,,2025-09-17
+node/13155015420,Tiffany,konoba_restaurant,18.833405,42.287164,,Topliški put,19,,,,,+382 68 444 998,,,,,,,,regional,,,restaurant,,2025-09-17
+node/13235381475,Konoba Akustik,konoba_restaurant,18.768184,42.42557,,,,,,,,+382 67 030990,,,,https://www.konobaakustik.me/,,,,,,,restaurant,,
+node/13243866545,,shop,18.793146,42.392941,,,,,,,,,,,,,,,,,,deli,,,
+node/13298916460,Savina,winery,18.55055,42.452555,,,,,,,,,,,,https://castelsavina.me/,,,,,winery,,,,
+node/13319251301,Pinus Maritimum,konoba_restaurant,18.950261,42.201171,,,,,,,,,,,,,,,,asian;balkan,,,restaurant,,
+node/13453907799,Restoran PROVA,konoba_restaurant,19.081011,42.114969,,IV. proleterske brigade,,Šušanj,,85000,Mo-Su 08:00-22:00,+38266020050,,,,,,,,breakfast;barbecue;regional;seafood;dessert;balkan;pasta;diner,,,restaurant,,
+node/13705567205,,shop,18.770809,42.425688,,,,,,,,,,,,,,,,,,wine,,,2026-04-04
+node/13716096393,,market,18.843113,42.285056,,,,,,,,,,,,,,,,,,,marketplace,,2026-04-07
+node/13746208101,Vinarija Markovic,winery,18.9692,42.376532,,Dobrsko Selo,,,,81250,,,,,,https://vinarijamarkovic.com/,,info@vinarijamarkovic.com,,,winery,,,,
+node/13767460802,Kalimut,winery,19.084387,42.224464,,,,,,,,,,,,,,,,,winery,,,,
+node/13769578037,Tri Ribara 2,konoba_restaurant,18.880294,42.280512,,,,,,,Mo-Su 12:00-00:00,,,,,https://triribara.com,,,,local;seafood;pasta;mediterranean,,,restaurant,,
+node/13805910541,Nardino,winery,19.240165,42.439182,,Ankarski bulevar,21/1,,,,,,,,,,,,,,winery,,,,
+node/13892054001,Konoba Demizana,konoba_restaurant,18.836591,42.279447,,Slovenska Obala,3,,,85310,,,,,,,,,,fish;mediterranean,,,restaurant,,
+node/13942164893,Pause 2 - Caffe and Bistro,konoba_restaurant,19.274465,42.435268,,,,Podgorica,,81000,Mo-Su 08:00-24:00,+38267079970,,,,,,,,italian;regional;breakfast;european;sandwich;salad;chinese;bistro,,,restaurant,,
+node/13980282097,Restaurant Maestral,konoba_restaurant,19.342396,41.863408,,,,,,,08:00-24:00,,,,,,,,,pizza;balkan;regional;breakfast;salad,,,restaurant,,2026-08-11
+node/13992198797,Konoba kod Radonjica,konoba_restaurant,18.822939,42.427901,,,,,,,,,,,,,,,,,,,restaurant,,
+node/13998304655,Sveti Georgije,konoba_restaurant,18.800615,42.426997,,,,,,,,,+38241680600,,,,https://etnoselosvetigeorgije.me/hrana/,,svetigeorgije09@gmail.com,regional,,,restaurant,,
+node/14003454362,Trebjesa,konoba_restaurant,18.958673,42.768644,,,,,,,,,,,+38268200060,,https://heladamont.me/hotel-trebjesa/,,info@hoteltrebjesa.me,regional;international,,,restaurant,,
+node/14031376301,"Konoba ""Svera"", Tunjevo",konoba_restaurant,19.016928,42.631755,,,,,,,Mo-Su 10:00-22:00,067 531 835,,,,,,,,balkan,,,restaurant,,
+node/14080350880,Firenze,konoba_restaurant,19.215578,41.922396,,,,,,,,,,,,,,,,pizza;regional;mediterranean,,,restaurant,,2026-08-09
+node/14189099401,Kafana Dubrovnik,konoba_restaurant,19.213813,41.930024,,,,,,,,,,,,,,,,croatian;local;seafood,,,restaurant,,
+node/14191258401,Planinska trpeza,konoba_restaurant,19.519431,42.826752,,Mojkovačka IV,12,,,,,+382 68 081 707,,,,,,,,local,,,restaurant,,2026-09-17
+way/55386138,Restoran Planinar,konoba_restaurant,19.520273,42.824392,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/113573071,Trznica,market,18.840257,42.290377,,,,,,,,,,,,,,,,,,,marketplace,,
+way/146404591,Gradska pijaca - Markat,market,18.770166,42.424092,Farmers Market,Riva,,Kotor,,85330,08:00-17:00,,,,,,,,,,,,marketplace,,2026-04-04
+way/162566737,Konoba Risan,konoba_restaurant,18.536121,42.451348,,Save Kovačevića,8,Herceg Novi,,85340,Mo-Su 12:00-23:00,,,,,,,,,,,,restaurant,,
+way/162848564,Belveder,konoba_restaurant,18.539585,42.453258,,Manastirska,2,Herceg Novi,,85340,,,,,,,,,,regional,,,restaurant,,
+way/164426528,Konoba Perast,konoba_restaurant,18.699309,42.485677,,,,Perast,,,Mo-Su 10:00-24:00,+38269419745,,,,www.skolji.com,,skolji@t-com.me,,,,,restaurant,,
+way/169092216,Restaurant Utjeha,konoba_restaurant,19.151476,42.010539,,,,,,,Mo-Su 08:00-00:00,+38269030356,,,,http://www.utjeha.com,,,,international;local;mediterranean;pasta;pizza;italian_pizza,,,restaurant,,
+way/172302153,Zelena pijaca,market,19.099487,42.097901,Farmers Market,,,,,,Mo-Su 07:00-16:00,,,,,,,,,,,,marketplace,,2026-08-30
+way/174466708,Pijaca mješovite robe,market,19.099431,42.10449,,ulica Rista Lekića,1,,,,,,,,,,,,,,,,marketplace,,
+way/174466713,,market,19.099121,42.097282,,,,,,,,,,,,,,,,,,,marketplace,,
+way/175188746,Antika,konoba_restaurant,19.090698,42.246701,,,,,,,Mo-Su 07:00-23:00,+38268409633,,,,,,,,grill;crepe;coffee_shop;beef_bowl;balkan;pasta;diner;italian_pizza;fish;hot_dog;savory_pancakes;tea;friture;italian;heuriger;sandwich;regional;international;ice_cream;buschenschank;pizza;fish_and_chips;breakfast;seafood;sausage;local;croatian,,,restaurant,,2026-04-03
+way/188312732,Parma,konoba_restaurant,18.844074,42.29435,,Mainski put,70,,,,Mo-Su 00:00-24:00,,,,,,,parma.dapcevic@gmail.com,,regional,,,restaurant,,2025-05-28
+way/188808212,,market,18.512054,42.459833,,,,,,,,,,,,,,,,,,,marketplace,,
+way/192084388,Капернаум,konoba_restaurant,18.671917,42.396632,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/206505347,Niagara,konoba_restaurant,19.279367,42.384103,,,,,,,Mo-Su 08:00-23:00,+382 68 072 593,,,,https://niagara.me/,,,,regional,,,restaurant,,2026-03-06
+way/206888419,Stari Most,konoba_restaurant,19.023819,42.356453,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/215331598,,market,18.794058,42.403312,,,,,,,,,,,,,,,,,,,marketplace,,
+way/218650351,Gradska pijaca,market,18.950124,42.774621,,,,,,,,,,,,,,,,,,,marketplace,,
+way/221106507,,konoba_restaurant,19.252742,42.447041,Baščaršija,13. jula,,,,,Mo-Su 07:00-23:00,,,,,https://foodbook.me/en/profile/bascarsija,,,,balkan,,,restaurant,,
+way/222191680,Izlet,konoba_restaurant,18.670304,42.395274,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/233453422,Momčilov grad,konoba_restaurant,19.079951,43.171768,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/234156742,konoba Bocun,konoba_restaurant,18.838132,42.293182,Konoba Bocun,Mimoza,177,,,,Mo-Sa 08:00-22:00,,,,,http://konobabocun.com,,,,regional,,,restaurant,,
+way/234291687,Porto,konoba_restaurant,18.837875,42.281412,,Slovenska Obala,,,Jadranska Obala,,Mo-Su 09:00-24:00,+382 33 451 598,,,,https://www.restoranporto.com/,https://restoranporto.com/o-nama/,,restoranporto@live.com,fish;fish_and_chips;seafood;local,,,restaurant,,2026-04-05
+way/234291994,Obala,konoba_restaurant,18.841481,42.284303,,slovenska obala,,,,,,+382 33 402 782,,,,https://www.tripadvisor.com/Restaurant_Review-g304074-d4992305-Reviews-Restoran_Obala-Budva_Budva_Municipality.html,,,,regional;seafood,,,restaurant,,2026-04-05
+way/234302012,Vidikovac,konoba_restaurant,18.541107,42.452962,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/235822534,TAŠA,konoba_restaurant,19.362485,43.353335,,Pet učitelja,,Pljevlja,,84210,,+382 69 570 177,,,,https://restorantasa.me,,,,regional;pizza;burger;chicken,,,restaurant,,
+way/237291174,Pijaca Konik,market,19.28165,42.437642,,,,,,,,,,,,,,,,,,,marketplace,,
+way/239658766,Pod Lozom,konoba_restaurant,18.945495,42.206074,,I,35,,,,,,,,,http://www.loper-tours.com/_Erestoran_lopertours.html,,,,regional,,,restaurant,,
+way/239667333,Bogetici,konoba_restaurant,18.978021,42.680595,,,,,,,08:00-23:00,+38269222885,,,,http://konoba.co.me/,,,,regional,,,restaurant,,
+way/241107274,,konoba_restaurant,19.373388,42.017509,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/246698185,Volat,konoba_restaurant,18.700727,42.428991,,,,,,,,,,,,,,,,chicken;breakfast;italian_pizza;italian;seafood;pasta;pizza;regional;fish;mediterranean;sandwich,,,restaurant,,
+way/256604040,Pjaca,market,19.524013,42.823202,,,,,,,,,,,,,,,,,,,marketplace,,
+way/258652852,Kafana Kužina,konoba_restaurant,19.043839,42.140903,,,1,,,,,,,,,,,,,regional,,,restaurant,,2025-06-22
+way/269997288,Nevjesta Jadrana,konoba_restaurant,18.794476,42.420007,,,,,,,Mo-Su 10:00-19:00,+38267227503,,,,http://www.nevjestajadrana.weebly.com/,,,,regional,,,restaurant,,
+way/282543254,,market,19.327771,42.362347,,,,,,,,,,,,,,,,,,,marketplace,,
+way/296992323,,konoba_restaurant,19.028187,42.354474,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/303308880,Пијаца,market,18.941548,42.20758,,,,,,,,,,,,,,,,,,,marketplace,,
+way/336116381,,konoba_restaurant,18.580617,42.398376,,,,,,,,,,,,,,,,mediterranean;boka_bay;regional;seafood,,,restaurant,,
+way/342112503,Pijac,market,19.746395,43.03659,,,,,,,,,,,,,,,,,,,marketplace,,
+way/364998873,,konoba_restaurant,19.08967,43.19379,,,,,,,,,,,,,,,,balkan;grill,,,restaurant,,
+way/368609082,Konoba Bandići,konoba_restaurant,19.150766,42.480324,,,,Bandići,,,,,,,,,,,,regional,,,restaurant,,
+way/368610793,Planet,market,19.216569,42.42292,,,,,,,,,,,,,,,,,,,marketplace,,
+way/385067413,Ognjište,konoba_restaurant,19.323623,43.347958,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/422239140,Pijaca Plav,market,19.947009,42.59724,,,,,,,,,,,,,,,,,,,marketplace,,
+way/425187626,Konoba Međuriječje,konoba_restaurant,19.381082,42.731587,,,,,,,,,,,,,,,,balkan,,,restaurant,,
+way/436325177,Tavern BARON GAUTSCH,konoba_restaurant,18.732204,42.465145,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/436325178,Konoba Marius,konoba_restaurant,18.736567,42.462887,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/440256210,Sloga,konoba_restaurant,18.670723,42.394357,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/494194404,Podgora,konoba_restaurant,19.126089,43.153144,,,,,,,,+382 69 705 835,,,,https://podgora.me/,,,,balkan,,,restaurant,,2026-07-28
+way/498923725,Paštrovića Dvori,konoba_restaurant,18.904208,42.246187,,Blizikuće bb,,Sveti Stefan,,85315,Mo-Su 08:00-24:00,+382 67 385 962,,,,,,,,german;regional,,,restaurant,hotel,
+way/506918009,,shop,18.900828,42.257975,,,,,,,,,+382 68 585 498,,,,,,ssmiljic@yahoo.com,,,deli,,,
+way/533474807,Nice Vice,konoba_restaurant,19.087971,42.106274,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/544322929,Val Maslina,konoba_restaurant,19.094767,42.108761,,Ulica crnogorskih serdara,79,Šušanj,,,,,,,,,,,,regional,,,restaurant,,
+way/554554256,Stari Hrast,konoba_restaurant,18.866663,42.282603,Old Oak,Ive Lole Ribara,,,,,Mo-Su 07:30-23:00,,,,,,,,,regional,,,restaurant,,
+way/563872347,Momčilov grad,konoba_restaurant,19.079635,43.17181,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/587417632,Vinarija Kopitović,winery,19.009658,42.249879,,,,,,,,+382 67 212 044,,,,,,,,,winery,,,,
+way/600285343,Little Bay,konoba_restaurant,18.76842,42.428917,,,,,,,,,,,,,,,,fish;grill;local;pizza;pasta;risotto,,,restaurant,,
+way/632228905,Restaurant Galia,konoba_restaurant,18.754035,42.441601,,Put II Dalmatinske Brigade,BB,Prčanj,,85335,08:00-22:00,+38267315994,,,,https://www.hotelgalia-kotor.com/,,,,mediterranean;regional;chicken;seafood;breakfast;fish_and_chips;barbecue;fish,,,restaurant,,
+way/686459567,Konoba Stari Grad,konoba_restaurant,18.837031,42.277973,Old Town Tavern,,,,,,,,,,,,,,,,,,bar,,2026-04-05
+way/726574629,Konoba Vjetrenjača,konoba_restaurant,19.430152,43.343493,,M-6,,Pljevlja,,84210,Mo-Su 09:00-22:00,+38267318535,,,,,,,,regional;balkan;barbecue,,,restaurant,,
+way/727539362,Barka,konoba_restaurant,18.872054,42.281559,,,,,,,,,,,,,,,,italian_pizza;seafood;chicken;regional;fish_and_chips;italian;coffee_shop;local;balkan;mediterranean;pizza;pasta;fish;international;grill,,,restaurant,,2026-04-07
+way/739029434,,market,19.047925,42.140729,,,,,,,,,,,,,,,,,,,marketplace,,
+way/746480327,Restaurant Konoba Votra,konoba_restaurant,19.311516,42.08623,,,,,,,,,,,,,,,,international,,,restaurant,,
+way/750615665,Konoba-pizzeria Zec,konoba_restaurant,18.994821,42.160791,,,,,,,,,,,,,,,,pizza,,,restaurant,,
+way/750615669,Ponta,konoba_restaurant,18.995398,42.1613,,,,,,,,,,,,,,,,seafood;local;regional,,,restaurant,,
+way/819172302,Radovče,konoba_restaurant,19.26541,42.440525,,Balšića,18,Podgorica,,81000,Mo-Sa 08:00-23:00,+352 20 231987,,,,,,,,regional;balkan,,,restaurant,,2023-06-05
+way/934595338,CAFE Apartment SM,konoba_restaurant,18.587069,42.438685,,Kumbor,57 bb,Kumbor,,85345,,+79060862028,,,,,,,,italian;regional;pizza;coffee_shop;sandwich;seafood;steak_house;barbecue,,,restaurant,,
+way/983538102,Kamenovo Beach,konoba_restaurant,18.887112,42.2755,,,,,,,Mo-Su 09:00-19:00,,,,,,,,,barbecue;chicken;coffee_shop;fish;fish_and_chips;international;mediterranean;pizza;regional;seafood,,,restaurant,,
+way/1050240327,Konoba Šteke,konoba_restaurant,19.173689,42.409497,,,,,,,,,,,,,,,,,,,restaurant,,
+way/1180216421,Parking Lanterna Konoba,konoba_restaurant,19.260447,42.436764,,,,,,,,,,,,,,,,,,,parking,,
+way/1180739002,Restoran PROVA,konoba_restaurant,19.081028,42.114967,,IV. proleterske brigade,,Bar,,85000,Mo-Su 08:00-22:00,+38266020050,,,,,,,,breakfast;regional;seafood;barbecue,,,restaurant,,
+way/1197166917,MG Caffe Bar,konoba_restaurant,19.024609,42.672069,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/1197228777,Restoran Mirišta,konoba_restaurant,18.579313,42.394916,,,,,,,,,,,,https://restoranmirisra.me/,,,,regional,,,restaurant,,
+way/1197228778,Restoran Mirišta,konoba_restaurant,18.579196,42.394973,,,,,,,,,,,,https://restoranmirisra.me/,,,,regional,,,restaurant,,
+way/1258972344,,market,18.57308,42.451261,,,,,,,,,,,,,,,,,,,marketplace,,
+way/1260529859,Konoba Stara Pjesma,konoba_restaurant,19.410577,42.437133,,,,,,,,,,,,,,,,,,,restaurant,,
+way/1280705797,Gaga,shop,19.284633,42.446967,,,,,,,,,,,,,,,,,,farm,,,
+way/1298802429,Forza Kuk,konoba_restaurant,18.792438,42.393098,,,,,,,,,,,,,,,,regional,,,restaurant,,
+way/1299611785,,market,18.843398,42.286118,,,,,,,,,,,,,,,,,,,marketplace,,
+way/1305531644,Caffe restaurant Panorama,konoba_restaurant,18.896247,42.821643,,,,,,,Mo-Su 07:00-23:00,,,,,,,,,regional,,,restaurant,,
+way/1345148567,Pijaca,market,19.357407,43.357492,,,,,,,,,,,,,,,,,,,marketplace,,
+way/1408713673,Storia di Pietra,winery,18.790612,42.379334,,,,,,,,+38269301303,,,,https://www.storiadipietra.me/,,info@storiadipietra.me,,,winery,,,,
+way/1408925730,Kafana Kužina,konoba_restaurant,19.043796,42.140784,,,,,,,Mo-Su 07:00-24:00,,,,,,,,,regional,,,restaurant,,
+way/1408925731,Kafana Kužina,konoba_restaurant,19.043717,42.140702,,,1,,,,,,,,,,,,,regional,,,restaurant,,2025-06-22
+way/1420260929,vinarija Marković,winery,18.96961,42.376303,Markovic Winery & Estate,,,,,,,+38267334333,,,,https://vinarijamarkovic.com/,,info@vinarijamarkovic.com,,,winery,,,,
+way/1425901965,Restaurant Barbana,konoba_restaurant,19.340907,41.866616,,,,,,,Mo-Su 11:30-22:00; PH off,,,,,,,,,balkan;regional;fish,,,restaurant,,
+way/1432257318,Cabo Havana Beach,konoba_restaurant,19.287176,41.895384,,,,,,,,,,,,,,,,balkan;burger;grill,,,restaurant,,
+way/1540771281,Winery Dusan,winery,19.055787,42.231871,,,,,,,,,,,,,,,,,winery,,,,
+way/1549026090,,market,18.672013,42.396415,,,,,,,,,,,,,,,,,,,marketplace,,
