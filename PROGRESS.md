@@ -1,6 +1,6 @@
 # PROGRESS – Gastronomska karta Crne Gore
 
-_Ažurirano: 11. 12. 2026._
+_Ažurirano: 15. 12. 2026._
 
 **Stanje:** prompt 2 je urađen (bez CORINE) i čeka tvoju provjeru rendera. Sljedeći je prompt 3.
 
@@ -50,7 +50,7 @@ _Ažurirano: 11. 12. 2026._
 2. **Zone porijekla:** nedostaju spisak 17 mjesnih zajednica za Kolašinski lisnati sir i tačna granica za Institutovu lozovu rakiju. Linkovi ka specifikacijama za Njeguški pršut, skorup i lisnati sir na gov.me ne rade.
 3. **Prazna polja u products.csv:** opštine za 18 i sezona za 58 stavki, jer ih izvori ne navode. Sezona se dopunjava u promptu 5.
 4. **Repozitorijum:** zove se `gastro_map_montenegro` (u briefu `gastro-map-montenegro`) i privatan je. Za besplatan GitHub Pages mora biti javan (faza 9).
-5. **CORINE 2018:** 11. 12. 2026. svi EEA servisi vraćaju HTTP 503. Skripta ga preuzima sama kad servis proradi. Ručni put preko land.copernicus.eu traži besplatan EU Login.
+5. **CORINE 2018:** 11. 12. i ponovo 15. 12. 2026. svi EEA servisi (discomap, sdi katalog, land.copernicus.eu) vraćaju HTTP 503 („Temporary disruption“). Javnu kopiju CLC 2018 van EEA nisam našao. Skripta ga preuzima sama kad servis proradi. Ručni put preko land.copernicus.eu traži besplatan EU Login.
 
 ## Napomene
 
