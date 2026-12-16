@@ -17,6 +17,11 @@
   ];
   const ACTIVITY_TASTE = { A01: 'wine', A02: 'olive_oil', A03: 'cheese', A05: 'fish', A06: 'fish', A07: 'rakija' };
   const CALL_AHEAD = new Set(['winery', 'farm']);
+  // Add your business: the Google Form, or an e-mail while the form link is not set
+  function addBusinessUrl() {
+    if (S.i18n.form_url) return S.i18n.form_url;
+    return `mailto:${t('about_email')}?subject=${encodeURIComponent(t('add_business_mail_subject'))}`;
+  }
   const MNE_BOUNDS = [[18.43, 41.85], [20.36, 43.56]];
   const STYLE = 'https://tiles.openfreemap.org/styles/positron';
 
@@ -58,6 +63,7 @@
         el.innerHTML = `<span class="emoji" aria-hidden="true">${e}</span><span>${esc(txt)}</span>`;
       } else el.textContent = v;
     });
+    document.getElementById('add-business').href = addBusinessUrl();
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => el.setAttribute('aria-label', t(el.dataset.i18nAria)));
     const next = S.i18n.enabled.find((l) => l !== S.lang) || 'en';
     const btn = document.getElementById('lang');
@@ -230,7 +236,7 @@
         paint: { 'text-color': '#7a2a1e' } });
       map.addLayer({ id: 'places', type: 'symbol', source: 'places', filter: ['!', ['has', 'point_count']],
         layout: { 'icon-image': ['concat', 'pin-', ['get', 'type']], 'icon-size': ['interpolate', ['linear'], ['zoom'], 8, 0.8, 13, 1.05],
-          'icon-allow-overlap': true, 'symbol-sort-key': ['match', ['get', 'verification'], 'unverified', 2, 1],
+          'icon-allow-overlap': true, 'symbol-sort-key': ['match', ['get', 'verification'], ['unverified', 'pending'], 2, 1],
           'text-field': ['step', ['zoom'], '', 12.5, ['get', 'name']], 'text-font': ['Noto Sans Regular'], 'text-size': 13,
           'text-offset': [0, 1.5], 'text-anchor': 'top', 'text-optional': true, 'text-max-width': 9 },
         paint: { 'text-color': '#2f2a26', 'text-halo-color': '#fff', 'text-halo-width': 1.5 } });
@@ -469,11 +475,13 @@
     const offerHtml = (p.offer || []).length ? `<div class="kv"><b>${esc(t('card_offer'))}</b><div class="tags">${p.offer.slice(0, 10).map((o) => `<span class="tag">${esc(o)}</span>`).join('')}</div></div>` : '';
     const hours = p.hours ? `<div class="kv"><b>${esc(t('card_hours'))}</b>${esc(p.hours)}</div>` : `<div class="kv muted">${esc(t('card_hours_unknown'))}</div>`;
     const season = p.season ? `<div class="kv"><b>${esc(t('card_season'))}</b>${esc(p.season)}</div>` : '';
-    const callAhead = CALL_AHEAD.has(p.type) ? `<p class="note">📞 ${esc(t('card_call_ahead'))}</p>` : '';
+    const callAhead = (CALL_AHEAD.has(p.type) || p.call_ahead) ? `<p class="note">📞 ${esc(t('card_call_ahead'))}</p>` : '';
     const tasting = p.tasting ? `<p>🍷 ${esc(t('card_tasting'))}</p>` : '';
     const src = p.source_url ? `<a href="${esc(p.source_url)}" target="_blank" rel="noopener">${esc(p.source || 'link')}</a>` : esc(p.source || '');
     const ver = p.verification === 'unverified'
       ? `<p class="note warn small">${t('card_unverified', { src })}</p>`
+      : p.verification === 'pending'
+      ? `<p class="note warn small">${t('card_pending', { date: esc(p.checked || '') })}</p>`
       : `<p class="muted small">✓ ${t('card_verified', { date: esc(p.checked || ''), src })}</p>`;
     const tel = p.phone ? p.phone.split(/[;,]/)[0].replace(/[^\d+]/g, '') : '';
     const html = `<div class="place-type">${typeDot(p.type)} ${esc(t('type_' + p.type))}</div>
@@ -626,6 +634,7 @@
       <h3>${esc(t('about_producers'))}</h3>
       <p>${esc(t('about_producers_text'))}</p>
       <p class="note">${esc(t('about_form_soon'))}</p>
+      <p><a class="btn primary" style="display:inline-flex;padding:0 18px" href="${esc(addBusinessUrl())}" target="_blank" rel="noopener">${esc(t('add_business'))}</a></p>
       <h3>${esc(t('about_contact'))}</h3>
       <p>${esc(t('about_contact_text'))}</p>
       <p><a class="btn" style="display:inline-flex;padding:0 18px" href="mailto:${esc(t('about_email'))}">✉ ${esc(t('about_email'))}</a></p>
@@ -678,7 +687,7 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && S.sheetStack.length) closeSheet(); });
     renderPlanStarts(); renderProducts(); renderAbout();
     initMap();
-    const m = location.hash.match(/place=(PL\d+)/);
+    const m = location.hash.match(/place=(P[LS]\d+)/);
     if (m && S.byId[m[1]]) openPlace(m[1], false);
   }
   start();

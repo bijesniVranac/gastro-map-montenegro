@@ -2,7 +2,7 @@
 
 _Ažurirano: 15. 12. 2026._
 
-**Stanje:** promptovi 1–10 su urađeni, karta (PDF) je izvezena, web aplikacija je u `docs/`. Sada je u toku prompt 11 (repozitorijum i GitHub Pages).
+**Stanje:** projekat je završen (promptovi 1–12). Aplikacija: https://bijesnivranac.github.io/gastro-map-montenegro/ · repo: https://github.com/bijesniVranac/gastro-map-montenegro
 
 ## Urađeno
 
@@ -46,10 +46,27 @@ _Ažurirano: 15. 12. 2026._
 - [x] Strane 1 i 2 odobrene 15. 12. i izvezene: `output/gastro_map_side1.pdf` i `gastro_map_side2.pdf` (300 dpi, tekst vektorski, fontovi ugrađeni), PNG 150 dpi i `_web.png` (2400 px). Autor Djordje, kontakt djordje.dajkovic@gmail.com
 - [x] Prompt 10: web aplikacija u `docs/` (HTML + JS + CSS, MapLibre GL JS 5, OpenFreeMap positron). Podatke pravi `scripts/10_web_data.py` (EPSG:4326, uprošćeno, ukupno 0,85 MB): `places`, `routes`, `regions`, `origin_zones` (GeoJSON), `products.json`, `calendar.json`, `day_plans.json` (11 polazišta × pola/cijeli dan; cijeli dan iz grada gdje počinje ruta = ta ruta, ostalo obližnje stanice sa potvrđenim izvorom na mreži puteva iz faze 6). Svi tekstovi u `docs/i18n.json` (en podrazumijevano, me, prazan `de`). Testirano na 375 px i 1280 px; konzola bez grešaka (3 upozorenja dolaze iz stila OpenFreeMap na zumu 15). Screenshotovi u `output/web_screens/`
 
+- [x] Prompt 11: repo preimenovan u `gastro-map-montenegro`, javan, GitHub Pages iz `main` /docs. LICENSE (kod MIT, karte i tekstovi CC BY 4.0, OSM podaci ODbL), README kostur, `.gitignore` (data/raw, tmp, fajlovi > 50 MB). QR kod pravi `scripts/11_qr_code.py` → `assets/qr_web_app.svg`, na obje strane karte. Jagnjetina na ražnju i Kajmak (P065, P066) dodati na stranu 2 i u web aplikaciju
+- [x] Prompt 12: README na engleskom (hero slika, rezultati sa brojkama, ograničenja, puni citati), `output/pitch_one_pager.pdf` (A4, crnogorski; izvor `scripts/12_pitch.html`). Na strani 1 dodata napomena da 326 od 384 mjesta nije potvrđeno. Dva opisa (P022, P031) preformulisana jer su imala 5 riječi zaredom kao u Atlasu
+
+- [x] Prompt 13: prijava mjesta. Forma: `methods/google_form.md` (16 pitanja, podešavanja). `scripts/update_places.py` čita CSV iz forme, geokodira (link ili koordinate, pa Nominatim), traži duplikate (slično ime u krugu 1 km ili isti telefon), upisuje `data/processed/places_submissions.csv` i `docs/data/places.geojson` sa `verification = pending` i pravi izvještaj. Dugme „Dodajte svoje gazdinstvo" u aplikaciji (karta i O projektu); dok link forme nije upisan u `docs/i18n.json` (`form_url`), dugme otvara e-mail. Probni unos (`methods/google_form_test.csv`): 2 nova mjesta kao pending, 1 duplikat, 1 bez saglasnosti preskočen; u aplikaciji piše „Prijavio vlasnik …, još nije provjereno"
+
+## Završna kontrola (15. 12. 2026)
+
+- [x] Licence i atribucije: svi izvori u `SOURCES.md`; karta (footer obje strane) navodi FAO Atlas sa DOI, registre, OSM (ODbL), Copernicus DEM, Monstat i ikone; aplikacija prikazuje OSM, OpenFreeMap/OpenMapTiles, FAO i registre; `LICENSE` razdvaja kod (MIT), karte i tekstove (CC BY 4.0) i OSM podatke (ODbL)
+- [x] Nema prepisanog teksta ni fotografija iz Atlasa: automatska provjera svih opisa, `i18n.json`, README-a i pitcha naspram teksta Atlasa (5 riječi zaredom); jedina poklapanja su naslov Atlasa u citatu i nazivi jela. Fotografije se ne koriste nigdje
+- [x] Nema izmišljenih podataka: svih 384 mjesta ima izvor (`source` / `source_url`); radno vrijeme i telefon samo gdje ih izvor navodi; datumi festivala označeni kao „uobičajeni mjesec"
+- [x] Neprovjerena mjesta su označena: 326 `unverified` u podacima i na kartici u aplikaciji, napomena na strani 1, zvjezdica uz stanice ruta na strani 2
+- [x] PDF-ovi i aplikacija su ažurni: 66 proizvoda, QR kod ka objavljenoj adresi, kontakt i autor
+- [ ] Novi PDF-ovi i README su na grani `claude/project-thread-933buy`; da bi se vidjeli na GitHub-u treba ih spojiti u `main`
+
 ## Sljedeće
 
+- [x] Google forma napravljena: https://forms.gle/pNBjBeMWFj8SjQ3W6 (upisana u `docs/i18n.json`, `form_url`)
+
+- [ ] Djordje: skenirati QR kod sa štampane karte i otvoriti link preko mobilnog interneta
+
 - [ ] Link ka formi za proizvođače, za stranicu „O projektu" i stranu 2
-- [ ] Dodati Jagnjetinu na ražnju i Kajmak (P065, P066) u kartu i web aplikaciju: dodati su u `products.csv` poslije izrade strane 2 i weba
 - [x] Provjera 5 nasumičnih proizvoda sa Atlasom (Tatlije, maslinovo ulje, heljdino brašno, stelja, kastradina)
 - [ ] Djordje: provjeriti izohrone (render faze 6) i vremena u `accessibility_checks.csv`
 - [ ] Djordje: pregledati render podloge
@@ -67,10 +84,10 @@ _Ažurirano: 15. 12. 2026._
 | 4. Gastronomski kalendar | 5 | urađeno, čeka provjeru |
 | 5. Dostupnost i prilike | 6 | urađeno, čeka provjeru |
 | 6. Tematske rute | 7 | urađeno, čeka provjeru (5 stanica) |
-| 7. Karta za štampu | 8, 9 | urađeno, PDF izvezen (QR kod se dodaje poslije objave) |
+| 7. Karta za štampu | 8, 9 | urađeno, PDF sa QR kodom izvezen |
 | 8. Web aplikacija | 10 | prva verzija u `docs/`, čeka pregled |
-| 9. GitHub Pages | 11 | nije počelo |
-| 10. README i pitch | 12 | nije počelo |
+| 9. GitHub Pages | 11 | objavljeno: https://bijesnivranac.github.io/gastro-map-montenegro/ |
+| 10. README i pitch | 12 | urađeno |
 | Dodatak: forma za proizvođače | 13 | po želji |
 
 ## Otvorena pitanja

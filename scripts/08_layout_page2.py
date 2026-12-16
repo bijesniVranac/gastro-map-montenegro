@@ -295,10 +295,12 @@ label('Opisi su naši, prema činjenicama iz FAO Atlasa (stranice u products.csv
 # ---------------------------------------------------------------- (4) QR and contact
 QY = 479
 section_title(4, 'Web karta i kontakt', 'Web map and contact', PX, QY, PW)
-box(PX, QY + 14, 52, 52, fill='#ffffff', stroke=INK, sw='0.5')
-label('QR<br><span style="font-size:8pt">mjesto za kod<br>placeholder</span>', PX, QY + 26, 52, 26, 16,
-      align=Qt.AlignHCenter, html=True, color='#8a7f76')
-label('<b>Web karta · Web map</b> (uskoro · coming soon)<br>'
+qr = QgsLayoutItemPicture(L)  # made by scripts/11_qr_code.py
+qr.setPicturePath(ROOT + '/assets/qr_web_app.svg')
+qr.setResizeMode(QgsLayoutItemPicture.Zoom)
+L.addLayoutItem(qr)
+place(qr, PX, QY + 14, 52, 52)
+label('<b>Web karta · Web map:</b> bijesnivranac.github.io/gastro-map-montenegro<br>'
       'Blizu mene, šta da probam, šta je u sezoni, isplaniraj dan.<br>'
       '<i>Near me, what to taste, what is in season, plan your day.</i><br><br>'
       '<b>Proizvođači · Producers</b><br>Niste na karti ili je podatak netačan? Javite nam se.<br>'

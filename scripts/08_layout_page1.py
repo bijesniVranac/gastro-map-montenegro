@@ -598,10 +598,12 @@ label('Crna Gora u Evropi<br><i>Montenegro in Europe</i>', 24, 157.5, 58, 9, 8, 
 
 # QR placeholder and web note (right column, beside inset B)
 box(741, 282, 85, 267, opacity=1)
-qr = box(748.5, 292, 70, 70, fill='#ffffff', opacity=1, stroke='#2f2a26', sw='0.5')
-label('QR<br><span style="font-size:9pt">mjesto za kod<br>placeholder</span>', 748.5, 312, 70, 30, 20,
-      align=Qt.AlignHCenter, valign=Qt.AlignVCenter, html=True, color='#8a7f76')
-label('<b>Web karta · Web map</b><br>Blizu mene, šta da probam, šta je u sezoni.<br>'
+qr = QgsLayoutItemPicture(L)  # made by scripts/11_qr_code.py
+qr.setPicturePath(ROOT + '/assets/qr_web_app.svg')
+qr.setResizeMode(QgsLayoutItemPicture.Zoom)
+L.addLayoutItem(qr)
+place(qr, 748.5, 292, 70, 70)
+label('<b>Web karta · Web map</b><br>bijesnivranac.github.io/<br>gastro-map-montenegro<br>Blizu mene, šta da probam, šta je u sezoni.<br>'
       '<i>Near me, what to taste, what is in season.</i><br><br>'
       '<b>Kako čitati kartu</b><br>Boja i ikona = vrsta mjesta. Pastelne površine su '
       'gastronomske regije, zeleno, ljubičasto i maslinasto je teren proizvoda.<br>'
@@ -613,8 +615,10 @@ label('<b>Web karta · Web map</b><br>Blizu mene, šta da probam, šta je u sezo
 # footer
 L_FOOT_Y = 555
 box(15, L_FOOT_Y, 811, 24, opacity=1, stroke='#6d625a')
-label('<b>Provjerite radno vrijeme i najavite posjetu · <i>Check opening hours and call ahead</i></b>',
-      15, L_FOOT_Y + 2, 811, 8, 13, align=Qt.AlignHCenter, color='#7a2a1e', html=True)
+label('<b>Provjerite radno vrijeme i najavite posjetu · <i>Check opening hours and call ahead</i></b> · '
+      '326 od 384 mjesta nije potvrđeno iz zvaničnog ili drugog izvora; status svakog mjesta je u web aplikaciji · '
+      '<i>326 of 384 places are unverified; the web app shows the status of each</i>',
+      15, L_FOOT_Y + 2, 811, 8, 10, align=Qt.AlignHCenter, color='#7a2a1e', html=True)
 label('<b>Izvori · Sources:</b> FAO. 2021. <i>Atlas tipične hrane iz Crne Gore / Atlas of typical food from Montenegro</i>. '
       'FAO–EBRD, Rim. doi:10.4060/ca8339b (CC BY-NC-SA 3.0 IGO; korišćene samo činjenice, uz navođenje stranica). '
       'Ministarstvo poljoprivrede, šumarstva i vodoprivrede: <i>Registar šema kvaliteta</i> i <i>Registar oznaka porijekla '
