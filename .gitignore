@@ -5,6 +5,7 @@ data/raw/
 *.pdf
 !output/gastro_map_side1.pdf
 !output/gastro_map_side2.pdf
+!output/pitch_one_pager.pdf
 
 # Temporary files
 data/processed/tmp/
