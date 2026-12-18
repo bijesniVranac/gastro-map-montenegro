@@ -23,7 +23,10 @@
     return `mailto:${t('about_email')}?subject=${encodeURIComponent(t('add_business_mail_subject'))}`;
   }
   const MNE_BOUNDS = [[18.43, 41.85], [20.36, 43.56]];
-  const STYLE = 'https://tiles.openfreemap.org/styles/positron';
+  // colourful OpenFreeMap style (green forests, blue water); everything outside Montenegro is masked
+  const STYLE = 'https://tiles.openfreemap.org/styles/liberty';
+  const OUTSIDE = '#1d4e6b'; // deep Adriatic blue around the country
+  const REGION_COLORS = ['match', ['get', 'id'], 'R1', '#1f8fc2', 'R2', '#2e9e5b', 'R3', '#d08a1e', 'R4', '#c2551a', 'R5', '#5f8f2a', '#999999'];
 
   const S = {
     lang: 'en', i18n: null, places: [], byId: {}, products: [], prodById: {}, routes: [], regions: null,
@@ -127,10 +130,11 @@
     return r.json();
   }
   async function loadData() {
-    const [places, products, routes, regions, zones, calendar, plans] = await Promise.all([
+    const [places, products, routes, regions, zones, calendar, plans, mask, country] = await Promise.all([
       getJSON('data/places.geojson'), getJSON('data/products.json'), getJSON('data/routes.geojson'),
       getJSON('data/regions.geojson'), getJSON('data/origin_zones.geojson'), getJSON('data/calendar.json'),
-      getJSON('data/day_plans.json')]);
+      getJSON('data/day_plans.json'), getJSON('data/mask.geojson'), getJSON('data/country.geojson')]);
+    S.mask = mask; S.country = country;
     S.places = places.features;
     S.places.forEach((f) => { S.byId[f.properties.id] = f; });
     S.products = products;
@@ -198,7 +202,7 @@
   function initMap() {
     const map = new maplibregl.Map({
       container: 'map', style: STYLE, bounds: MNE_BOUNDS, fitBoundsOptions: { padding: 20 },
-      maxBounds: [[16.5, 40.8], [22.5, 44.6]], attributionControl: false, dragRotate: false,
+      maxBounds: [[17.6, 41.3], [21.2, 44.1]], minZoom: 6.5, attributionControl: false, dragRotate: false,
       pitchWithRotate: false, touchPitch: false,
     });
     S.map = map;
@@ -216,6 +220,17 @@
         map.addImage('pin-' + ty, data, { pixelRatio: px });
       }
       map.addSource('regions', { type: 'geojson', data: S.regions });
+      // a light colour wash per food region, under the mask and our symbols
+      map.addLayer({ id: 'regions-fill', type: 'fill', source: 'regions',
+        paint: { 'fill-color': REGION_COLORS, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.22, 12, 0.08] } });
+      // only Montenegro: an opaque cover over the rest of the world (neighbours, sea, their labels)
+      map.addSource('mask', { type: 'geojson', data: S.mask });
+      map.addLayer({ id: 'mask', type: 'fill', source: 'mask', paint: { 'fill-color': OUTSIDE, 'fill-opacity': 1 } });
+      map.addSource('country', { type: 'geojson', data: S.country });
+      map.addLayer({ id: 'country-glow', type: 'line', source: 'country',
+        paint: { 'line-color': '#ffffff', 'line-width': 6, 'line-opacity': 0.35, 'line-blur': 3 } });
+      map.addLayer({ id: 'country-line', type: 'line', source: 'country',
+        paint: { 'line-color': '#f2c14e', 'line-width': 2 } });
       map.addLayer({ id: 'regions-line', type: 'line', source: 'regions',
         paint: { 'line-color': '#7a2a1e', 'line-opacity': 0.45, 'line-width': 1.4, 'line-dasharray': [3, 2] } });
       map.addSource('zones', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });

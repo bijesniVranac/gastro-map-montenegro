@@ -88,7 +88,7 @@ fieldset { border: 0; padding: 0; margin: 14px 0; }
 legend { font-weight: 700; margin-bottom: 8px; }
 
 /* ---------- map and panel ---------- */
-#map { position: absolute; inset: 0; }
+#map { position: absolute; inset: 0; background: #1d4e6b; }
 .panel {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 5;
   background: var(--cream); border-radius: 16px 16px 0 0; box-shadow: 0 -4px 18px rgba(0,0,0,.15);
